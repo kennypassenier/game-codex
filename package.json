@@ -1,0 +1,26 @@
+{
+  "name": "game-codex",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal knowledge base for the games I play",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kennypassenier/game-codex.git"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "markdown-it-abbr": "^2.0.0",
+    "markdown-it-mathjax3": "^4.3.2",
+    "markdown-it-task-lists": "^2.1.1",
+    "mermaid": "^11.4.1",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-group-icons": "^1.8.2",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
