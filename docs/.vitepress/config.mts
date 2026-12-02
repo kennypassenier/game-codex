@@ -60,6 +60,24 @@ export default withMermaid({
                         { text: 'Overview', link: '/wow-forever/' },
                         { text: 'Glossary', link: '/wow-forever/glossary' }
                     ]
+                },
+                {
+                    text: 'Game mechanics',
+                    items: [
+                        { text: 'Character basics', link: '/wow-forever/character-basics' },
+                        { text: 'Experience and leveling', link: '/wow-forever/experience' },
+                        { text: 'Looting', link: '/wow-forever/looting' },
+                        { text: 'Death and durability', link: '/wow-forever/death-and-durability' },
+                        { text: 'Travel and mounts', link: '/wow-forever/travel-and-mounts' },
+                        { text: 'Groups and dungeons', link: '/wow-forever/groups-and-dungeons' },
+                        { text: 'Bags and bank', link: '/wow-forever/bags-and-bank' },
+                        { text: 'Professions', link: '/wow-forever/professions' },
+                        { text: 'Fishing', link: '/wow-forever/fishing' },
+                        { text: 'Camping', link: '/wow-forever/camping' },
+                        { text: 'Legacy', link: '/wow-forever/legacy' },
+                        { text: 'PvP and honor', link: '/wow-forever/pvp' },
+                        { text: 'Transmog', link: '/wow-forever/transmog' }
+                    ]
                 }
             ]
         }

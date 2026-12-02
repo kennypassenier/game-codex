@@ -16,6 +16,8 @@ Sections and pages that are planned but not written yet. Pages are added as I co
 | Collections | <Badge type="warning" text="Planned" /> | Mounts, transmog, toys, companions |
 | Addons & macros | <Badge type="warning" text="Planned" /> | Addon list and setup, macros |
 
+The general rules for professions, PvP, dungeons and transmog are already on the [mechanics pages](/wow-forever/#game-mechanics). The planned pages above go deeper.
+
 ## Other games
 
 Each new game gets its own section with a nav entry, an overview page and a glossary.

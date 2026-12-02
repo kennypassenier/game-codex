@@ -23,6 +23,26 @@ Facts as of December 2, 2026. Patch notes can change these values.
 | :--- | :--- |
 | [Glossary](/wow-forever/glossary) | Abbreviations and terms |
 
+### Game mechanics
+
+How things work in Forever, written for new players.
+
+| Page | Content |
+| :--- | :--- |
+| [Character basics](/wow-forever/character-basics) | Trainers, weapon skills, talents, dual spec, reputation, new UI |
+| [Experience and leveling](/wow-forever/experience) | XP sources, quest colors, group XP, rested XP, XP buffs |
+| [Looting](/wow-forever/looting) | Loot methods, threshold, Need and Greed, bind types |
+| [Death and durability](/wow-forever/death-and-durability) | Corpse runs, spirit healers, durability loss |
+| [Travel and mounts](/wow-forever/travel-and-mounts) | Riding costs, routes, hearthstone, portals and summons |
+| [Groups and dungeons](/wow-forever/groups-and-dungeons) | LFG tool, attunements, raid sizes, weekly quest |
+| [Bags and bank](/wow-forever/bags-and-bank) | Bag slots, reagent bags, shared bank |
+| [Professions](/wow-forever/professions) | Tiers, skill-up colors, specializations, Merchant's Favor |
+| [Fishing](/wow-forever/fishing) | Ranks, poles, lures, tournament, fishing camp objects |
+| [Camping](/wow-forever/camping) | Campfires, profession objects, camp buffs |
+| [Legacy](/wow-forever/legacy) | Account-wide challenges, perk trees, seasonal rewards |
+| [PvP and honor](/wow-forever/pvp) | Honor, Rank Points, ranks 1 to 14, season journey |
+| [Transmog](/wow-forever/transmog) | Collecting appearances, rules, opting out |
+
 Planned pages are on the [roadmap](/roadmap).
 
 ## References
