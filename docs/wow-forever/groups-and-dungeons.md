@@ -21,7 +21,7 @@ Facts as of December 2, 2026 (patch 1.60.1).
 
 ## Finding a group
 
-Forever uses the Looking for Group tool from Classic Fresh and Season of Discovery. You list yourself or your group, and others see your name, class, level and role. It does not form groups for you and does not teleport anyone.
+Forever has a built-in Looking for Group tool. You list yourself or your group, and others see your name, class, level and role. It does not form groups for you and does not teleport anyone.
 
 Because the tool has no filters and does not show location, many players use the **LFG Forever** addon. It adds filters for role, class, playstyle, level and language, shows where players are and highlights friends and guild members.
 
@@ -48,10 +48,6 @@ Before you join a group, check how far away the others are. Everyone has to trav
 
 - **Tarnished Undermine Reals** drop from bosses of level 55+ dungeons.
 - At level 60 Pix Xizzix in Booty Bay offers a weekly quest. The reward, an Undermine Satchel, holds an item that sells for 10 to 100 gold.
-
-## Loot in groups
-
-See [Looting](./looting) for loot methods and roll etiquette.
 
 ## References
 

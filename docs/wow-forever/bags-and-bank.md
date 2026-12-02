@@ -20,7 +20,7 @@ Facts as of December 2, 2026 (patch 1.60.1).
 
 ## Free slots
 
-Attach a Battle.net Authenticator to your account to unlock the last 4 backpack slots. It costs nothing and is the cheapest upgrade in the game.
+Attach a Battle.net Authenticator to your account to unlock the last 4 backpack slots.
 
 ## Reagent bag slot
 

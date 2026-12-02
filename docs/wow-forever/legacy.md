@@ -31,10 +31,8 @@ Facts as of December 2, 2026 (patch 1.60.1).
 | Adventure | 2 | Adventure milestones |
 
 ::: info Class milestones
-Warcraft Tavern lists the class milestones as levels 25, 45 and 60. warcraft.wiki.gg lists 25, 40 and 60. Check in game.
+Level 25 and level 60 are confirmed. The sources disagree on the middle milestone, so it stays open until it is confirmed.
 :::
-
-Because points are account-wide, leveling alts of other classes and maxing professions is the fastest way to gain Legacy.
 
 ## Professions tree
 

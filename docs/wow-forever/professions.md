@@ -28,8 +28,6 @@ Facts as of December 2, 2026 (patch 1.60.1).
 | Expert | Level 20, skill 125 | 225 |
 | Artisan | Level 35, skill 200 | 300 |
 
-Train the next tier before you hit the cap of your current one, or skill-ups are wasted.
-
 ## Skill-up colors
 
 | Recipe or node color | Chance to gain a point |

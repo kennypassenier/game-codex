@@ -31,8 +31,6 @@ How things work in Forever, written for new players.
 | :--- | :--- |
 | [Character basics](/wow-forever/character-basics) | Trainers, weapon skills, talents, dual spec, reputation, new UI |
 | [Experience and leveling](/wow-forever/experience) | XP sources, quest colors, group XP, rested XP, XP buffs |
-| [Looting](/wow-forever/looting) | Loot methods, threshold, Need and Greed, bind types |
-| [Death and durability](/wow-forever/death-and-durability) | Corpse runs, spirit healers, durability loss |
 | [Travel and mounts](/wow-forever/travel-and-mounts) | Riding costs, routes, hearthstone, portals and summons |
 | [Groups and dungeons](/wow-forever/groups-and-dungeons) | LFG tool, attunements, raid sizes, weekly quest |
 | [Bags and bank](/wow-forever/bags-and-bank) | Bag slots, reagent bags, shared bank |

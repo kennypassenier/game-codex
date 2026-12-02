@@ -25,7 +25,7 @@ Facts as of December 2, 2026 (patch 1.60.1).
 | Journeyman | 140 | Star Wood | 5 |
 | Expert | 220 | Thick Logs | 10 |
 
-A bigger campfire lets more players place their objects around it. One player cooks the fire, everyone else brings an object.
+Higher campfire tiers have more object slots.
 
 ## Profession objects
 
@@ -53,12 +53,12 @@ A bigger campfire lets more players place their objects around it. One player co
 | Beast tracking | Track beasts nearby |
 | Crafting stations | Craft away from town |
 
-## How to run a camp
+## Getting the buffs
 
-1. The player with the highest Cooking skill lights the fire.
-2. Everyone else places one object. Duplicate buffs are wasted, so coordinate.
-3. Everyone types `/sit` and waits 1 minute.
-4. Check for "Camp Benefits" on your buff bar, then go.
+1. A player with enough Cooking skill lights a campfire.
+2. Players place their objects at the camp (1 per character).
+3. Sit (`/sit`) for 1 minute inside "Campfire Nearby".
+4. The effects combine into "Camp Benefits" on your buff bar.
 
 The Camp Tent XP buff survives death. See [Experience and leveling](./experience).
 

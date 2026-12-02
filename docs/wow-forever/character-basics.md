@@ -1,6 +1,6 @@
 # Character basics
 
-Things players coming from modern WoW often miss: abilities cost gold, weapon skills have to be leveled and reputation works differently.
+Basics a new Forever player should know: abilities are bought from trainers, weapon skills have to be learned and leveled, and reputation has its own rules.
 
 ## Quick reference
 
@@ -22,13 +22,13 @@ Facts as of December 2, 2026 (patch 1.60.1).
 
 ## Class trainers
 
-Your spells do not unlock automatically. Visit your class trainer every couple of levels and buy the new ranks. Budget gold for it, especially in the 20s and 30s.
+Your abilities do not unlock automatically. You buy them from your class trainer.
 
-Class trainers also handle talent resets, dual spec and Legacy respecs. See [Legacy](./legacy).
+Class trainers also sell dual spec and handle Legacy respecs. See [Legacy](./legacy).
 
 ## Weapon skills
 
-Each weapon type has its own skill. You have to learn a new weapon type before you can use it, and a fresh weapon skill starts low, so you miss more until you level it by fighting with that weapon.
+Each weapon type has its own skill. You have to learn a weapon type before you can use it, and the skill levels up as you fight with that weapon.
 
 ## Talents and dual spec
 
@@ -53,9 +53,9 @@ Each weapon type has its own skill. You have to learn a new weapon type before y
 | Edit Mode | Move and resize UI elements without addons |
 | Mouseover casting | Cast on the unit under your cursor |
 | Library books | Collect and turn in books for quests and rewards |
-| Chronoboon Displacer | Stores world buffs; works in the open world and dungeons, not in raids |
+| Chronoboon Displacer | World buff item; works in the open world and dungeons, world buffs are removed inside raids |
 
 ## References
 
 - [warcraft.wiki.gg: World of Warcraft: Forever](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever)
-- [Warcraft Tavern: WoW Forever overview](https://www.warcrafttavern.com/forever/)
+- [Warcraft Tavern: WoW Forever overview](https://www.warcrafttavern.com/forever/guides/overview/)

@@ -66,8 +66,6 @@ export default withMermaid({
                     items: [
                         { text: 'Character basics', link: '/wow-forever/character-basics' },
                         { text: 'Experience and leveling', link: '/wow-forever/experience' },
-                        { text: 'Looting', link: '/wow-forever/looting' },
-                        { text: 'Death and durability', link: '/wow-forever/death-and-durability' },
                         { text: 'Travel and mounts', link: '/wow-forever/travel-and-mounts' },
                         { text: 'Groups and dungeons', link: '/wow-forever/groups-and-dungeons' },
                         { text: 'Bags and bank', link: '/wow-forever/bags-and-bank' },
