@@ -12,7 +12,24 @@ My WoW Forever characters, their professions and their role in the setup. Each a
 | [Flip Kowlier](./flip-kowlier) | Warrior | 21 | Skinning, Mining (becomes Blacksmithing) | – | Blacksmithing |
 | [Keira Quietly](./keira-quietly) | Rogue | 7 | Skinning | – | Open |
 
-Levels and skills as of December 19, 2026. Seven more characters are still low level: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake, Lionel Mercy, Robert Mosuse, Sabine Hagedoren and Simon Mignolet. The goal is every class and every profession on the account.
+Levels and skills as of December 19, 2026. The goal is every class and every profession on the account.
+
+### New alts
+
+Created on December 19, 2026; professions not chosen yet unless noted.
+
+| Character | Class | Note |
+| :--- | :--- | :--- |
+| Spark Twain | Shaman | – |
+| Pray Romano | Priest | – |
+| Kevin Dart | Hunter | – |
+| Aura Dern | Paladin | – |
+| Stephen Coldbert | Mage | – |
+| Mace Jones | Warrior | – |
+| Henry Hoard | Warrior | Bank character |
+| Grim Burton | Warlock | Candidate for Enchanting |
+
+Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake, Lionel Mercy, Robert Mosuse, Sabine Hagedoren and Simon Mignolet. Seidr Isgandr and Jason Baitman were deleted.
 
 ## Professions on the account
 

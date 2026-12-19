@@ -85,6 +85,8 @@ export default withMermaid({
                         { text: 'Backup and restore', link: '/wow-forever/setup/backup-and-restore' },
                         { text: 'Addon inventory', link: '/wow-forever/setup/addon-inventory' },
                         { text: 'Addon categories', link: '/wow-forever/setup/addon-categories' },
+                        { text: 'Addon features', link: '/wow-forever/setup/features/' },
+                        { text: 'Features: combat', link: '/wow-forever/setup/features/combat' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]

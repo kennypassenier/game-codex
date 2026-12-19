@@ -30,6 +30,7 @@ How my WoW Forever client is set up: addons, game settings, screen layout, mouse
 | [Backup and restore](./backup-and-restore) | Where the client keeps its files, how to back up and restore |
 | [Addon inventory](./addon-inventory) | Every installed addon, its modules and its category |
 | [Addon categories](./addon-categories) | Requirements per category and the owner addon |
+| [Addon features](./features/) | Every feature of every addon, per area of the game |
 | [Game settings](./game-settings) | Blizzard options, tab by tab |
 | [UI layout](./ui-layout) | Screen map per situation |
 
@@ -50,4 +51,4 @@ Every addon page under this section uses the same structure:
 
 | Date | Change |
 | :--- | :--- |
-| 2026-12-19 | Full backup of `WTF` and `Interface`; setup section created |
+| 2026-12-19 | Full backup of `WTF` and `Interface`; setup section created; feature inventory started with combat |

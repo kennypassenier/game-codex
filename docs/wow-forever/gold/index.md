@@ -1,6 +1,6 @@
 # Gold making
 
-How I make gold in WoW Forever (EU, Normal ruleset), with as little effort and risk as possible. The focus is the auction house with TradeSkillMaster, fed by my own gathering and crafting.
+How I make gold in WoW Forever (EU, Normal ruleset, Horde), with as little effort and risk as possible. The focus is the auction house with TradeSkillMaster, fed by my own gathering and crafting.
 
 ## Strategy
 

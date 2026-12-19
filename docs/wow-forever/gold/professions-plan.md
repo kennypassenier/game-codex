@@ -1,6 +1,6 @@
 # Professions plan
 
-Which character gets which profession, and which profession cooldown each one runs. The main gathers; the alts process and run cooldowns. Current professions are on [Characters](../characters/).
+Which character gets which profession, and which profession cooldown each one runs. The main gathers; the alts process and run cooldowns. Direction: Skinning on every character, plus one other profession. Current professions are on [Characters](../characters/).
 
 ## Plan
 
@@ -11,7 +11,9 @@ Which character gets which profession, and which profession cooldown each one ru
 | Laura Tesoro | Skinning, Tailoring | Keep Tailoring; Skinning may make room later | Tailoring 230: Mooncloth cooldown |
 | Flip Kowlier | Skinning, Mining | Skinning, Blacksmithing | Blacksmithing |
 | Keira Quietly | Skinning | Open | Candidate for Mining or Alchemy |
-| Other characters | – | After the roster is known | Alchemy, Enchanting, Engineering, Mining |
+| Grim Burton (warlock) | – | Skinning, Enchanting (candidate) | Enchanting |
+| Henry Hoard (warrior) | – | – | Bank character at the auction house |
+| Other new alts | – | Skinning plus one crafting profession | Alchemy, Engineering, Mining still open |
 
 Status: <Badge type="warning" text="Proposal" />
 
