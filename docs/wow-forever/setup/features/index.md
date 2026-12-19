@@ -6,7 +6,7 @@ Features come from the addons' own code (modules, settings pages, option keys). 
 
 ## Rule for overlap
 
-Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: IceHUD for the HUD, threat bar, druid mana and swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags. TradeSkillMaster and Auctionator for the auction house.
+Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: IceHUD for the HUD, threat bar, druid mana and swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags; Chattynator for chat. TradeSkillMaster and Auctionator for the auction house.
 
 ## Elements to keep
 
@@ -25,7 +25,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | Area | Addons involved | Status |
 | :--- | :--- | :--- |
 | [Combat](./combat) | IceHUD, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
-| Chat and social | None installed (Prat and WIM were removed earlier) | <Badge type="info" text="Planned" /> |
+| [Chat and social](./chat) | Chattynator (to install), Naowh Forever: Chat Zones, Trade Filter, Who Zones; Leatrix Plus | <Badge type="warning" text="Draft" /> |
 | [Questing and leveling](./questing) | Questie, RestedXP Guides, What's Training?, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
 | [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
 | [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
