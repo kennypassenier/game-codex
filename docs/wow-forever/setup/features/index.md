@@ -8,6 +8,18 @@ Features come from the addons' own code (modules, settings pages, option keys). 
 
 Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: IceHUD for the HUD, threat bar, druid mana and swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation and trainer help.
 
+## Elements to keep
+
+Elements I use and want to keep, whatever else changes. Identified from screenshots and the addons' own text.
+
+| Element | Addon and module |
+| :--- | :--- |
+| "Skill-up every gather" text at a gathering node | Naowh Forever QoL: Glimmer |
+| Bag space bar ("36/90 free") with items and vendor prices | Naowh Forever QoL: Loot, Bag Space |
+| Bar with four icons (book, ring, chest, map with a red cross) | Naowh Forever QoL, most likely Loot; to confirm in game |
+| Item buttons next to it (stack of two, flask) | Most likely Naowh Forever QoL: Quest Items; to confirm in game |
+| Buff reminder bar above action bar 3 | ForeverBuffed |
+
 ## Areas
 
 | Area | Addons involved | Status |
@@ -15,7 +27,7 @@ Where two addons do the same thing, Naowh Forever is preferred. Exceptions are r
 | [Combat](./combat) | IceHUD, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
 | Chat and social | None installed (Prat and WIM were removed earlier) | <Badge type="info" text="Planned" /> |
 | [Questing and leveling](./questing) | Questie, RestedXP Guides, What's Training?, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
-| Maps and navigation | Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap | <Badge type="info" text="Planned" /> |
+| [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
 | Bags and inventory | Baganator, Syndicator, Naowh Forever: Bags | <Badge type="info" text="Planned" /> |
 | Auction house and gold | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="info" text="Planned" /> |
 | Professions | Naowh Forever: Professions, RestedXP Professions, ForeverFishing | <Badge type="info" text="Planned" /> |

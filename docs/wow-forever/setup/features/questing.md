@@ -11,7 +11,7 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | Function | RestedXP Guides | Questie | Naowh Forever | Other | Owner |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Step-by-step leveling guide | Used | – | – | – | RestedXP |
-| Quest givers and objectives on map and minimap | Available (waypoints, arrow) | Used | Available (Discovery: quest, objective and minimap pins) | – | Questie |
+| Quest givers and objectives on map and minimap | Available (waypoints, arrow) | Used: switch map and minimap icons off | Available (Discovery: quest givers, objectives, minimap; Tracked Quests Only off) | – | Naowh Forever |
 | Quest tracker | Guide window shows the current steps | Used | – | Blizzard tracker | Questie |
 | Accept and turn in quests automatically | Used | Available (Auto module) | Available (QoL: Quest Automation; state to check in game) | Leatrix Plus: off | RestedXP |
 | Choose quest rewards | Used (reward automation): switch off | – | Available (QoL: Reward List) | Leatrix Plus: off | Chosen by hand |
@@ -57,7 +57,7 @@ The Questie tracker listed 26 quests across five zones in a screenshot from Dece
 ## Overlap to resolve
 
 1. **Quest automation:** RestedXP does it; Leatrix Plus is already off. Naowh's Quest Automation and Questie's Auto module stay off, so only one addon clicks through quest windows.
-2. **Map pins:** Questie owns quest pins. Naowh Discovery's quest pins stay off; its pins for books, the sleeping bag and attunements are unique and can stay.
+2. **Map pins:** Naowh Discovery owns quest pins; Questie's map icons go off. See [Maps and navigation](./maps).
 3. **Trainer and talents:** RestedXP, Naowh's Training Planner, Naowh's QoL Trainer and What's Training? overlap; one is enough.
 4. **Quest item buttons:** RestedXP, Questie and Naowh each offer one; one is enough.
 
@@ -71,6 +71,6 @@ The Questie tracker listed 26 quests across five zones in a screenshot from Dece
 | 2026-12-19 | Talents come from Naowh Forever's Training Planner, where the builds are saved |
 | 2026-12-19 | DialogueUI stays |
 | 2026-12-19 | Questie tracker: zones sorted by proximity, completed quests minimized, completed objectives hidden, hidden in combat, minimized in instances, faded; quests in other zones stay visible |
-| 2026-12-19 | Questie keeps the quest pins on the map, because that is the map view in use |
+| 2026-12-19 | Naowh Discovery shows the quest pins: quest givers, and the objectives of every quest in the log, tracked or not, on the world map and the minimap. Questie's map and minimap icons go off. |
 
-Switched off as a result: Naowh QoL Quest Automation, Questie Auto, Naowh QoL Trainer, What's Training?, Naowh Discovery quest and objective pins.
+Switched off as a result: Naowh QoL Quest Automation, Questie Auto, Naowh QoL Trainer, What's Training?, Questie map and minimap icons.
