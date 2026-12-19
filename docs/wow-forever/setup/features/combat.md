@@ -2,25 +2,30 @@
 
 Everything shown during a fight: health and power, target, cast bars, combo points, threat, swing timer, debuffs and buff reminders. Five addons work in this area, and most functions are covered two or three times.
 
+::: warning Combat restrictions in Forever
+WoW Forever uses the addon restrictions of the modern client: during combat, addons can see and act on less information, especially about buffs and debuffs. WeakAuras does not work for this reason. The game has its own Cooldown Manager (`/cdm`), Damage Meter and Swing Timer instead, switched on under Advanced Options and placed with Edit Mode. Source: [Icy Veins, October 30, 2026](https://www.icy-veins.com/wow-forever/news/no-weakauras-in-wow-forever-heres-what-to-use-instead/).
+:::
+
 ## Who does what
 
 **Used** means switched on in my saved settings. **Available** means the addon has the feature, but it is off or its state is not recorded.
 
-| Function | IceHUD | Threat Plates | Naowh Forever: Combat | Other | Proposed owner |
+| Function | IceHUD | Threat Plates | Naowh Forever: Combat | Other | Owner |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Own health and mana | Used (arcs around the character) | – | – | Blizzard player frame | IceHUD |
-| Druid mana while in a form | Available (Alt Mana, Druid Energy used) | – | Available (Druid Mana) | – | IceHUD |
+| Druid mana while in a form | Available (Player Alt Mana: shows mana while shapeshifted) | – | Available (Druid Mana) | – | IceHUD |
 | Target health and mana | Used | Used (nameplate) | – | Blizzard target frame | IceHUD + nameplate |
 | Cast bars | Used (own and target) | Available (on nameplates) | – | Blizzard cast bar | IceHUD |
+| Cooldowns and buffs to watch | Available (Custom Bar for an aura, Custom CD Bar for a cooldown) | – | – | Blizzard Cooldown Manager; GlowingBars highlights ready cooldowns | Blizzard Cooldown Manager + GlowingBars; IceHUD custom bars to test |
 | Global cooldown | Used | – | – | – | IceHUD |
 | Combo points | Available (Combo Points Bar) | Used (on the target's nameplate) | – | Blizzard target frame | Threat Plates |
 | Threat color per enemy | – | Used (core feature) | – | – | Threat Plates |
-| Threat on current target | Used (Threat bar) | Available (Threat widget) | – | – | Open |
-| Threat list of the group | – | – | Used (Threat Meter, seen in game) | – | Naowh Forever, in groups |
-| Swing timer | Available (Swing Timer) | – | Available (Swing Timer) | – | Open |
+| Threat on current target | Used (Threat bar) | Available (Threat widget) | – | – | IceHUD |
+| Threat list of the group | – | – | Used (Threat Meter, seen in game) | – | None: switch off |
+| Swing timer | Available (Swing Timer) | – | Available (Swing Timer) | Blizzard Swing Timer (Advanced Options) | IceHUD, or Blizzard |
 | Debuffs on the target | Available (Target Info) | Available (Auras widget) | Available (Raid Debuffs: Sunder Armor, Faerie Fire, Demoralizing Roar and more) | – | Open |
 | Quest mobs marked | – | Used (Quest widget) | – | Questie | Threat Plates |
-| Missing buffs | – | – | Available (Aura Buffs) | ForeverBuffed; GlowingBars | Open |
+| Missing buffs | – | – | Available (Aura Buffs) | ForeverBuffed; GlowingBars | ForeverBuffed (bar), GlowingBars (buttons) |
 | Consumables | – | – | Available (Consumable Bar) | ForeverBuffed | Open |
 | Paladin blessings | – | – | Available (Blessings; on in some saved profiles) | – | Naowh Forever, paladins only |
 | Gear sets | – | – | Available (Gear Sets; on in some saved profiles) | – | Naowh Forever |
@@ -49,3 +54,35 @@ Everything shown during a fight: health and power, target, cast bars, combo poin
 5. **Missing buffs are offered three times.** ForeverBuffed, Naowh's Aura Buffs and GlowingBars overlap; GlowingBars highlights buttons, the other two show a reminder.
 6. **Blizzard's player and target frames** duplicate IceHUD; hiding them is decided in [UI layout](../ui-layout).
 7. **One IceHUD profile for all classes.** A profile per class and role fixes the warrior counter on the druid and enables the [role switch](./#role-switch).
+
+## Decisions
+
+| Date | Decision |
+| :--- | :--- |
+| 2026-12-19 | Threat: IceHUD threat bar and Threat Plates colors only; Naowh Threat Meter off |
+| 2026-12-19 | IceHUD stays the HUD: player bars left of the character, target bars right, as now |
+| 2026-12-19 | Threat Plates stays; combo points on the target's nameplate |
+| 2026-12-19 | Reminders sit in a prominent place outside the center of the screen |
+
+## IceHUD target setup
+
+| Bar | Shows | Color |
+| :--- | :--- | :--- |
+| Player Health | Health | Green, always; low-health color change off |
+| Player Mana | Mana in caster form; energy in Cat Form; rage in Bear Form | Mana blue, energy yellow, rage as now |
+| Player Alt Mana | Mana while in Cat or Bear Form | Blue |
+| Target Health, Target Mana | Same on the right side | Same colors |
+
+Each power type has its own color under IceHUD's Colors page (`PlayerHealth`, `PlayerMana`, `PlayerAltMana`, `PlayerEnergy`, `PlayerRage`, plus the `Min`, `Mid` and `MaxHealthColor` used for the low-health change). Steps follow when the addon is set up.
+
+## Reminders: proposed layout
+
+| When | What | Where |
+| :--- | :--- | :--- |
+| Before a fight | ForeverBuffed bar: missing buffs, food, consumables, repair | Top of the screen, next to the buffs; locked |
+| During a fight | GlowingBars: highlights ready cooldowns, procs, missing buffs and low reagents on the action buttons | On the buttons themselves |
+| During a fight | Blizzard Cooldown Manager: chosen cooldowns and buffs | Small, just below the HUD |
+| Keeping a debuff up (Faerie Fire) | IceHUD Custom Bar on the target's debuff, or the Cooldown Manager | To test in game, given the combat restrictions |
+| Raids only | Naowh Raid Debuffs | Raid profile only |
+
+Naowh Aura Buffs and Naowh Druid Mana switch off: ForeverBuffed and IceHUD already do this.
