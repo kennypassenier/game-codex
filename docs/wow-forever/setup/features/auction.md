@@ -49,15 +49,15 @@ Read from each addon's own code and settings on December 19, 2026.
 | Junk to vendor | Vendoring: Sell Trash, Sell Groups | – | Restock: sell junk | RestedXP (decided) |
 | Craft costs and profit | Crafting with price strings | Reagent costs and profit in the crafting window | Craft costs, best way to sell | TSM; Auctionator's crafting lines as a backup |
 
-## Proposed exception to the overlap rule
+## Exception to the overlap rule
 
-Naowh Forever normally wins overlap. For the auction house I propose an exception, because the gold plan depends on price floors and on the TSM data:
+Naowh Forever normally wins overlap. The auction house is an exception, because the gold plan depends on price floors and on the TSM data:
 
 1. **TSM is the brain:** prices, groups, operations, mailing, vendoring rules and accounting.
 2. **Auctionator is the comfortable window** for browsing, buying and selling single items that are in no group.
 3. **Naowh Market goes off,** so there are no three posting engines, three tooltip blocks and three ledgers.
 
-Status: <Badge type="warning" text="Proposed" /> until I confirm.
+Status: <Badge type="tip" text="Decided" /> on December 19, 2026.
 
 ## Selling without pressing "Sell" per item
 
@@ -87,5 +87,6 @@ TSM keeps an item in one group at a time, so an item is either kept, mailed or s
 | :--- | :--- |
 | Junk goes to the vendor through RestedXP: it sells grey items except those on its own exceptions list, plus items I mark as junk with a right-click (per character) | Decided |
 | Naowh Restock "sell junk" goes off | Decided |
-| TSM brain, Auctionator window, Naowh Market off | Proposed |
+| TSM brain, Auctionator window, Naowh Market off | Decided |
+| Courteney posts on the auction house | Decided for now |
 | Every character on the TSM profile `Personal` | Follows the naming rule |

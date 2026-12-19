@@ -71,10 +71,10 @@ In Auctionator and Naowh Forever, the price lines in tooltips go off, so there i
 | `Mail/Cloth to Laura` | Every cloth (Laura is the tailor) | Mailing "To Laura" |
 | `Mail/Leather to Shania` | Leather Shania needs for leatherworking | Mailing "To Shania" |
 | `Mail/Ore to Flip` | Ore and bars for Flip's blacksmithing | Mailing "To Flip" |
-| `Sell/AH/Herbs` | Herbs I do not need | Auctioning "Materials" |
-| `Sell/AH/Leather` | Leather and hides beyond what Shania needs | Auctioning "Materials" |
-| `Sell/AH/Cooking` | Meat and fish, for example Mystery Meat when it sells above vendor price | Auctioning "Materials" |
-| `Sell/AH/Black Market 5g`, `20g`, `50g` | Materials Mister Graphed also sells | Auctioning "Black Market 5g" and so on |
+| `Sell/AH/Herbs` | Herbs I do not need | Auctioning "Materials", Mailing "To Courteney" |
+| `Sell/AH/Leather` | Leather and hides beyond what Shania needs | Auctioning "Materials", Mailing "To Courteney" |
+| `Sell/AH/Cooking` | Meat and fish, for example Mystery Meat when it sells above vendor price | Auctioning "Materials", Mailing "To Courteney" |
+| `Sell/AH/Black Market 5g`, `20g`, `50g` | Materials Mister Graphed also sells | Auctioning "Black Market 5g" and so on, Mailing "To Courteney" |
 | `Sell/Vendor` | Items worth more at a vendor | Vendoring "Sell" |
 
 The cloth, leather and ore groups follow my professions plan; Shania and Laura have not chosen their second profession yet, so those two groups wait for that choice.
@@ -127,6 +127,9 @@ The items go in once I have read Mister Graphed's list in game.
 | To Laura | Laura Tesoro | 0 | Off |
 | To Shania | Shania Gooris | 0 | Off |
 | To Flip | Flip Kowlier | 0 | Off |
+| To Courteney | Courteney Ox | 0 | Off |
+
+A group can carry one operation per module, so the `Sell/AH` groups have both an auctioning and a mailing operation: on an alt, the Mailing tab sends them to Courteney; on Courteney, the post scan sells them.
 
 ### Vendoring
 
@@ -187,9 +190,9 @@ A round takes about five minutes, at a mailbox and the auction house.
 | `dbmarket` is empty for an item | `first(…)` falls back to the region value; if that is empty too, TSM does not post |
 | Accounting | Weekly in `/tsm`, Ledger: what sold, for how much, what expired |
 
-## Open choices
+## Choices
 
-| Choice | Options |
+| Choice | Decision |
 | :--- | :--- |
-| Who posts | Courteney (plays most) or Henry (bank alt, could live near the auction house) |
+| Who posts | Courteney, for now; alts mail what they sell to her |
 | Mystery Meat | Auction house or vendor, depending on `dbmarket` against `vendorsell` |
