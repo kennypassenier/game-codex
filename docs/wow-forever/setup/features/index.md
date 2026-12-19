@@ -10,7 +10,7 @@ Features come from the addons' own code (modules, settings pages, option keys). 
 | :--- | :--- | :--- |
 | [Combat](./combat) | IceHUD, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
 | Chat and social | None installed (Prat and WIM were removed earlier) | <Badge type="info" text="Planned" /> |
-| Questing and leveling | Questie, RestedXP Guides, What's Training?, Naowh Forever: Discovery and Training Planner, DialogueUI | <Badge type="info" text="Planned" /> |
+| [Questing and leveling](./questing) | Questie, RestedXP Guides, What's Training?, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
 | Maps and navigation | Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap | <Badge type="info" text="Planned" /> |
 | Bags and inventory | Baganator, Syndicator, Naowh Forever: Bags | <Badge type="info" text="Planned" /> |
 | Auction house and gold | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="info" text="Planned" /> |

@@ -87,6 +87,7 @@ export default withMermaid({
                         { text: 'Addon categories', link: '/wow-forever/setup/addon-categories' },
                         { text: 'Addon features', link: '/wow-forever/setup/features/' },
                         { text: 'Features: combat', link: '/wow-forever/setup/features/combat' },
+                        { text: 'Features: questing', link: '/wow-forever/setup/features/questing' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]
