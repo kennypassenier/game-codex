@@ -21,6 +21,24 @@ Where every element sits on screen, per situation, so no two elements overlap. B
 | Bottom | Action bars |
 | Corners | Information that is read now and then: minimap, tracker, chat, meters |
 
+## Principles
+
+- **Symmetry:** player information left of the center line, target information mirrored on the right.
+- **Clarity:** every element has one place and one owner addon; nothing overlaps.
+- **Information when needed:** elements that only matter in a fight or a group appear only then.
+
+The screen is 3840 × 2160 (`GxFullscreenResolution`, render scale 1); positions are planned on that grid.
+
+## How elements are placed
+
+| Element | How it is placed |
+| :--- | :--- |
+| Addon frames | Exact position and scale written in the addon's saved settings, with the game closed and a backup made; checked in game afterwards |
+| Naowh Forever frames | Its own layout editor; positions are in its saved settings and are set the same way where possible |
+| Blizzard frames | Edit Mode layout `Personal` (renamed from `test`), placed in game |
+
+Changes are made one addon at a time.
+
 ## Method
 
 1. One screenshot of the current screen per situation.

@@ -63,6 +63,8 @@ WoW Forever uses the addon restrictions of the modern client: during combat, add
 | 2026-12-19 | IceHUD stays the HUD: player bars left of the character, target bars right, as now |
 | 2026-12-19 | Threat Plates stays; combo points on the target's nameplate |
 | 2026-12-19 | Reminders sit in a prominent place outside the center of the screen |
+| 2026-12-19 | ForeverBuffed bar stays above action bar 3 |
+| 2026-12-19 | Expiring auras are watched on the nameplates, with a subtle highlight before they run out |
 
 ## IceHUD target setup
 
@@ -79,10 +81,11 @@ Each power type has its own color under IceHUD's Colors page (`PlayerHealth`, `P
 
 | When | What | Where |
 | :--- | :--- | :--- |
-| Before a fight | ForeverBuffed bar: missing buffs, food, consumables, repair | Top of the screen, next to the buffs; locked |
+| Before a fight | ForeverBuffed bar: missing buffs, food, consumables, repair | Where it is now: above action bar 3, bottom center (`BOTTOM`, x 26.5, y 140.5, icons 40, locked) |
 | During a fight | GlowingBars: highlights ready cooldowns, procs, missing buffs and low reagents on the action buttons | On the buttons themselves |
 | During a fight | Blizzard Cooldown Manager: chosen cooldowns and buffs | Small, just below the HUD |
-| Keeping a debuff up (Faerie Fire) | IceHUD Custom Bar on the target's debuff, or the Cooldown Manager | To test in game, given the combat restrictions |
+| Debuffs and buffs running out | Threat Plates auras on the nameplate: only mine, time left, cooldown spiral, and Highlight Expiring (color and flash below a set number of seconds) | On the nameplates, as now; subtle until an aura is about to expire |
+| Keeping a debuff up (Faerie Fire) | Threat Plates expiring highlight first; IceHUD Custom Bar or the Cooldown Manager as an extra | To test in game, given the combat restrictions |
 | Raids only | Naowh Raid Debuffs | Raid profile only |
 
 Naowh Aura Buffs and Naowh Druid Mana switch off: ForeverBuffed and IceHUD already do this.

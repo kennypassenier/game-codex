@@ -25,18 +25,27 @@ Courteney plays every role, so the interface needs a tank, a DPS and a heal vers
 
 | Addon | Profile system | Switch in a macro | Status |
 | :--- | :--- | :--- | :--- |
-| IceHUD | AceDB profiles (`IceCoreDB`) | `/run IceHUD.db:SetProfile("Tank")` | To test |
-| Threat Plates | AceDB profiles (`ThreatPlatesDB`) | `/run TidyPlatesThreat.db:SetProfile("Tank")` | To test |
+| IceHUD | AceDB profiles (`IceCoreDB`) | `/run IceHUD.db:SetProfile("Personal-Tank")` | To test |
+| Threat Plates | AceDB profiles (`ThreatPlatesDB`) | `/run TidyPlatesThreat.db:SetProfile("Personal-Tank")` | To test |
 | Naowh Forever | Own profile system with a switch function | To find out | To test |
 | Blizzard Edit Mode | Layouts; one custom layout exists ("test") | Chosen in Edit Mode | To test |
 
 ## Profiles per addon
 
-Goal: the same setup on every character, with a separate profile only where Courteney needs her own (for example Baganator's bag sections for her resto, bear and cat gear).
+Goal: the same setup on every character, with a separate profile only where a character or role needs one.
+
+### Naming rule
+
+| Profile | Use |
+| :--- | :--- |
+| `Personal` | The base profile on every character. Where an addon already has a `Personal` profile, it stays the base. |
+| `Personal-<variant>` | A copy of `Personal` with changes, for example `Personal-Courteney` (Baganator sections for her resto, bear and cat gear), `Personal-Tank`, `Personal-Heal` |
+
+A layout or profile named `test` is renamed to `Personal`; this applies to the Edit Mode layout `test`.
 
 | Kind | Addons | What it means |
 | :--- | :--- | :--- |
-| Profiles | IceHUD, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Profiles named `Main` (Courteney) and `Alts`; a new character picks `Alts` |
+| Profiles | IceHUD, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Every character uses `Personal`; variants follow the naming rule below |
 | Account-wide only | Leatrix Plus, Leatrix Maps, BlizzMove, BugSack, BugGrabber, DialogueUI, LayerSwap, MinimapButtonButton, Hunter Ammo Forever, Syndicator, TSM App Helper | One setting for every character automatically |
 | Account-wide plus character data | ForeverBuffed, GlowingBars, GearQuest Forever, Plumber, Forever Dungeon Journal, Forever Dungeon Routes, Attune, Auctionator, What's Training?, RestedXP Professions | Settings shared; per character only progress or small choices |
 
