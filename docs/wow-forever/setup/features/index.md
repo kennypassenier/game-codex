@@ -28,7 +28,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | Chat and social | None installed (Prat and WIM were removed earlier) | <Badge type="info" text="Planned" /> |
 | [Questing and leveling](./questing) | Questie, RestedXP Guides, What's Training?, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
 | [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
-| Bags and inventory | Baganator, Syndicator, Naowh Forever: Bags | <Badge type="info" text="Planned" /> |
+| [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
 | Auction house and gold | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="info" text="Planned" /> |
 | Professions | Naowh Forever: Professions, RestedXP Professions, ForeverFishing | <Badge type="info" text="Planned" /> |
 | Gear | GearQuest Forever, Naowh Forever: BiS List | <Badge type="info" text="Planned" /> |

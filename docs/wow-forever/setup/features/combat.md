@@ -26,7 +26,7 @@ WoW Forever uses the addon restrictions of the modern client: during combat, add
 | Debuffs on the target | Available (Target Info) | Available (Auras widget) | Available (Raid Debuffs: Sunder Armor, Faerie Fire, Demoralizing Roar and more) | – | Open |
 | Quest mobs marked | – | Used (Quest widget) | – | Questie | Threat Plates |
 | Missing buffs | – | – | Available (Aura Buffs) | ForeverBuffed; GlowingBars | ForeverBuffed (bar), GlowingBars (buttons) |
-| Consumables | – | – | Available (Consumable Bar) | ForeverBuffed | Open |
+| Consumables | – | – | Available (Consumable Bar) | ForeverBuffed; Naowh QoL Restock Reminder (used: "Restock — Food 3 left" in the screen center) | Open |
 | Paladin blessings | – | – | Available (Blessings; on in some saved profiles) | – | Naowh Forever, paladins only |
 | Gear sets | – | – | Available (Gear Sets; on in some saved profiles) | – | Naowh Forever |
 | Action button highlights | – | – | – | GlowingBars: missing buffs, procs, low reagents, ready cooldowns | GlowingBars |

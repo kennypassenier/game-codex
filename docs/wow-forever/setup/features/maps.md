@@ -40,10 +40,10 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | MinimapButtonButton | Can go: Naowh QoL has Minimap Buttons | – |
 | BlizzMove | Can go: Naowh QoL has Move Windows | Check that Naowh moves every window BlizzMove does |
 | Questie | Stays for the tracker only; map and minimap icons off | Naowh owns the pins |
-| OpenMap | Stays for the stitched world map; its quest layer must show Naowh's pins or be off | To check: which source "auto" picks |
+| OpenMap | Stays for the stitched world map; its quest layer shows Naowh's pins or goes off (agreed) | To check: which source "auto" picks |
 | Shortest Path Forever | Stays for route planning; its transport times overlap Naowh | – |
 | GatherMate2 | Stays; the three retail storage modules go | – |
-| RareScanner | Choice: RareScanner also finds treasures and events; Naowh Discovery has rare pins and an alert | To decide |
+| RareScanner | Liked: marks the rare instantly, shows an icon above its head when selected, and plays a horn sound. Naowh Discovery has rare pins and an alert | To test side by side |
 
 ## Current settings worth knowing
 
@@ -53,3 +53,11 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | Leatrix Maps | Off | Coordinates, map scale, unlock map, opposing faction points |
 | OpenMap | Quests | All quests on, quest source `auto`, dungeon quests on |
 | OpenMap | Other | Player arrow, boats, gap fills, waypoints, dungeon bosses and maps, full width |
+
+## Decisions
+
+| Date | Decision |
+| :--- | :--- |
+| 2026-12-19 | Naowh Discovery owns quest pins on the map and minimap |
+| 2026-12-19 | OpenMap stays; its quest layer uses Naowh's pins or is switched off |
+| 2026-12-19 | Rares: RareScanner and Naowh Discovery are tested side by side before choosing |
