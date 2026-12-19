@@ -14,7 +14,8 @@ Sections and pages that are planned but not written yet. Pages are added as I co
 | Raids | <Badge type="warning" text="Planned" /> | Attunements, boss notes, loot |
 | PvP | <Badge type="warning" text="Planned" /> | Battlegrounds and rewards |
 | Collections | <Badge type="warning" text="Planned" /> | Mounts, transmog, toys, companions |
-| Addons & macros | <Badge type="warning" text="Planned" /> | Addon list and setup, macros |
+| Addons & macros | <Badge type="tip" text="In progress" /> | [Setup](/wow-forever/setup/), [Controls](/wow-forever/controls/g502-setup), [Characters](/wow-forever/characters/) |
+| Gold making | <Badge type="tip" text="In progress" /> | [Gold making](/wow-forever/gold/) |
 
 The general rules for professions, PvP, dungeons and transmog are already on the [mechanics pages](/wow-forever/#game-mechanics). The planned pages above go deeper.
 

@@ -76,6 +76,47 @@ export default withMermaid({
                         { text: 'PvP and honor', link: '/wow-forever/pvp' },
                         { text: 'Transmog', link: '/wow-forever/transmog' }
                     ]
+                },
+                {
+                    text: 'Setup',
+                    collapsed: false,
+                    items: [
+                        { text: 'Overview', link: '/wow-forever/setup/' },
+                        { text: 'Backup and restore', link: '/wow-forever/setup/backup-and-restore' },
+                        { text: 'Addon inventory', link: '/wow-forever/setup/addon-inventory' },
+                        { text: 'Addon categories', link: '/wow-forever/setup/addon-categories' },
+                        { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
+                        { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
+                    ]
+                },
+                {
+                    text: 'Controls',
+                    collapsed: false,
+                    items: [
+                        { text: 'G502 setup', link: '/wow-forever/controls/g502-setup' },
+                        { text: 'Keybind scheme', link: '/wow-forever/controls/keybind-scheme' }
+                    ]
+                },
+                {
+                    text: 'Characters',
+                    collapsed: false,
+                    items: [
+                        { text: 'Roster', link: '/wow-forever/characters/' },
+                        { text: 'Courteney Ox', link: '/wow-forever/characters/courteney-ox' },
+                        { text: 'Shania Gooris', link: '/wow-forever/characters/shania-gooris' },
+                        { text: 'Laura Tesoro', link: '/wow-forever/characters/laura-tesoro' },
+                        { text: 'Flip Kowlier', link: '/wow-forever/characters/flip-kowlier' },
+                        { text: 'Keira Quietly', link: '/wow-forever/characters/keira-quietly' }
+                    ]
+                },
+                {
+                    text: 'Gold making',
+                    collapsed: false,
+                    items: [
+                        { text: 'Overview', link: '/wow-forever/gold/' },
+                        { text: 'TSM setup', link: '/wow-forever/gold/tsm-setup' },
+                        { text: 'Professions plan', link: '/wow-forever/gold/professions-plan' }
+                    ]
                 }
             ]
         }

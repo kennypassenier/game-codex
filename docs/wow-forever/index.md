@@ -41,6 +41,17 @@ How things work in Forever, written for new players.
 | [PvP and honor](/wow-forever/pvp) | Honor, Rank Points, ranks 1 to 14, season journey |
 | [Transmog](/wow-forever/transmog) | Collecting appearances, rules, opting out |
 
+### My setup
+
+How my own client, characters and gold making are set up.
+
+| Page | Content |
+| :--- | :--- |
+| [Setup](/wow-forever/setup/) | Backup, addon inventory, addon categories, game settings, UI layout |
+| [Controls](/wow-forever/controls/g502-setup) | G502 mouse profile and keybind scheme |
+| [Characters](/wow-forever/characters/) | Roster, professions, macros per character |
+| [Gold making](/wow-forever/gold/) | Strategy, TSM setup, professions plan |
+
 Planned pages are on the [roadmap](/roadmap).
 
 ## References
