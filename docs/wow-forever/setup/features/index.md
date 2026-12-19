@@ -4,6 +4,10 @@ Every feature of every installed addon, grouped by area of the game. Each area p
 
 Features come from the addons' own code (modules, settings pages, option keys). What I use today comes from my saved settings. Both read on December 19, 2026.
 
+## Rule for overlap
+
+Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: IceHUD for the HUD, threat bar, druid mana and swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation and trainer help.
+
 ## Areas
 
 | Area | Addons involved | Status |
