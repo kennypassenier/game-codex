@@ -8,14 +8,15 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 
 | Function | Naowh Forever | Baganator and Syndicator | Other | Owner |
 | :--- | :--- | :--- | :--- | :--- |
-| Bag window | Bags: bags, reagent bag and keyring in one window, with a takeover option | Baganator: used (category view) | – | Open |
+| Bag window | Bags: bags, reagent bag and keyring in one window, with a takeover option | Baganator: used (category view) | – | Baganator (exception) |
 | Bank and guild bank window | Bags: bank window, guild bank | Baganator | – | Same as the bag window |
 | Custom bag sections | Bags: categories | Baganator: used (Resto, Bear, Cat, Alts, Crafting, Equipment, Keyring) | – | Same as the bag window |
 | Sorting | Bags: sorter | Baganator: sort by type, sort on open | – | Same as the bag window |
-| Items of all characters | Bags: alts; Loot: alt dashboard, characters window | Syndicator (data), Baganator (search and tooltips) | – | Open |
+| Items of all characters | Bags: alts; Loot: alt dashboard, characters window | Syndicator (data), Baganator (search and tooltips) | – | Syndicator and Baganator |
 | Bag space bar with items and vendor prices | Loot: Bag Space (used: "36/90 free") | – | – | Naowh Forever |
-| Restock food and drink | Loot: Restock Reminder (used: "Restock — Food 3 left" in the screen center) | – | ForeverBuffed: food and consumables | Open |
-| Sell junk, repair | Loot: Restock (sell junk, auto repair), Scrap List, Destroy Cheapest | – | Leatrix Plus: off | Naowh Forever |
+| Restock food and drink | Loot: Restock Reminder (used: "Restock — Food 3 left" in the screen center) | – | ForeverBuffed: food and consumables | Naowh Forever; place decided in the final layout |
+| Sell junk | Loot: Restock (sell junk), Scrap List | – | RestedXP: used (grey items except its exceptions list, plus items marked as junk); Leatrix Plus: off | RestedXP (exception) |
+| Repair, destroy cheapest junk | Loot: Restock (auto repair), Destroy Cheapest | – | RestedXP: "Delete Cheapest Junk Item" key | Naowh Forever |
 | Durability | Loot: Durability | – | ForeverBuffed: repair | Open |
 | Mail | Loot: Mail, Mail Groups | – | – | Naowh Forever |
 | Bank tools | Loot: Bank Groups, Bank Marker, Bank Move | – | – | Naowh Forever |
@@ -37,8 +38,8 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | Sorting | By type; sort on open on one profile |
 | Icons | Junk greyed out, unusable items marked, quality colors, equipment set border; icon size 37 |
 
-## Overlap to resolve
+## Decisions
 
-1. **Two complete bag windows.** By the rule, Naowh Bags would win. Baganator holds Courteney's custom sections (Resto, Bear, Cat, Alts), so it is a likely exception.
-2. **Restock and buffs.** Naowh's Restock Reminder shows in the center of the screen; the reminder belongs at a less intrusive place, or ForeverBuffed's bar covers food and drink.
-3. **Items across characters.** Syndicator feeds Baganator; Naowh has its own alt overview. Which one stays follows from the bag window.
+1. **Baganator stays the bag window.** It holds Courteney's custom sections (Resto, Bear, Cat, Alts); Syndicator stays as its data source. Naowh Bags goes off.
+2. **RestedXP sells junk.** Naowh Restock "sell junk" goes off, so two addons never sell at the same merchant.
+3. **Restock reminder stays,** but its place on screen is decided in the final layout design.

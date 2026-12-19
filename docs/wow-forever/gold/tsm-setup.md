@@ -1,25 +1,195 @@
 # TSM setup
 
-TradeSkillMaster v4.15.14 is installed with TradeSkillMaster_AppHelper v4.15.1. Without the TSM desktop app, TSM only knows the prices from my own scans.
+How I set up TradeSkillMaster (TSM) and Auctionator for WoW Forever, step by step. TSM is the brain (prices, groups, rules); Auctionator is the comfortable window for single items. Why this split: see [Auction house and gold](../setup/features/auction).
 
-## Steps
+Installed: TradeSkillMaster v4.15.14 and TradeSkillMaster_AppHelper v4.15.1, both with a WoW Forever `.toc`. Checked on December 19, 2026.
 
-- [ ] Install the TSM desktop app and sign in with a free TSM account
-- [ ] Add the WoW Forever region (EU), the Normal ruleset and my faction in the app
-- [ ] In game, run `/tsm sources` and note which price sources are available
-- [ ] Pick a bank character that stays at the auction house
-- [ ] Import the groups and operations below
+::: warning One press per auction
+The game needs a button press for every auction posted, bought or cancelled. TSM and Auctionator take away every other step, but never that one. Scripts that press for me are not allowed.
+:::
 
-## Starting price rules
+## How TSM thinks
 
-Starting points, tuned once there is price data for my faction.
+| Term | Meaning |
+| :--- | :--- |
+| Group | A folder of items, for example `Sell/AH/Herbs`. An item sits in one group at a time per profile. |
+| Operation | A set of rules, for example "post herbs between this minimum and maximum price". |
+| Operation on a group | Which rules apply to the items in that group. A group with no auctioning operation is never posted. |
+| Price string | A small formula for a price, for example `max(150% vendorsell, 110% dbmarket)`. |
+| Price source | A price TSM knows, for example `dbmarket` (market value on my realm) or `vendorsell` (what a vendor pays). |
 
-| Operation | Field | Price string | Meaning |
+## Price sources I use
+
+| Source | Meaning | From |
+| :--- | :--- | :--- |
+| `dbmarket` | Market value on Normal-Horde, my auction house | TSM desktop app |
+| `dbregionmarketavg` | Average market value across Forever-EU | TSM desktop app |
+| `dbregionsaleavg` | Average price items really sold for across Forever-EU | TSM desktop app |
+| `dbminbuyout` | Lowest price at the last app scan | TSM desktop app |
+| `vendorsell` | What a vendor pays | The game |
+| `AtrValue` | Auctionator's last scan | Auctionator |
+
+`first(dbmarket, dbregionmarketavg)` takes the realm value and falls back to the region value when the realm has no data yet; useful on a new ruleset with thin markets.
+
+## Part 1: the desktop app
+
+The app already delivers data: on December 19, 2026 the App Helper held region data for Forever-EU and realm data for Normal-Horde.
+
+- [ ] Open the TSM desktop app and check that it shows WoW Forever, region EU, realm Normal, faction Horde
+- [ ] Set the app to start with Windows and to stay in the tray
+- [ ] Keep the app running while I play; it updates the data and backs up my TSM settings
+- [ ] In game, type `/tsm` and check under Settings, then Price Sources, that the `db…` sources have values
+
+## Part 2: one profile on every character
+
+Today only Courteney uses the profile `Personal`; every other character uses `Default`. Following the naming rule, everyone goes to `Personal`.
+
+- [ ] On every character: `/tsm`, Settings, General, Profiles, choose `Personal`
+- [ ] New characters (Spark, Pray, Kevin, Aura, Stephen, Mace, Henry, Grim): the same at first login
+- [ ] Delete the profile `Default` only when no character uses it any more
+
+Groups and operations belong to the profile, so all characters then share the same lists.
+
+## Part 3: general settings
+
+| Place in `/tsm` Settings | Setting | Value | Why |
 | :--- | :--- | :--- | :--- |
-| Auctioning | Minimum | `max(110% vendorsell, 60% dbmarket)` | Never below vendor price or 60% of market value |
-| Auctioning | Normal | `max(110% vendorsell, 100% dbmarket)` | Post at market value when nobody undercuts |
-| Auctioning | Maximum | `max(110% vendorsell, 200% dbmarket)` | Never above twice the market value |
-| Sniper | Vendor | `vendorsell` | Anything below vendor price is a guaranteed profit |
-| Sniper | Deals | `50% dbmarket` | Real bargains only, for items that sell often |
+| Tooltip | Show TSM lines | On | One block of prices in every tooltip |
+| Tooltip | Lines | Vendor sell, `dbmarket`, `dbregionmarketavg`, `dbregionsaleavg` | Realm price, region price and real sale price |
+| Tooltip | Disenchant and other destroy values | Off for now | No enchanter yet; on once Grim enchants |
+| Tooltip | Operation lines | On for Auctioning and Mailing | The tooltip shows whether an item is kept, mailed or sold |
+| Auctioning | Confirm complete sound | A short sound | I hear when a post or cancel scan is done |
+| Mailing | Resend delay | 1 minute | Unsent items are retried |
 
-<Badge type="warning" text="Planned" /> Groups per profession and import strings.
+In Auctionator and Naowh Forever, the price lines in tooltips go off, so there is one price block.
+
+## Part 4: the groups
+
+| Group | For | Operation |
+| :--- | :--- | :--- |
+| `Keep` | Never sell, never mail: gear sets, items a later guide step needs, Courteney's resto, bear and cat gear | Vendoring "Keep" (selling off) |
+| `Mail/Cloth to Laura` | Every cloth (Laura is the tailor) | Mailing "To Laura" |
+| `Mail/Leather to Shania` | Leather Shania needs for leatherworking | Mailing "To Shania" |
+| `Mail/Ore to Flip` | Ore and bars for Flip's blacksmithing | Mailing "To Flip" |
+| `Sell/AH/Herbs` | Herbs I do not need | Auctioning "Materials" |
+| `Sell/AH/Leather` | Leather and hides beyond what Shania needs | Auctioning "Materials" |
+| `Sell/AH/Cooking` | Meat and fish, for example Mystery Meat when it sells above vendor price | Auctioning "Materials" |
+| `Sell/AH/Black Market 5g`, `20g`, `50g` | Materials Mister Graphed also sells | Auctioning "Black Market 5g" and so on |
+| `Sell/Vendor` | Items worth more at a vendor | Vendoring "Sell" |
+
+The cloth, leather and ore groups follow my professions plan; Shania and Laura have not chosen their second profession yet, so those two groups wait for that choice.
+
+### Filling a group
+
+- [ ] `/tsm`, Groups, select the group
+- [ ] Right side, tab "Ungrouped items": search by name, select, then "Add"
+- [ ] Or with the item in my bags: the same tab lists my bag items first
+- [ ] An item added to a new group leaves its old group by itself
+
+I add items by name in game rather than by item number, so only WoW Forever's own item data is used.
+
+## Part 5: the operations
+
+### Auctioning "Materials"
+
+| Field | Value | Meaning |
+| :--- | :--- | :--- |
+| Minimum price | `max(150% vendorsell, 70% first(dbmarket, dbregionmarketavg))` | Never below 70% of market value, never near vendor price |
+| Normal price | `max(150% vendorsell, 110% first(dbmarket, dbregionmarketavg))` | Price when nobody is cheaper |
+| Maximum price | `max(150% vendorsell, 250% first(dbmarket, dbregionmarketavg))` | Cap, so I never ask an absurd price |
+| When below minimum | Do not post | I keep the items rather than dump them |
+| When above maximum | Post at maximum | – |
+| Undercut | 1 copper | – |
+| Duration | 24 hours | – |
+| Post cap | 5 | At most five auctions per item at once |
+| Keep quantity | 0 | Items to keep go to the `Keep` group |
+| Cancel undercut auctions | On | Cancel scan cancels them; the next post scan reposts |
+| Cancel to repost higher | On, threshold 1 gold | – |
+
+Post cap and stack size are checked at the first post: if WoW Forever posts stackable goods as one listing, only the post cap and quantity count.
+
+### Auctioning "Black Market 5g", "20g", "50g"
+
+A copy of "Materials" with one change: the maximum price is the Black Market price minus a little, because nobody pays more than Mister Graphed asks.
+
+| Operation | Maximum price |
+| :--- | :--- |
+| Black Market 5g | `min(4g 90s, 250% first(dbmarket, dbregionmarketavg))` |
+| Black Market 20g | `min(19g 50s, 250% first(dbmarket, dbregionmarketavg))` |
+| Black Market 50g | `min(49g, 250% first(dbmarket, dbregionmarketavg))` |
+
+The items go in once I have read Mister Graphed's list in game.
+
+### Mailing
+
+| Operation | Target | Keep quantity | Restock |
+| :--- | :--- | :--- | :--- |
+| To Laura | Laura Tesoro | 0 | Off |
+| To Shania | Shania Gooris | 0 | Off |
+| To Flip | Flip Kowlier | 0 | Off |
+
+### Vendoring
+
+| Operation | Enable selling | Enable buying |
+| :--- | :--- | :--- |
+| Keep | Off | Off |
+| Sell | On | Off |
+
+Grey junk is not TSM's job: RestedXP sells it at every merchant.
+
+### Sniper
+
+| Field | Value | Meaning |
+| :--- | :--- | :--- |
+| Maximum price | `max(vendorsell, 50% first(dbmarket, dbregionmarketavg))` | Show auctions below vendor price or below half the market value |
+
+## Part 6: scroll-wheel macro
+
+- [ ] `/tsm`, Settings, Macros (Macro Setup)
+- [ ] Tick: Auctioning post and cancel, Sniper buy, Mailing
+- [ ] Bind: scroll wheel down, no modifier
+- [ ] "Create macro"; TSM confirms "Macro created and scroll wheel bound!"
+
+Scrolling down at the auction house then posts the next item. To test: whether the binding takes over camera zoom outside the auction house; if it does, I bind the macro to a free key instead.
+
+## Part 7: Auctionator next to TSM
+
+| Place in Auctionator settings | Setting | Value |
+| :--- | :--- | :--- |
+| Selling: shortcuts | Post the current item | Space |
+| Selling: shortcuts | Skip the current item | Tab |
+| Selling | Automatically select the next item in your bag | On |
+| Selling | Always show favourite and custom group items | On |
+| Selling | Default posting quantity | 0 (everything) |
+| Selling | Bag items list shown | On |
+| Tooltips | Auction and vendor prices | Off (TSM shows them) |
+
+- [ ] Hide every item of `Keep` and `Mail/…` in the Auctionator bag view (right-click, Hide), so they cannot be posted by accident
+- [ ] Make a custom group `Sell` with the same items as `Sell/AH`, for when I post from Auctionator
+- [ ] In the TSM window, "WoW UI" switches to the default auction window with Auctionator's tabs; the TSM button there switches back
+
+## Part 8: my auction house round
+
+A round takes about five minutes, at a mailbox and the auction house.
+
+1. **Mailbox:** TSM Mailing tab, "Open all"; then "Send" per mail group. Cloth goes to Laura, leather to Shania, ore to Flip.
+2. **Auction house, cancel:** TSM Auctioning tab, select `Sell`, "Run Cancel Scan", scroll until done.
+3. **Auction house, post:** "Run Post Scan" on `Sell`, scroll until done. Items below their minimum price stay in my bags.
+4. **Single items:** "WoW UI", Auctionator Selling tab, Space per item.
+5. **Merchant:** RestedXP sells junk; TSM "Sell Groups" sells `Sell/Vendor`.
+
+## Safety checks
+
+| Check | When |
+| :--- | :--- |
+| A Temporary Economy Hold is active | Do not post or buy; prices are not reliable |
+| The first post scan of a new operation | Post one item, check the price in the tooltip, then the rest |
+| `dbmarket` is empty for an item | `first(…)` falls back to the region value; if that is empty too, TSM does not post |
+| Accounting | Weekly in `/tsm`, Ledger: what sold, for how much, what expired |
+
+## Open choices
+
+| Choice | Options |
+| :--- | :--- |
+| Who posts | Courteney (plays most) or Henry (bank alt, could live near the auction house) |
+| Mystery Meat | Auction house or vendor, depending on `dbmarket` against `vendorsell` |

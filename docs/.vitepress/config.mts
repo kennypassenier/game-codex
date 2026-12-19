@@ -90,6 +90,7 @@ export default withMermaid({
                         { text: 'Features: questing', link: '/wow-forever/setup/features/questing' },
                         { text: 'Features: maps', link: '/wow-forever/setup/features/maps' },
                         { text: 'Features: bags', link: '/wow-forever/setup/features/bags' },
+                        { text: 'Features: auction house', link: '/wow-forever/setup/features/auction' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]
