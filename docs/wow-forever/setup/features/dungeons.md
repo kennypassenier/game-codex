@@ -22,7 +22,7 @@ Two parts together give the report, without extra steps:
 | Part | Addon | What it shows | Automatic |
 | :--- | :--- | :--- | :--- |
 | Run summary | Naowh Forever: Dungeon Journal, Runs | Time, splits per boss, gold, loot value, XP, trash, deaths, loot and Need rolls, personal bests; a run can be shared as a string | Yes, already used (this is the addon that times the bosses) |
-| Who did what | Blizzard's Damage Meter, overall session | Damage, healing and more per player over the whole run; per-spell breakdown after combat | Yes, once it is on and reset at the start of a run |
+| My damage against the other damage dealers | Blizzard's Damage Meter, damage only, overall session | Damage per player over the whole run; per-spell breakdown after combat | Yes, once it is on and reset at the start of a run |
 
 Not possible in game, as far as I found: graphs over a whole run. Rival Damage and Threat Meter shows graphs, but its logs must first be prepared with an HTML helper in the browser, so it is not automatic.
 
@@ -32,7 +32,7 @@ To check in game: whether Blizzard's meter resets the overall session by itself 
 
 | Function | Choice | Why |
 | :--- | :--- | :--- |
-| Damage and healing meter | Blizzard's own Damage Meter (Advanced Options, placed with Edit Mode) | Already on; no extra addon |
+| Damage meter (damage only) | Blizzard's own Damage Meter (Advanced Options, placed with Edit Mode) | Not used today; it needs no extra addon and shows the same data as meter addons |
 | Threat | IceHUD bar and Threat Plates | Decided in the combat area |
 
 ## Installed addons
@@ -56,7 +56,7 @@ Read from each addon's own files on December 20, 2026.
 | Attunements | Attune (no overlap found) |
 | Boss reminders, markers, raid cooldowns, raid shopping list | Naowh Forever: Raid Tools |
 | Report after a run | Naowh Dungeon Journal: Runs, plus Blizzard's Damage Meter overall session |
-| Meter in game | Blizzard Damage Meter |
+| Damage meter in game | Blizzard Damage Meter, damage only (threat stays with IceHUD and Threat Plates) |
 
 ## Decisions
 

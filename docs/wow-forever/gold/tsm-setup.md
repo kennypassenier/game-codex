@@ -56,7 +56,7 @@ Groups and operations belong to the profile, so all characters then share the sa
 | :--- | :--- | :--- | :--- |
 | Tooltip | Show TSM lines | On | One block of prices in every tooltip |
 | Tooltip | Lines | Vendor sell, min buyout, `dbmarket`, `dbregionmarketavg`, `dbregionsaleavg`, region sale rate, region daily sold | Realm price, region price, real sale price and how fast it sells |
-| Tooltip | Disenchant and other destroy values | Off for now | No enchanter yet; on once Grim enchants |
+| Tooltip | Disenchant value | On | Informative: shows what an item's enchanting materials are worth |
 | Tooltip | Operation lines | On for Auctioning and Mailing | The tooltip shows whether an item is kept, mailed or sold |
 | Auctioning | Confirm complete sound | A short sound | I hear when a post or cancel scan is done |
 | Mailing | Resend delay | 1 minute | Unsent items are retried |
@@ -76,7 +76,7 @@ Checked on a screenshot of December 20, 2026 (Ring of Saviors). Every price line
 | The Market: "Over 7 days", Disenchant | Naowh Forever: The Market | Goes with The Market |
 | "Drop chance", "Right-click: menu" | Naowh Dungeon Journal (only on its loot rows) | Stays; not a price |
 
-TSM lines to keep: Vendor Sell Price, Min Buyout, Market Value, Region Market Value Avg, Region Sale Avg, Region Sale Rate and Region Avg Daily Sold (the last two show how fast an item really sells). Disenchant Value stays off until Grim enchants.
+TSM lines to keep: Vendor Sell Price, Min Buyout, Market Value, Region Market Value Avg, Region Sale Avg, Region Sale Rate and Region Avg Daily Sold (the last two show how fast an item really sells). Disenchant Value stays on: informative. Grim can only disenchant what is in his own bags; soulbound gear cannot be mailed or traded to him, so for my other characters the value only counts for gear that is not bound yet (Binds when equipped), which I can mail to Grim.
 
 ## Part 4: the groups
 

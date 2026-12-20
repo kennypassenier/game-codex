@@ -4,6 +4,10 @@ Every feature of every installed addon, grouped by area of the game. Each area p
 
 Features come from the addons' own code (modules, settings pages, option keys). What I use today comes from my saved settings. Both read on December 19, 2026.
 
+## Rule: set once, then automatic
+
+Everything is set up once and then works by itself: no checklists before a dungeon, no steps to remember. Where an addon needs a manual step each time, it loses to one that does not.
+
 ## Rule for overlap
 
 Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: IceHUD for the HUD, threat bar, druid mana and swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags; Chattynator for chat. TradeSkillMaster and Auctionator for the auction house.

@@ -89,3 +89,21 @@ Each power type has its own color under IceHUD's Colors page (`PlayerHealth`, `P
 | Raids only | Naowh Raid Debuffs | Raid profile only |
 
 Naowh Aura Buffs and Naowh Druid Mana switch off: ForeverBuffed and IceHUD already do this.
+
+## Nameplates compared
+
+Checked on the addons' CurseForge pages on December 20, 2026; all three list WoW Forever.
+
+| | Threat Plates (used) | Plater | Platynator |
+| :--- | :--- | :--- | :--- |
+| Combo points on the nameplate | Yes, used | Not on its page | Not on its page |
+| Threat color | Yes | Yes | Yes |
+| Threat percentage | Yes, used | Not on its page | Not on its page |
+| Auras with expiring highlight | Yes | Aura tracking | Not on its page |
+| Quest mobs | Yes, used | – | Yes |
+| Profiles | AceDB, fits the `Personal` rule | Profiles through the WeakAuras Companion app | Shared styles |
+| Last update | December 1, 2026 | December 18, 2026 | October 26, 2026 |
+
+Threat Plates stays: it is the only one confirmed to show combo points and threat percentage, the two things I use it for most.
+
+Sources: [Threat Plates](https://www.curseforge.com/wow/addons/tidy-plates-threat-plates), [Plater](https://www.curseforge.com/wow/addons/plater-nameplates), [Platynator](https://www.curseforge.com/wow/addons/platynator).

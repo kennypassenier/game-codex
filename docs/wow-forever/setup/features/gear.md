@@ -66,9 +66,33 @@ The BiS List also helps with loot rolls, from the list I use at that moment:
 | Marks on tooltips | The item's rank on my list | On |
 | Other Specs on Tooltips | Every other spec's rank, from Naowh's built-in pre-raid lists | Off: not from Icy Veins, so not accurate by my rule |
 
-Need etiquette: I Need only on an item of the list for the spec I play in that group. Before a run, I pick the list of that spec in `/nfbis` (for Courteney: the bear list when I tank, the cat list when I deal damage). The badge then only shows main-spec picks; an item without a star is Greed for me.
+Need etiquette: I Need only on an item for the spec I play. The star follows the list in use, and the upgrade marks below follow my spec, so there is no list to pick before a run.
 
 To check in game: that the badge follows the list in use and not the class list.
+
+## While leveling
+
+Icy Veins' lists are for level 60 only. While leveling, the BiS List does it by itself, against what I wear:
+
+| Feature | What it does | Set once |
+| :--- | :--- | :--- |
+| Auto list ("Generate BiS List") | Per spec, the best items for my level (up to 5 levels ahead), from what I wear, the spec's rankings, its leveling lists and the Journal's drops; refilled by itself when I level or change gear; what I wear competes, so it never asks for worse | Press "Generate BiS List" once per character |
+| Upgrade Marks (Stat Weights) | An arrow and percent on the item itself, compared to what I wear: on loot rolls, the loot window, quest rewards, merchants and the auction house | Turn on once; account-wide |
+| Upgrades on Tooltips | The same as a line in the tooltip, with what the item is weighed against | Turn on once |
+
+The weights behind the percent are Naowh's defaults, simmed on MythicSim's Forever engine per spec. Icy Veins has no leveling lists and gives stat priorities, not weights, so for leveling this is the most accurate source available in game.
+
+Spec: Naowh picks it by itself from the talent tree with the most points, per character. To check in game for Courteney: whether Feral is read as Cat or Bear, and whether the role switch can set it.
+
+### Need rule
+
+| On the roll frame | Meaning | Roll |
+| :--- | :--- | :--- |
+| Star (Roll Badge) | On my list for the spec I play | Need |
+| Arrow with a percent (Upgrade Mark) | Upgrade for my spec over what I wear | Need |
+| Nothing | Not for my spec, or not better than what I wear | Greed or pass |
+
+Nothing to do before a dungeon: the marks follow my level, my gear and my spec by themselves.
 
 ## Lists to make
 
