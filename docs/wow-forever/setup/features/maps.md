@@ -31,6 +31,21 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | Square minimap | – | Leatrix Plus: Square Minimap (used) | Leatrix Plus |
 | Move Blizzard windows | QoL: Move Windows | BlizzMove | Naowh Forever |
 
+## Navigation wishes
+
+| Wish | Answer | Addon | To check in game |
+| :--- | :--- | :--- | :--- |
+| Route to a service (flight master, bank, repair, dungeon door) | The "Nearby services" tab in the world map's quest log: nearest first, with travel time; one click starts the route | Shortest Path Forever (used) | – |
+| Route to an NPC that is not in that list | The same tab's search box takes any NPC, item, group or instance by name (it reads QuestieDB, which is installed); also Shift-click anywhere on the map, or `/way zone x y` | Shortest Path Forever | That a typed NPC name gives a route |
+| See which areas are still unexplored | Unexplored areas drawn darkened on the world map instead of blank; Shift-click a dark area to route there | Naowh Forever: Unexplored, with Shortest Path Forever | Leatrix Maps' Reveal Map hides the difference today, so it goes off with Leatrix Maps |
+| Every flight master, also far away and not yet learned | A reminder per zone: "Learn the `<zone>` flight point"; flight masters on the map with their routes; Shift-click one to route there | Naowh Forever: Flight Point (on), Shortest Path Forever: flight pins | Which of the two shows flight points I have not learned |
+
+### Exploring and Legacy points
+
+Exploring counts for Legacy points as an Adventure challenge ("explore the whole map", on one character). Sources disagree on the detail: Icy Veins names zone maps and all maps of Kalimdor; NoobToBoss counts exploring as one point. Flight points give no Legacy points. Naowh can show unspent Legacy points on screen ("Legacy Points" alert, off today).
+
+Sources: [Icy Veins, Legacy System](https://www.icy-veins.com/wow-forever/legacy-system), [NoobToBoss, Legacy points](https://noobtoboss.com/wow-forever-legacy-points/).
+
 ## What this means for each addon
 
 | Addon | Result if the rule holds | Note |

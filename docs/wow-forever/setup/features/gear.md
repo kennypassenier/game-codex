@@ -82,6 +82,20 @@ Icy Veins' lists are for level 60 only. While leveling, the BiS List does it by 
 
 The weights behind the percent are Naowh's defaults, simmed on MythicSim's Forever engine per spec. Icy Veins has no leveling lists and gives stat priorities, not weights, so for leveling this is the most accurate source available in game.
 
+### How reliable are the upgrade marks?
+
+More than GearQuest's, but still an estimate. From the Stat Weights code and notes:
+
+| Counts | Does not count, or only roughly |
+| :--- | :--- |
+| Every stat the spec uses, with a weight simmed per spec on MythicSim's Forever engine | Trinkets with an on-use or proc effect: weights value them at almost nothing (the Auto list uses MythicSim's trinket order instead) |
+| Hit only up to the hit cap, with talents and race | Set bonuses: not mentioned |
+| Weapon damage per second (off hand at half), two-hander against both hands | Healers: MythicSim does not sim healers; their weights come from healing per spell |
+| Ratings (hit, crit, dodge, block) as percent | A random suffix ("of the Bear") counts only once the item is known, as on a loot roll |
+| Rings and trinkets against the weaker of the two worn | – |
+
+Rule: an arrow on a trinket or a set piece is checked by hand; everything else I can trust for Need or Greed.
+
 Spec: Naowh picks it by itself from the talent tree with the most points, per character. To check in game for Courteney: whether Feral is read as Cat or Bear, and whether the role switch can set it.
 
 ### Need rule
