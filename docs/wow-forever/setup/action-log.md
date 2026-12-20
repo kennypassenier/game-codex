@@ -68,6 +68,32 @@ Third backup first: `Documents\WoW-Forever-backups\2026-12-20-0435`.
 | Questie | Tracker lower, under the minimap and the layer line; Questie icons off on the map and minimap (Naowh shows the quest pins) |
 | Naowh Forever | Restock reminder off (ForeverBuffed reminds you of food); Bag Space grows to the left at x -102, so it mirrors Food & Drink at x 122 |
 
+### Second pass on the layout (in game)
+
+| Where | Change |
+| :--- | :--- |
+| Edit Mode | Action Bar 1 against the bottom edge; XP bar, Action Bar 2 and 3 above it; stance bar (druid forms) centred above bar 3; Personal Resource Display centred above the forms; swing timers right of the stack; Action Bar 4 (2 rows, icons 80%) left of the stack, mirroring the swing timers |
+| Naowh HUD Editor | Combat alert above the head; waypoint navigator right of the debuffs; battleground scores top left; bag space left of bar 1, food and drink plus consumable bar right of bar 1; Naowh swing timer under the Blizzard ones; PvP auras under the party frames, PvP focus auras under the focus frame; herb and racial tracking left of the coordinates; alerts and loot feed level with each other |
+| ForeverBuffed | Reminder bar grows "from the middle", so it stays centred |
+| Chattynator | Window narrower, so Action Bar 4 no longer covers it |
+| RestedXP | Guide window bottom right, against the right edge; frames locked |
+| Bags, map | Baganator bottom right; OpenMap centred |
+
+### Profiles for every character
+
+Fourth backup first: `Documents\WoW-Forever-backups\2026-12-20-0700`.
+
+| Addon | Change |
+| :--- | :--- |
+| IceHUD, Questie, Threat Plates, GatherMate2, RareScanner | All 13 known characters on `Personal`; `Default` is now a copy of `Personal`, so a new character starts with the same settings |
+| TradeSkillMaster | Every character on `Personal` |
+| RestedXP | One shared profile `Personal` (copy of Courteney's settings) for every character, instead of one per character |
+| Chattynator | Every character on `Personal`; `DEFAULT` is a copy of `Personal` for new characters |
+| Naowh Forever | Already on `Personal` for every character and spec |
+| Glowing Bars | Stays one profile per character, because its reminders are class spells |
+
+Edit Mode layouts are stored on the server: on each other character, open Edit Mode once and pick `Personal`.
+
 ### Still to do in game
 
 | Addon | Step |
