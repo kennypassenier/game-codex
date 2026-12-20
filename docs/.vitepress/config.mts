@@ -94,6 +94,7 @@ export default withMermaid({
                         { text: 'Features: chat', link: '/wow-forever/setup/features/chat' },
                         { text: 'Features: professions', link: '/wow-forever/setup/features/professions' },
                         { text: 'Features: gear', link: '/wow-forever/setup/features/gear' },
+                        { text: 'Features: dungeons and raids', link: '/wow-forever/setup/features/dungeons' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]

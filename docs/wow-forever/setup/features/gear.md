@@ -21,6 +21,24 @@ Read from each addon's own code and CurseForge page on December 20, 2026.
 
 No addon is confirmed to carry Icy Veins' WoW Forever lists. That is why the lists differ, and why I put the Icy Veins lists in myself.
 
+## Is there a consensus?
+
+No. On December 20, 2026 I found no source that shows one WoW Forever list is more accurate than the others:
+
+- Icy Veins and Wowhead write their lists by hand, per spec, with a named author, and update them after patches (the Icy Veins feral page on December 16, 2026).
+- Sites such as ForeverWoW.gg, timesaver.gg and ForeverDB score every item with stat weights and take the highest; their lists differ from the hand-written ones where weights or set bonuses are judged differently.
+- Discussions about Icy Veins against Wowhead end without agreement; players advise simulating your own character.
+
+Forever is new (raids opened December 9, 2026), so lists still move.
+
+### How I use that
+
+| Step | What |
+| :--- | :--- |
+| 1 | Icy Veins' list is the base |
+| 2 | Where Icy Veins and Wowhead Forever disagree on a slot, I note both |
+| 3 | For a choice between two items I own, I sim my own character: Naowh's BiS List can export my character to MythicSim's Forever sim |
+
 ## Chosen setup
 
 **Naowh Forever: BiS List with my own lists, copied from Icy Veins.** The BiS List lets me make a new list, fill each slot with the slot picker, or add an item with Alt+Shift-click, and export or import a list as a string. Its other features then work on my list:
@@ -66,4 +84,4 @@ Courteney's feral lists are filled in with the Icy Veins page open per tab, beca
 | Naowh's built-in lists are not used | Decided |
 | GearQuest Forever is removed | Decided |
 
-Sources: [Icy Veins, Feral Druid WoW Forever gear](https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot), [GearMatic](https://www.curseforge.com/projects/1537781), [EasyBIS](https://www.curseforge.com/wow/addons/easy-bis), [Forever Wow BiS](https://www.curseforge.com/wow/addons/forever-wow-bis), [RebornBiS](https://www.curseforge.com/wow/addons/rebornbis).
+Sources: [Blizzard forum, Wowhead or Icy Veins](https://us.forums.blizzard.com/en/wow/t/once-again-im-asking/1960755), [timesaver.gg](https://timesaver.gg/tools/wow-forever/bis), [Icy Veins, Feral Druid WoW Forever gear](https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot), [GearMatic](https://www.curseforge.com/projects/1537781), [EasyBIS](https://www.curseforge.com/wow/addons/easy-bis), [Forever Wow BiS](https://www.curseforge.com/wow/addons/forever-wow-bis), [RebornBiS](https://www.curseforge.com/wow/addons/rebornbis).

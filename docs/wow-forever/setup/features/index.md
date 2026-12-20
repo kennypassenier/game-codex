@@ -32,7 +32,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | [Auction house and gold](./auction) | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="warning" text="Draft" /> |
 | [Professions](./professions) | Naowh Forever: Professions and QoL, RestedXP Professions, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
 | [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearQuest Forever (to remove) | <Badge type="warning" text="Draft" /> |
-| Dungeons and raids | Forever Dungeon Journal, Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Routes, Attune | <Badge type="info" text="Planned" /> |
+| [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Journal, Forever Dungeon Routes, Attune; Warcraft Logs | <Badge type="warning" text="Draft" /> |
 | Interface and quality of life | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, BugSack | <Badge type="info" text="Planned" /> |
 
 ## Role switch
