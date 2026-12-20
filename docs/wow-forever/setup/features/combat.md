@@ -66,6 +66,10 @@ WoW Forever uses the addon restrictions of the modern client: during combat, add
 | 2026-12-19 | ForeverBuffed bar stays above action bar 3 |
 | 2026-12-19 | Expiring auras are watched on the nameplates, with a subtle highlight before they run out |
 
+## IceHUD spacing
+
+Wish: more room between the bars and the character, so the HUD feels more open. In IceHUD's settings, the gap between the left and right bars and the vertical offset set that; the value is chosen in game with the layout.
+
 ## IceHUD target setup
 
 | Bar | Shows | Color |

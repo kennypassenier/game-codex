@@ -53,6 +53,21 @@ Sources: [Chattynator](https://www.curseforge.com/wow/addons/chattynator), [Prat
 | Zone and level of the speaker | Naowh Forever (Chat Zones), to try |
 | Chat tweaks in Leatrix Plus | Stay off; the chat addon covers them |
 
+## Tabs
+
+Chattynator's settings hold for the whole account, so this set-up is the same on every character without a profile to pick.
+
+| Tab | Channels and messages | Why |
+| :--- | :--- | :--- |
+| General | Say, yell, emotes, system messages, and everything addons print | Addons write to the first tab; they cannot be filtered by channel, so they stay here, out of the other tabs |
+| Group | Party, party leader, raid, raid leader, raid warning, instance chat, say, yell and emotes | Everything a dungeon or raid needs; in an instance, say, yell and emotes come almost only from the group |
+| Guild | Guild, officer, guild announcements | Only the guild |
+| Whispers | Whispers, Battle.net whispers, replies | Never lost between other lines |
+| Trade | General, Trade, LocalDefense, LookingForGroup and other world channels | Busy channels out of sight |
+| Loot | Loot, money, skill-ups, experience, reputation | Loot and progress in one place |
+
+To check in game: whether Chattynator can switch to the Group tab by itself on entering an instance; if not, the Group tab stays one click away.
+
 ## Decision
 
 | Decision | Status |

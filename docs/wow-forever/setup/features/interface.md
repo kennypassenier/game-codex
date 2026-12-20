@@ -27,10 +27,11 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 
 | Function | Naowh Forever | Other | Owner |
 | :--- | :--- | :--- | :--- |
-| Move windows | QoL: Move Windows | BlizzMove (used) | Naowh Forever |
+| Move windows | QoL: Move Windows (off; about 12 windows: bank, character, trainer, dressing room, friends, gossip, macros, mail, merchant, spellbook, quest, bags) | BlizzMove (used; about 180 windows) | BlizzMove (exception: Naowh covers far fewer windows) |
 | Minimap buttons | QoL: Minimap Buttons | MinimapButtonButton (used), Leatrix Plus: hide addon buttons | Naowh Forever |
 | Layer | QoL: Layer Swap | LayerSwap (used) | Naowh Forever |
 | Faster looting | Loot modules | Leatrix Plus (used), Plumber: loot window | To check: whether Naowh loots as fast |
+| Maximum camera zoom | – (not found in Naowh) | Leatrix Plus (used): zoom factor 2.6, saved in the account's settings | Leatrix Plus until it goes; then set once with `/console cameraDistanceMaxZoomFactor 2.6` |
 | Square minimap, camera zoom, drunken haze, ready timer | QoL: Console Variables, Hide Clutter | Leatrix Plus (used) | To check per switch |
 | Loot window | Loot: Loot Feed, Loot Card | Plumber: Loot UI | Naowh Forever |
 | Quest mobs marked | – | Threat Plates (used), Plumber: nameplate quest indicator | Threat Plates |
@@ -40,7 +41,7 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 | Ammo (hunters) | – | Hunter Ammo Forever, Shortest Path (best ammo for my level nearby) | Hunter Ammo Forever |
 | Action bars per role | Utilities: Action Bars sets, loaded by themselves | – | Naowh Forever |
 | Group tools | Utilities: Group Finder, Group Inspect, Instance Tracker | – | Naowh Forever |
-| Addon errors | – | BugGrabber, BugSack | BugSack (keeps the screen free of error pop-ups) |
+| Addon errors | – | BugGrabber, BugSack | BugSack, with "auto pop-up" off |
 | Dialogue | – | DialogueUI | DialogueUI |
 
 ## Useful for the set-once rule
@@ -51,7 +52,25 @@ Naowh's Action Bars sets can load by themselves when I enter a dungeon or raid, 
 
 | Decision | Status |
 | :--- | :--- |
-| BlizzMove, MinimapButtonButton and LayerSwap go; Naowh QoL takes over | Proposed (from the maps area); check in game first |
+| BlizzMove stays: Naowh's Move Windows moves only about 12 windows | Decided on December 20, 2026 |
+| MinimapButtonButton and LayerSwap go; Naowh QoL takes over | Proposed; check in game first |
+| Maximum camera zoom stays (see below) | Decided |
 | Leatrix Plus: keep only until each used switch has a Naowh equivalent, then remove | Proposed |
 | Plumber goes, unless pet happiness or lockpicking has no Naowh equivalent | Proposed |
 | BugGrabber, BugSack, DialogueUI, Hunter Ammo Forever and ForeverCore stay | Proposed |
+
+## Errors and pop-ups
+
+BugSack's "auto pop-up" setting is on: that is why its window opens at every error. With it off, BugSack only flashes its minimap icon and keeps the error for reading.
+
+Errors saved on December 20, 2026 (26 in total), the ones that matter:
+
+| Error | From | Count | Meaning |
+| :--- | :--- | :--- | :--- |
+| `Blizzard_AuctionHouseSellFrame.lua:477: attempt to compare nil with number` (CanPostItem) | The game's own sell frame | 22 | The game's post button check fails on an item; happens in the default sell window, where Auctionator's tabs live |
+| `Auctionator/Data_Forever/Suffixes.lua:116: attempt to concatenate a nil value` | Auctionator (version 360) | 3 | Auctionator fails to read an item's name suffix |
+| `Blizzard_AuctionHouseUtil.lua:53: attempt to index local 'rowData'` | The game's auction list tooltip | 4 | Hovering a list line without data |
+| `ADDON_ACTION_BLOCKED: OpenMap tried to call SetPassThroughButtons()`; auras "secret while tainted by OpenMap" | OpenMap | 19 | OpenMap taints the game's code; taint can break other windows |
+| TradeSkillMaster: mailing footer, temp table, tooltip builder, event assertion | TradeSkillMaster v4.15.14 | 4 | TSM's own bugs |
+
+What to do, in this order: update Auctionator, TSM and OpenMap; then test selling with OpenMap switched off for one session. If the sell errors stop, OpenMap's taint is the cause.

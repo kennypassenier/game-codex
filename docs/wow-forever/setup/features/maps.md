@@ -29,7 +29,7 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | Layer display and layer swaps | QoL: Layer Swap | LayerSwap (used: "Detecting... Hosting" under the minimap) | Naowh Forever |
 | Minimap button collector | QoL: Minimap Buttons | MinimapButtonButton | Naowh Forever |
 | Square minimap | – | Leatrix Plus: Square Minimap (used) | Leatrix Plus |
-| Move Blizzard windows | QoL: Move Windows | BlizzMove | Naowh Forever |
+| Move Blizzard windows | QoL: Move Windows (about 12 windows) | BlizzMove (about 180 windows) | BlizzMove |
 
 ## Navigation wishes
 
@@ -61,7 +61,7 @@ Sources: [Icy Veins, Legacy System](https://www.icy-veins.com/wow-forever/legacy
 | Leatrix Maps | Can go: every feature in use has a Naowh equivalent | Check Naowh's map overlays in game first |
 | LayerSwap | Can go: Naowh QoL has Layer Swap | – |
 | MinimapButtonButton | Can go: Naowh QoL has Minimap Buttons | – |
-| BlizzMove | Can go: Naowh QoL has Move Windows | Check that Naowh moves every window BlizzMove does |
+| BlizzMove | Stays: Naowh's Move Windows covers only about 12 windows | – |
 | Questie | Stays for the tracker only; map and minimap icons off | Naowh owns the pins |
 | OpenMap | Stays for the stitched world map; its quest layer shows Naowh's pins or goes off (agreed) | To check: which source "auto" picks |
 | Shortest Path Forever | Stays for route planning; its transport times overlap Naowh | – |
