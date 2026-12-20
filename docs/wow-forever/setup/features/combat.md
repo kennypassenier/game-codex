@@ -114,14 +114,14 @@ Sources: [Threat Plates](https://www.curseforge.com/wow/addons/tidy-plates-threa
 
 ## Player and target portraits, and the tank as focus
 
-Today the game's own player and target frames sit under IceHUD: they repeat IceHUD, but I use them as DPS to focus the tank and pick his target.
+Today the game's own player and target frames sit under IceHUD and repeat it. As DPS I set the tank as focus: the focus frame keeps his portrait on screen, and under it the frame of his target, which I click to take his target.
 
 | Need | Proposal |
 | :--- | :--- |
-| See the tank and his target | IceHUD's focus modules (Focus Health, Focus Mana, Focus Cast, Focus Threat) as a small bar next to the target arc |
-| Pick the tank's target | One G502 button (G9 is free) with a macro: `/assist [@focus,exists]` |
-| Set the tank as focus | Click the tank in the party frames with a focus binding, or `/focus` on him once per group |
-| Player and target frames | Hidden: IceHUD shows the same; party frames stay for clicking |
+| Tank's portrait and his target, clickable | The game's focus frame with its "target of focus" frame stays; it gets a fixed spot next to IceHUD's target arc |
+| Player and target frames | Hidden: IceHUD shows the same (IceHUD's player health module has a "hide Blizzard frame" option) |
+| Party frames | Stay, to click the tank and set focus |
+| Keybinds | Later, together with the G502 work per character; no button is assigned now |
 
 ## Healing setup (proposed)
 

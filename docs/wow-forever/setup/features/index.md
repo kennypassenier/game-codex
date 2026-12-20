@@ -67,7 +67,7 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 | Leatrix Maps | Goes | Maps |
 | LayerSwap, MinimapButtonButton | Go once Naowh is checked | Maps, interface |
 | BlizzMove | Stays (Naowh moves far fewer windows); its Debug plugin goes | Interface |
-| Leatrix Plus | Goes once each used switch has a Naowh equivalent | Interface |
+| Leatrix Plus | Stays for audio sync, faster looting and camera zoom | Interface |
 | Plumber | Goes unless pet happiness or lockpicking is missing in Naowh | Interface |
 | BugGrabber, BugSack | Stay | Interface |
 | Hunter Ammo Forever | Stays | Interface |

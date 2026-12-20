@@ -31,7 +31,8 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 | Minimap buttons | QoL: Minimap Buttons | MinimapButtonButton (used), Leatrix Plus: hide addon buttons | Naowh Forever |
 | Layer | QoL: Layer Swap | LayerSwap (used) | Naowh Forever |
 | Faster looting | Loot modules | Leatrix Plus (used), Plumber: loot window | To check: whether Naowh loots as fast |
-| Maximum camera zoom | – (not found in Naowh) | Leatrix Plus (used): zoom factor 2.6, saved in the account's settings | Leatrix Plus until it goes; then set once with `/console cameraDistanceMaxZoomFactor 2.6` |
+| Maximum camera zoom | – (not found in Naowh) | Leatrix Plus (used): zoom factor 2.6 | Leatrix Plus |
+| Game audio follows the Windows sound device | – (not found in Naowh) | Leatrix Plus: keep audio synced (used; sets the game's output to the system default and restarts sound when the device changes) | Leatrix Plus |
 | Audio in sync, drunken haze, ready timer | QoL: Console Variables, Hide Clutter | Leatrix Plus (used; ready timer never used) | To check per switch |
 | Loot window | Loot: Loot Feed, Loot Card | Plumber: Loot UI | Naowh Forever |
 | Quest mobs marked | – | Threat Plates (used), Plumber: nameplate quest indicator | Threat Plates |
@@ -55,7 +56,7 @@ Naowh's Action Bars sets can load by themselves when I enter a dungeon or raid, 
 | BlizzMove stays: Naowh's Move Windows moves only about 12 windows | Decided on December 20, 2026 |
 | MinimapButtonButton and LayerSwap go; Naowh QoL takes over | Proposed; check in game first |
 | Maximum camera zoom stays (see below) | Decided |
-| Leatrix Plus: keep only until each used switch has a Naowh equivalent, then remove | Proposed |
+| Leatrix Plus stays for three switches Naowh does not have: keep audio synced (the game follows Windows when I switch between surround and headset), faster looting (with the game's own auto loot on), maximum camera zoom; its ready check timer goes off | Decided on December 20, 2026 |
 | Plumber goes, unless pet happiness or lockpicking has no Naowh equivalent | Proposed |
 | BugGrabber, BugSack, DialogueUI, Hunter Ammo Forever and ForeverCore stay | Proposed |
 

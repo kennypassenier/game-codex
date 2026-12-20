@@ -66,3 +66,15 @@ The layout gives each a place in its zone; the full map comes with the chosen la
 ## Action bars
 
 My bars are not equally full, and I use action bar 4 for less urgent but important spells. For symmetry: each bar shows only as many buttons as it uses (Edit Mode: number of icons), all bars are centred on the same axis, and bar 4 gets a fixed, mirrored spot (for example a short bar on each side of the centre stack, or one vertical bar at the right edge balanced by the chat's height on the left). Naowh's Action Bars sets can then load the right bars per role by themselves.
+
+## Chosen direction: symmetric (B2)
+
+The symmetric layout is the base, tested in game with a dungeon before details are fixed. Every element has a place, also the ones that only show sometimes:
+
+| Zone | Left | Centre | Right |
+| :--- | :--- | :--- | :--- |
+| Top | RestedXP guide, XP ticker and bar, shortcut buttons (dungeons, BiS list, journal, routes) | Compass and zone timer, buffs, debuffs | Flight point reminder and tracking, minimap |
+| Middle | Party frames; loot feed and loot rolls next to IceHUD's left arc | Character, IceHUD arcs (wider), skill-up text | Boss reminders and alerts, focus frame with the tank's target next to the right arc; Questie tracker |
+| Bottom | Chattynator | Cooldowns, cast bar, buff reminders and restock, bars 3-2-1 centred, bar 4 split in a left and right half, Naowh item buttons, bag space with the cheapest item, food bar, durability | Damage meter, the same size as the chat |
+
+Bars show only the buttons they use, so the stack stays centred even when bars are not full.
