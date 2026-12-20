@@ -55,6 +55,21 @@ Forever is new (raids opened December 9, 2026), so lists still move.
 
 GearQuest Forever goes: it uses a different source (Wowhead) and would show other picks again. GearMatic is not added: its Forever source is not confirmed, and it would bring a third set of picks and scores.
 
+## Need reminder
+
+The BiS List also helps with loot rolls, from the list I use at that moment:
+
+| Feature | What it shows | Setting |
+| :--- | :--- | :--- |
+| Roll Badge | A star and the item's rank on my list, over the game's roll frame | On |
+| Drop Alert | A sound and chat line when one of my picks drops, and again when it is mine | On |
+| Marks on tooltips | The item's rank on my list | On |
+| Other Specs on Tooltips | Every other spec's rank, from Naowh's built-in pre-raid lists | Off: not from Icy Veins, so not accurate by my rule |
+
+Need etiquette: I Need only on an item of the list for the spec I play in that group. Before a run, I pick the list of that spec in `/nfbis` (for Courteney: the bear list when I tank, the cat list when I deal damage). The badge then only shows main-spec picks; an item without a star is Greed for me.
+
+To check in game: that the badge follows the list in use and not the class list.
+
 ## Lists to make
 
 One list per character and spec, ticked "Only for `<spec>`", named after Icy Veins' list.
