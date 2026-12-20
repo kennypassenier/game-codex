@@ -1,0 +1,69 @@
+# Gear
+
+Everything about best-in-slot lists, upgrades, stat weights and the character panel. Several addons showed different best-in-slot items, because each takes its lists from a different source.
+
+## Rule
+
+**Icy Veins is the source of truth** for best-in-slot gear, per class and spec, from its WoW Forever gear pages. An addon only shows those lists; it does not decide what is best.
+
+## Where each addon's lists come from
+
+Read from each addon's own code and CurseForge page on December 20, 2026.
+
+| Addon | Source of its lists | Installed |
+| :--- | :--- | :--- |
+| Naowh Forever: BiS List | A mix: pre-raid lists' agreed picks, MythicSim, wowsrc.com, ForeverChanges and other level-60 lists | Yes |
+| GearQuest Forever | Wowhead Forever guides (generated November 13, 2026); made for leveling upgrades | Yes |
+| GearMatic | Says "the Icy Veins best in slot list is built in for every spec", but its page does not say this holds for WoW Forever | No |
+| EasyBIS | ForeverDB.net | No |
+| Forever Wow BiS | ForeverWoW.gg | No |
+| RebornBiS | Wowhead Forever guides | No |
+
+No addon is confirmed to carry Icy Veins' WoW Forever lists. That is why the lists differ, and why I put the Icy Veins lists in myself.
+
+## Chosen setup
+
+**Naowh Forever: BiS List with my own lists, copied from Icy Veins.** The BiS List lets me make a new list, fill each slot with the slot picker, or add an item with Alt+Shift-click, and export or import a list as a string. Its other features then work on my list:
+
+| Feature | What it does |
+| :--- | :--- |
+| BiS window (`/nfbis`) | My list per slot, with where each item drops or is sold |
+| Bag Marks | Marks my BiS items in my bags; works in Baganator |
+| Marks on tooltips | The rank of an item on my list |
+| Drop Alert | A sound and chat line when one of my picks drops |
+| Quests | The quests that reward my picks, per zone |
+| Character Panel | Stars on BiS items, upgrades and missing enchants |
+| Stat Weights | What each stat is worth to my spec; can import a Pawn scale |
+
+GearQuest Forever goes: it uses a different source (Wowhead) and would show other picks again. GearMatic is not added: its Forever source is not confirmed, and it would bring a third set of picks and scores.
+
+## Lists to make
+
+One list per character and spec, ticked "Only for `<spec>`", named after Icy Veins' list.
+
+| Character | Lists |
+| :--- | :--- |
+| Courteney (druid) | IV Feral Cat Pre-Raid, IV Bear Tank Defensive Pre-Raid, IV Bear Tank Offensive Pre-Raid; later IV Restoration Pre-Raid |
+| Other characters | When they reach the levels where a list makes sense |
+
+Each Icy Veins page has three versions: Pre-Raid, Affordable Pre-Raid and Full Raid. I start with Pre-Raid and switch to Full Raid once I raid.
+
+### Making a list
+
+- [ ] Open the Icy Veins WoW Forever gear page for the class and the spec's tab
+- [ ] In game, `/nfbis`, "New", name it as above, tick "Only for `<spec>`"
+- [ ] Per slot: open the slot picker and choose the Icy Veins item
+- [ ] Export the list and keep the string in this Codex, so it can be imported on another character or after a reinstall
+
+Courteney's feral lists are filled in with the Icy Veins page open per tab, because the page's text alone does not show which list belongs to which tab.
+
+## Decisions
+
+| Decision | Status |
+| :--- | :--- |
+| Icy Veins WoW Forever lists are the truth | Decided on December 20, 2026 |
+| Naowh BiS List shows my own Icy Veins lists | Decided |
+| Naowh's built-in lists are not used | Decided |
+| GearQuest Forever is removed | Decided |
+
+Sources: [Icy Veins, Feral Druid WoW Forever gear](https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot), [GearMatic](https://www.curseforge.com/projects/1537781), [EasyBIS](https://www.curseforge.com/wow/addons/easy-bis), [Forever Wow BiS](https://www.curseforge.com/wow/addons/forever-wow-bis), [RebornBiS](https://www.curseforge.com/wow/addons/rebornbis).

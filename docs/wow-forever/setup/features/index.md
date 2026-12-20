@@ -31,7 +31,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
 | [Auction house and gold](./auction) | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="warning" text="Draft" /> |
 | [Professions](./professions) | Naowh Forever: Professions and QoL, RestedXP Professions, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
-| Gear | GearQuest Forever, Naowh Forever: BiS List | <Badge type="info" text="Planned" /> |
+| [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearQuest Forever (to remove) | <Badge type="warning" text="Draft" /> |
 | Dungeons and raids | Forever Dungeon Journal, Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Routes, Attune | <Badge type="info" text="Planned" /> |
 | Interface and quality of life | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, BugSack | <Badge type="info" text="Planned" /> |
 
