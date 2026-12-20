@@ -37,7 +37,42 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | [Professions](./professions) | Naowh Forever: Professions and QoL, RestedXP Professions, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
 | [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearQuest Forever (to remove) | <Badge type="warning" text="Draft" /> |
 | [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Journal, Forever Dungeon Routes, Attune | <Badge type="warning" text="Draft" /> |
-| Interface and quality of life | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, BugSack | <Badge type="info" text="Planned" /> |
+| [Interface and quality of life](./interface) | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, LayerSwap, BugSack, DialogueUI, Hunter Ammo Forever | <Badge type="warning" text="Draft" /> |
+
+## All addons at a glance
+
+The outcome of every area page, per addon. "Test" means a choice is made in game.
+
+| Addon | Outcome | Area |
+| :--- | :--- | :--- |
+| Naowh Forever (with its modules) | Stays; The Market goes off; Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana go off | All |
+| IceHUD | Stays | Combat |
+| Threat Plates | Stays | Combat |
+| ForeverBuffed | Stays | Combat |
+| GlowingBars | Stays | Combat |
+| RestedXP Guides | Stays | Questing |
+| Questie, QuestieDB | Stay (tracker; map icons off) | Questing |
+| DialogueUI | Stays | Questing |
+| What's Training? (and Recipe Sources) | Goes | Questing |
+| RestedXP Professions | Goes | Professions |
+| Forever Fishing | Test against Naowh One-Key Fishing | Professions |
+| Baganator, Syndicator | Stay | Bags |
+| TradeSkillMaster, App Helper | Stay | Auction house |
+| Auctionator | Stays | Auction house |
+| Chattynator | To install | Chat |
+| Shortest Path Forever, ForeverCore | Stay | Maps |
+| OpenMap | Stays (its quest layer off or on Naowh's pins) | Maps |
+| GatherMate2 | Stays; its Dragonflight, The War Within and Midnight storage modules go | Maps |
+| RareScanner | Test against Naowh Discovery | Maps |
+| Leatrix Maps | Goes | Maps |
+| LayerSwap, MinimapButtonButton, BlizzMove (and Debug) | Go once Naowh is checked | Maps, interface |
+| Leatrix Plus | Goes once each used switch has a Naowh equivalent | Interface |
+| Plumber | Goes unless pet happiness or lockpicking is missing in Naowh | Interface |
+| BugGrabber, BugSack | Stay | Interface |
+| Hunter Ammo Forever | Stays | Interface |
+| GearQuest Forever (and class modules) | Goes | Gear |
+| Forever Dungeon Journal | Goes | Dungeons |
+| Forever Dungeon Routes, Attune | Stay | Dungeons |
 
 ## Role switch
 
