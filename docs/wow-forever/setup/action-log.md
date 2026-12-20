@@ -1,6 +1,6 @@
 # Action log
 
-What was changed in the game's settings, when, and how to undo it. Every change was made with WoW closed, after a backup.
+What was changed in the game's settings, when, and how to undo it. Every change to the saved files was made with WoW closed, after a backup; changes "in game" were made in the game itself.
 
 ## December 20, 2026
 
@@ -94,17 +94,50 @@ Fourth backup first: `Documents\WoW-Forever-backups\2026-12-20-0700`.
 
 Edit Mode layouts are stored on the server: on each other character, open Edit Mode once and pick `Personal`.
 
+### Options pass (in game)
+
+| Addon | Change |
+| :--- | :--- |
+| BlizzMove | Positions and scales of moved windows are remembered permanently |
+| Chattynator | Chat locked |
+| Glowing Bars | Login message off |
+| LayerSwap | Swap button on the minimap bar off |
+| MinimapButtonButton | Button container closes by itself |
+| RareScanner | Popup hides after 30 seconds; popup moved |
+| RestedXP | `Personal` is the default profile; frames locked |
+| Shortest Path Forever | Tracker locked |
+| Threat Plates | Highlight expiring auras on (the cooldown spiral would not turn on) |
+| Questie | Completed objectives hidden; zones sorted by proximity |
+| Auctionator | Gear vendor-price multiplier 3; items go to the bags first |
+| ForeverBuffed | Grows from the middle |
+| TSM | Tooltip shows the auctioning operation; operation `Safe Sell` and the sniper (see [TSM setup](../gold/tsm-setup)) |
+
+### Layout `Healer`
+
+A second Edit Mode layout, a copy of `Personal` with raid-style party frames (wider and taller, centre left), class colours on, and only dispellable debuffs shown. `Personal` keeps the classic party frames. Switch in Edit Mode with the layout list.
+
+### Naowh BiS List (Courteney)
+
+Three lists from Icy Veins, entered by item ID, each "only for" its spec: `Icy Veins Cat`, `Icy Veins Bear` (the offensive list) and `Icy Veins Resto`. The BiS window does not accept item names, only IDs or links.
+
+### Third pass on the layout (both layouts)
+
+| Where | Change |
+| :--- | :--- |
+| Naowh HUD Editor | XP bar where the Blizzard XP bar was (x 0, y -956, 560 by 14) |
+| Naowh HUD Editor | Top Bar (icon size 33) and Food & Drink together bottom left, under the chat, same size |
+| Edit Mode | Micro menu and bags bar from top left to the bottom right corner, side by side on the bottom edge (menu left, bags right) |
+| RestedXP | Guide window just above the bags; frames locked again |
+| Chattynator | Chat a little higher, so it no longer touches the bars |
+
 ### Still to do in game
 
 | Addon | Step |
 | :--- | :--- |
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
-| Questie | Tracker options |
-| Threat Plates | Highlight expiring auras |
-| TSM | Tooltip lines, groups and operations (see [TSM setup](../gold/tsm-setup)) |
+| Naowh BiS List | Defensive bear list and raid lists for Courteney; lists for the other characters |
 | Damage meter | Turn it on in the options (it is greyed out in Edit Mode), then bottom right, as big as the chat |
 | Action bars | Move abilities so the used buttons sit together, then lower the number of icons |
-| Naowh BiS List | "Generate BiS List" per character; the Icy Veins lists |
 | Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
 
 ### Undo

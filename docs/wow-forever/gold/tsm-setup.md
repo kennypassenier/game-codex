@@ -159,7 +159,27 @@ Grey junk is not TSM's job: RestedXP sells it at every merchant.
 
 | Field | Value | Meaning |
 | :--- | :--- | :--- |
-| Maximum price | `max(vendorsell, 50% first(dbmarket, dbregionmarketavg))` | Show auctions below vendor price or below half the market value |
+| Maximum price | `vendorsell - 1s` | Show only auctions at least 1 silver below what a vendor pays, so every buy is profit at the vendor |
+
+Two earlier tries went wrong. The default formula showed items at full price, and `80% vendorsell` let everything through for items a vendor does not buy (vendor price 0). With `vendorsell - 1s` an item without vendor price never shows. The "%" column in the sniper is the price against this maximum, not the profit.
+
+### Auctioning "Safe Sell" (in use)
+
+The operation that is actually set up, attached to the group `Sell AH` (60 items from my own sales history, "override parent" on).
+
+| Field | Value |
+| :--- | :--- |
+| Minimum price | `max(200% vendorsell, 90% first(dbmarket, dbregionmarketavg))` |
+| Normal price | `max(250% vendorsell, 120% first(dbmarket, dbregionmarketavg))` |
+| Maximum price | `max(300% vendorsell, 200% first(dbmarket, dbregionmarketavg))` |
+| When below minimum | Do not post |
+| Undercut | 0 copper (TSM refuses 1 copper here) |
+| Duration | 8 hours |
+| Post cap | 5 |
+| Stop after | 3 expired auctions per item |
+| Cancel undercut auctions | On; repost higher threshold 1 gold |
+
+The base group `#Default` got the same minimum price and the limit of 3 expired auctions. At the post scan, select only `Sell AH`, not the base group: the base group offers everything in the bags.
 
 ## Part 6: scroll-wheel macro
 
