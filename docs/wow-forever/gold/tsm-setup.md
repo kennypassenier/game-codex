@@ -237,9 +237,17 @@ A round takes about five minutes, at a mailbox and the auction house.
 | Group | Items | Operations |
 | :--- | :--- | :--- |
 | `Laura Tailoring` | 31 items, imported by item ID and checked by name in game: Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `To Laura`; Auctioning and Vendoring overridden with nothing, so cloth is never posted or sold |
-| `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`, Mailing `To Courteney`, Vendoring overridden with nothing |
+| `Shania Leather` | 21 leathers, cured hides, salts, scales (core leathers that already sold well stayed in `Sell AH`) | Mailing `To Shania`; Auctioning and Vendoring overridden with nothing |
+| `Flip Mining` | Ore, bars, stones, grinding stones, flux | Mailing `To Flip`; Auctioning and Vendoring overridden with nothing |
+| `Pray Alchemy` | Herbs and vials | Mailing `To Pray`; Auctioning and Vendoring overridden with nothing |
+| `Grim Enchanting` | 24 dusts, essences, shards, Nexus Crystal | Mailing `To Grim`; Auctioning and Vendoring overridden with nothing |
+| `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`; no mailing (every character posts its own), Vendoring overridden with nothing |
 | Base Group (everything else) | Ungrouped items | Auctioning `#Default` (minimum price never below 200% vendor price), Vendoring `Vendor Cheap` |
 
 Vendoring `Vendor Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell`, or after 20 expired auctions; never soulbound items; buying off.
 
-Routine: on an alt at a mailbox, TSM Mailing tab, send groups (cloth to Laura, `Sell AH` to Courteney). On Courteney at the auction house, post scan `Sell AH`; at a vendor, TSM Vendoring "Sell" sells what is worth more there.
+Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmithing (drops Skinning), Pray Romano Herbalism + Alchemy, Grim Burton Enchanting.
+
+Routine on every character: at a mailbox, TSM Mailing tab, send the profession groups; at the auction house, post scan `Sell AH` (or the Base Group); at a vendor, TSM Vendoring "Sell".
+
+When an imported item was already in `Sell AH`, I kept it there ("move already grouped items" off): 20 items such as Light, Medium, Heavy and Thick Leather, hides, Heavy Stone, Mithril Ore, Blindweed and Ghost Mushroom. Drag one to a profession group in TSM to mail it instead.
