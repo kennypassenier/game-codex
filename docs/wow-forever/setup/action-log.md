@@ -24,16 +24,51 @@ RestedXP Professions, GearQuest Forever (with its class modules), What's Trainin
 | GatherMate2, RareScanner | Profile `Default` renamed to `Personal`; every character on `Personal` |
 | TradeSkillMaster | Every character on profile `Personal` |
 
+### Positions (second batch)
+
+Second backup first: `Documents\WoW-Forever-backups\2026-12-20-0400` (753 files). Positions are in UI units from the screen centre (1920 × 1080).
+
+| Addon | Change |
+| :--- | :--- |
+| IceHUD | Gap between the two arcs 230 (was 150) |
+| Questie | Tracker at the top right, under the minimap |
+| Chattynator | Window at the bottom left, 500 × 240 |
+| Naowh Forever | Loot feed and BiS drop alert left of IceHUD; alerts right of IceHUD; bag space, food and drink and the consumable bar in one row at the bottom; XP ticker and flight timer at the top |
+| ForeverBuffed | Reminder bar centred, just above the action bars |
+
+### Edit Mode (layout `Personal`)
+
+Done in game on Courteney, saved. Snap to Elements is off, so frames only move where they are put.
+
+| Frame | Place |
+| :--- | :--- |
+| Layout | `test` renamed to `Personal` |
+| Action Bar 1, 2, 3 | Centred stack above the bag and food row; experience bar (50% wide) between bar 1 and bar 2 |
+| Stance bar | Left of Action Bar 1 |
+| Action Bar 4 | Two rows, left of the stack, above the chat |
+| Essential cooldowns | Under the character, between the IceHUD arcs |
+| Utility cooldowns | Under the essential row, between the IceHUD numbers |
+| Cast bar | Under the cooldowns, with cast time |
+| Tracked buffs | Above the character |
+| Swing timers | Right of the stack |
+| Focus frame | Right of the IceHUD target arc |
+| Buffs and debuffs | Top centre |
+| Micro menu and bags | Top left |
+| HUD tooltip | Bottom right, above where the damage meter goes |
+
+Number of icons per bar is still 12: bars 2 and 3 have gaps between the used buttons, and fewer icons would hide the buttons at the end.
+
 ### Still to do in game
 
 | Addon | Step |
 | :--- | :--- |
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
 | Questie | Map and minimap icons off; tracker options |
-| IceHUD | Colors, druid mana while shapeshifted, wider gap between the bars |
+| IceHUD | Colors, druid mana while shapeshifted; hide the Blizzard player and target frames |
 | Threat Plates | Highlight expiring auras |
 | TSM | Tooltip lines, groups and operations (see [TSM setup](../gold/tsm-setup)) |
-| Edit Mode | Layout `test` renamed to `Personal`, then the symmetric layout |
+| Damage meter | Turn it on in the options (it is greyed out in Edit Mode), then bottom right, as big as the chat |
+| Action bars | Move abilities so the used buttons sit together, then lower the number of icons |
 | Naowh BiS List | "Generate BiS List" per character; the Icy Veins lists |
 | Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
 
