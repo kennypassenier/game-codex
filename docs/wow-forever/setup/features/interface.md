@@ -13,7 +13,7 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 | Naowh Forever: Utilities, Group Inspect | Your party as cards, your raid as rows: gear, missing enchants, talents and stats of each member (`/nfgroup`) | On in two profiles |
 | Naowh Forever: Utilities, Instance Tracker | Every dungeon or raid visit, and how many new instances this account entered this hour | Installed |
 | Naowh Forever: QoL | Move Windows, Minimap Buttons, Layer Swap, Hide Clutter, Console Variables, Mute Sounds, Unit Names, Find (`/nf find`), Scout (a creature's abilities and armor on its tooltip) and the area modules covered on other pages | Partly used |
-| Leatrix Plus | Faster looting, square minimap, maximum camera zoom, no drunken haze, ready check timer, audio kept in sync; tooltip, class color, XP bar, flight bar and summon options exist but their main switches are off | Used for a few switches |
+| Leatrix Plus | On: faster looting (auto loot takes everything at once, so the loot window barely shows), maximum camera zoom, audio kept in sync with Windows' sound device (this is what keeps audio in sync today), no drunken haze, dressing room animation control, ready check timer. Square minimap is ticked but its main switch (Enhance minimap) is off, so the minimap is round | Used for a few switches |
 | Plumber | Loaded on WoW Forever: loot window, reputation tracker, backpack item tracker, quick slot, map pins, lockpicking helper, merchant price, soft target name, tooltip extras, chat options, quest indicator on nameplates, outfit select, break timer, pet happiness | Installed; most saved switches are for retail features that never load here |
 | BlizzMove | Move Blizzard windows | Used |
 | MinimapButtonButton | Collects minimap buttons into one | Used |
@@ -32,7 +32,7 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 | Layer | QoL: Layer Swap | LayerSwap (used) | Naowh Forever |
 | Faster looting | Loot modules | Leatrix Plus (used), Plumber: loot window | To check: whether Naowh loots as fast |
 | Maximum camera zoom | – (not found in Naowh) | Leatrix Plus (used): zoom factor 2.6, saved in the account's settings | Leatrix Plus until it goes; then set once with `/console cameraDistanceMaxZoomFactor 2.6` |
-| Square minimap, camera zoom, drunken haze, ready timer | QoL: Console Variables, Hide Clutter | Leatrix Plus (used) | To check per switch |
+| Audio in sync, drunken haze, ready timer | QoL: Console Variables, Hide Clutter | Leatrix Plus (used; ready timer never used) | To check per switch |
 | Loot window | Loot: Loot Feed, Loot Card | Plumber: Loot UI | Naowh Forever |
 | Quest mobs marked | – | Threat Plates (used), Plumber: nameplate quest indicator | Threat Plates |
 | Bag space and item tracking | Loot: Bag Space (used) | Plumber: backpack item tracker | Naowh Forever |

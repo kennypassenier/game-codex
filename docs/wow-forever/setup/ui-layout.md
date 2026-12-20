@@ -47,3 +47,22 @@ Changes are made one addon at a time.
 4. A new screenshot checks the result; positions are recorded from `layout-local.txt` and the Edit Mode files so the layout can be restored.
 
 <Badge type="warning" text="Planned" />
+
+## Elements that only show sometimes
+
+Every element needs a fixed place, also the ones that are hidden most of the time. Naowh Forever's HUD Editor keeps a position for each of these (read from my saved settings on December 20, 2026):
+
+| Group | Elements |
+| :--- | :--- |
+| Loot | Loot feed (left of IceHUD today), its gold per hour line and alert, loot roll bars, BiS drop toast |
+| Character | XP ticker, XP bar, reputation bar, low health warning, gear and gear reminders, trinkets |
+| Combat | Threat, swing timer, GCD tracker, focus cast bar, combat alert, blessings, buffs, damage meter, boss shield and power bars, alerts |
+| Bags and food | Bag space, food bar |
+| Travel | Flight point reminder, waypoint navigator, transport zone timer, zone info, tracking reminder, gathering, camp, lava jumps |
+| Other | Trainer, scores, writ panel, quiz, marker bar, RestedXP window, status, timer |
+
+The layout gives each a place in its zone; the full map comes with the chosen layout.
+
+## Action bars
+
+My bars are not equally full, and I use action bar 4 for less urgent but important spells. For symmetry: each bar shows only as many buttons as it uses (Edit Mode: number of icons), all bars are centred on the same axis, and bar 4 gets a fixed, mirrored spot (for example a short bar on each side of the centre stack, or one vertical bar at the right edge balanced by the chat's height on the left). Naowh's Action Bars sets can then load the right bars per role by themselves.

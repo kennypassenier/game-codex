@@ -111,3 +111,28 @@ Checked on the addons' CurseForge pages on December 20, 2026; all three list WoW
 Threat Plates stays: it is the only one confirmed to show combo points and threat percentage, the two things I use it for most.
 
 Sources: [Threat Plates](https://www.curseforge.com/wow/addons/tidy-plates-threat-plates), [Plater](https://www.curseforge.com/wow/addons/plater-nameplates), [Platynator](https://www.curseforge.com/wow/addons/platynator).
+
+## Player and target portraits, and the tank as focus
+
+Today the game's own player and target frames sit under IceHUD: they repeat IceHUD, but I use them as DPS to focus the tank and pick his target.
+
+| Need | Proposal |
+| :--- | :--- |
+| See the tank and his target | IceHUD's focus modules (Focus Health, Focus Mana, Focus Cast, Focus Threat) as a small bar next to the target arc |
+| Pick the tank's target | One G502 button (G9 is free) with a macro: `/assist [@focus,exists]` |
+| Set the tank as focus | Click the tank in the party frames with a focus binding, or `/focus` on him once per group |
+| Player and target frames | Hidden: IceHUD shows the same; party frames stay for clicking |
+
+## Healing setup (proposed)
+
+Courteney will heal at level 52+ with little healing experience, so the healer layout must do as much of the work as possible. WoW Forever hides some information from addons in combat (exact health, sorting by lowest health, overhealing), so no addon can pick targets for me.
+
+| Need | Candidate | Why |
+| :--- | :--- | :--- |
+| Group frames with click or mouseover healing, HoTs, incoming heals | VuhDo (lists WoW Forever, version 3.226) | Mature; up to 40 click combinations and 16 mouseover keys, so heals sit on the G502 |
+| Group frames made for Forever, dispel borders | Healing Forever (WoW Forever only) | Four HoT slots with timers; highlights only debuffs I can dispel |
+| Spell rank control for mana | HealKit (WoW Forever only) | Follows the highest rank or pins a cheaper one |
+
+A separate healing chapter follows: frames, G502 mouseover bindings, which heal when, and mana management, from Icy Veins' WoW Forever restoration druid guide.
+
+Sources: [VuhDo](https://www.curseforge.com/wow/addons/vuhdo), [Healing Forever](https://www.curseforge.com/wow/addons/forever-healing), [RankedBoost, WoW Forever healing addons](https://rankedboost.com/world-of-warcraft/forever/addons/healing/).
