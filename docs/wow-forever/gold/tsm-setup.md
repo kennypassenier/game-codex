@@ -55,13 +55,28 @@ Groups and operations belong to the profile, so all characters then share the sa
 | Place in `/tsm` Settings | Setting | Value | Why |
 | :--- | :--- | :--- | :--- |
 | Tooltip | Show TSM lines | On | One block of prices in every tooltip |
-| Tooltip | Lines | Vendor sell, `dbmarket`, `dbregionmarketavg`, `dbregionsaleavg` | Realm price, region price and real sale price |
+| Tooltip | Lines | Vendor sell, min buyout, `dbmarket`, `dbregionmarketavg`, `dbregionsaleavg`, region sale rate, region daily sold | Realm price, region price, real sale price and how fast it sells |
 | Tooltip | Disenchant and other destroy values | Off for now | No enchanter yet; on once Grim enchants |
 | Tooltip | Operation lines | On for Auctioning and Mailing | The tooltip shows whether an item is kept, mailed or sold |
 | Auctioning | Confirm complete sound | A short sound | I hear when a post or cancel scan is done |
 | Mailing | Resend delay | 1 minute | Unsent items are retried |
 
 In Auctionator and Naowh Forever, the price lines in tooltips go off, so there is one price block.
+
+### The tooltip I want
+
+Checked on a screenshot of December 20, 2026 (Ring of Saviors). Every price line comes from TSM; the rest is not a price.
+
+| Block in the tooltip today | From | Action |
+| :--- | :--- | :--- |
+| GearQuest: rank per spec | GearQuest Forever | Goes with the addon |
+| Item ID | Naowh Forever (Item ID on tooltips) | Stays; not a price |
+| Market Price "… each, 16m ago" | Naowh QoL: Auction Prices, from its own last scan | Off (Auction Prices tooltip) |
+| TSM General Info and TSM AuctionDB | TradeSkillMaster | Stays: the only prices |
+| The Market: "Over 7 days", Disenchant | Naowh Forever: The Market | Goes with The Market |
+| "Drop chance", "Right-click: menu" | Naowh Dungeon Journal (only on its loot rows) | Stays; not a price |
+
+TSM lines to keep: Vendor Sell Price, Min Buyout, Market Value, Region Market Value Avg, Region Sale Avg, Region Sale Rate and Region Avg Daily Sold (the last two show how fast an item really sells). Disenchant Value stays off until Grim enchants.
 
 ## Part 4: the groups
 
