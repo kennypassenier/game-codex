@@ -231,3 +231,15 @@ A round takes about five minutes, at a mailbox and the auction house.
 | :--- | :--- |
 | Who posts | Courteney, for now; alts mail what they sell to her |
 | Mystery Meat | Auction house or vendor, depending on `dbmarket` against `vendorsell` |
+
+## In use since December 21, 2026
+
+| Group | Items | Operations |
+| :--- | :--- | :--- |
+| `Laura Tailoring` | 31 items, imported by item ID and checked by name in game: Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `To Laura`; Auctioning and Vendoring overridden with nothing, so cloth is never posted or sold |
+| `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`, Mailing `To Courteney`, Vendoring overridden with nothing |
+| Base Group (everything else) | Ungrouped items | Auctioning `#Default` (minimum price never below 200% vendor price), Vendoring `Vendor Cheap` |
+
+Vendoring `Vendor Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell`, or after 20 expired auctions; never soulbound items; buying off.
+
+Routine: on an alt at a mailbox, TSM Mailing tab, send groups (cloth to Laura, `Sell AH` to Courteney). On Courteney at the auction house, post scan `Sell AH`; at a vendor, TSM Vendoring "Sell" sells what is worth more there.
