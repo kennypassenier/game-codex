@@ -96,6 +96,7 @@ export default withMermaid({
                         { text: 'Features: gear', link: '/wow-forever/setup/features/gear' },
                         { text: 'Features: dungeons and raids', link: '/wow-forever/setup/features/dungeons' },
                         { text: 'Features: interface', link: '/wow-forever/setup/features/interface' },
+                        { text: 'Action log', link: '/wow-forever/setup/action-log' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]
