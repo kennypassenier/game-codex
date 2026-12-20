@@ -40,7 +40,13 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | See which areas are still unexplored | Unexplored areas drawn darkened on the world map instead of blank; Shift-click a dark area to route there | Naowh Forever: Unexplored, with Shortest Path Forever | Leatrix Maps' Reveal Map hides the difference today, so it goes off with Leatrix Maps |
 | Every flight master, also far away and not yet learned | A reminder per zone: "Learn the `<zone>` flight point"; flight masters on the map with their routes; Shift-click one to route there | Naowh Forever: Flight Point (on), Shortest Path Forever: flight pins | Which of the two shows flight points I have not learned |
 
-From Shortest Path Forever's code (December 20, 2026): each row in the "Nearby services" list is a button, and a click starts the journey; its own flight point pins replace the game's on the world map, show points I have not found in grey, and a left click on a zone map tracks that point (setting "map flight masters" is on). In my game this does not seem to work: a click on a row does nothing and no pins show. Likely causes to test, one at a time: Leatrix Maps' flight points (on) or Naowh's town map drawing over the same spots, or OpenMap taking the clicks. Shortest Path's own reminder to learn flight points ("flight path reminder", on) also overlaps Naowh's.
+From Shortest Path Forever's code (December 20, 2026): each row in the "Nearby services" list is a button, and a click starts the journey; its own flight point pins replace the game's on the world map, show points I have not found in grey, and a left click on a zone map tracks that point (setting "map flight masters" is on). In game (December 20, 2026): a click on a row works and routes to the nearest one of that kind; the list offers no other flight master than the nearest. To reach another one:
+
+1. Open the world map on the zone of the flight master I want.
+2. Shift-click its flight point pin (Shortest Path's planning key works on its own icons); the route starts.
+3. Or type that flight master's name in the list's search box.
+
+To check in game: that the flight point pins show on other zones' maps, also for points I have not found yet (grey); if Leatrix Maps' flight points cover them, they show once Leatrix Maps is gone.
 
 ### Exploring and Legacy points
 
