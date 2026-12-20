@@ -30,7 +30,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
 | [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
 | [Auction house and gold](./auction) | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="warning" text="Draft" /> |
-| Professions | Naowh Forever: Professions, RestedXP Professions, ForeverFishing | <Badge type="info" text="Planned" /> |
+| [Professions](./professions) | Naowh Forever: Professions and QoL, RestedXP Professions, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
 | Gear | GearQuest Forever, Naowh Forever: BiS List | <Badge type="info" text="Planned" /> |
 | Dungeons and raids | Forever Dungeon Journal, Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Routes, Attune | <Badge type="info" text="Planned" /> |
 | Interface and quality of life | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, BugSack | <Badge type="info" text="Planned" /> |

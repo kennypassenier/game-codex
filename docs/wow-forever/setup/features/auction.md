@@ -10,7 +10,7 @@ Read from each addon's own code and settings on December 19, 2026.
 | :--- | :--- | :--- |
 | TradeSkillMaster | Price data from the TSM desktop app, groups and operations, post and cancel scans with minimum and maximum prices, mailing rules, vendoring rules, accounting | Interface takes getting used to |
 | Auctionator | Clean selling tab with a bag view, favourites and custom groups, hidden items, keyboard and mouse shortcuts, undercut scan | Posts at the lowest current price minus an undercut; it has no minimum or maximum price of its own |
-| Naowh Forever: The Market | Post with keys, undercut settings, sniper with watch list and vendor flips, shopping, restock, resale, ledger, crates and writs | Uses only its own scans; no link to TSM or Auctionator prices was found in its code |
+| Naowh Forever: The Market | Post with keys, undercut settings, sniper with watch list and vendor flips, shopping, restock, resale, ledger, crates and writs | Its prices come from Naowh QoL: Auction Prices, which can also read TSM or Auctionator prices ("TSM Prices" and "Auctionator Prices" options, both off today) |
 
 ### What links them
 
@@ -19,7 +19,7 @@ Read from each addon's own code and settings on December 19, 2026.
 | Auctionator prices inside TSM | Yes: price source `AtrValue` | TSM can use Auctionator's last scan in any price string |
 | TSM prices inside Auctionator | No | Auctionator does not read TSM prices; I see them only in the TSM lines of the item tooltip |
 | Switch between the TSM and default auction window | Yes: the "WoW UI" button in the TSM window | Auctionator's tabs live in the default window, so both stay reachable |
-| Naowh Market with TSM or Auctionator | No | Separate engine with its own prices |
+| Naowh with TSM or Auctionator | Yes, through Naowh QoL: Auction Prices | With "TSM Prices" on and "Prices From" set to TSM (already set), Naowh's tooltips, The Market and the profession window use TSM's prices |
 
 ## Current state
 
@@ -55,7 +55,7 @@ Naowh Forever normally wins overlap. The auction house is an exception, because 
 
 1. **TSM is the brain:** prices, groups, operations, mailing, vendoring rules and accounting.
 2. **Auctionator is the comfortable window** for browsing, buying and selling single items that are in no group.
-3. **Naowh Market goes off,** so there are no three posting engines, three tooltip blocks and three ledgers.
+3. **Naowh Market goes off,** so there are no three posting engines, three tooltip blocks and three ledgers. Naowh QoL: Auction Prices stays, with "TSM Prices" on and its tooltip lines off, so Naowh's profession window shows TSM's prices.
 
 Status: <Badge type="tip" text="Decided" /> on December 19, 2026.
 

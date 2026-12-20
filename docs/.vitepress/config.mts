@@ -92,6 +92,7 @@ export default withMermaid({
                         { text: 'Features: bags', link: '/wow-forever/setup/features/bags' },
                         { text: 'Features: auction house', link: '/wow-forever/setup/features/auction' },
                         { text: 'Features: chat', link: '/wow-forever/setup/features/chat' },
+                        { text: 'Features: professions', link: '/wow-forever/setup/features/professions' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]
