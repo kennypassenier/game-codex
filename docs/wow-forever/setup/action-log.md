@@ -58,13 +58,22 @@ Done in game on Courteney, saved. Snap to Elements is off, so frames only move w
 
 Number of icons per bar is still 12: bars 2 and 3 have gaps between the used buttons, and fewer icons would hide the buttons at the end.
 
+### Outside Edit Mode (third batch)
+
+Third backup first: `Documents\WoW-Forever-backups\2026-12-20-0435`.
+
+| Addon | Change |
+| :--- | :--- |
+| IceHUD | Blizzard player and target frames hidden (the focus frame stays) |
+| Questie | Tracker lower, under the minimap and the layer line; Questie icons off on the map and minimap (Naowh shows the quest pins) |
+| Naowh Forever | Restock reminder off (ForeverBuffed reminds you of food); Bag Space grows to the left at x -102, so it mirrors Food & Drink at x 122 |
+
 ### Still to do in game
 
 | Addon | Step |
 | :--- | :--- |
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
-| Questie | Map and minimap icons off; tracker options |
-| IceHUD | Colors, druid mana while shapeshifted; hide the Blizzard player and target frames |
+| Questie | Tracker options |
 | Threat Plates | Highlight expiring auras |
 | TSM | Tooltip lines, groups and operations (see [TSM setup](../gold/tsm-setup)) |
 | Damage meter | Turn it on in the options (it is greyed out in Edit Mode), then bottom right, as big as the chat |
