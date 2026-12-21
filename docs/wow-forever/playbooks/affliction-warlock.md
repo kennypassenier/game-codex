@@ -50,7 +50,7 @@ Points not listed fill the Affliction tree toward these talents.
 | 3 | Siphon Life (30) – before 30 Immolate |
 | 4 | Drain Life; from 51 Wrack |
 | 5 | Shadow Bolt (press on Nightfall) |
-| 6 | Shoot (wand) |
+| 6 | Wand (shared general macro) |
 | 7 (click) | Rain of Fire / Hellfire |
 | 8 (click) | Howl of Terror |
 | 9 (click) | Summon demon / Soulstone |
@@ -70,6 +70,14 @@ Points not listed fill the Affliction tree toward these talents.
 Side bar: Demon Armor, Create Healthstone, Create Soulstone, summon demons, Ritual of Summoning, Banish, Unending Breath, Detect Invisibility.
 
 ## Macros
+
+```lua
+-- Wand (general macro, shared by every character): finds a target, never toggles the wand off
+#showtooltip Shoot
+/cleartarget [dead][help]
+/targetenemy [noexists]
+/cast !Shoot
+```
 
 ```lua
 -- Opener (key 1)

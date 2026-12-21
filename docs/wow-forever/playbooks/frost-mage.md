@@ -51,11 +51,11 @@ The exact point per level is not on the page; follow this order.
 | Key | Spell |
 | :--- | :--- |
 | 1 | Frostbolt (macro, finds a target) |
-| 2 `é` | Ice Lance (20) – before 20 Fire Blast |
-| 3 | Cone of Cold (26) |
+| 2 `é` | Fire Blast; Ice Lance from 20 |
+| 3 | Arcane Missiles; Cone of Cold from 26 |
 | 4 | Arcane Explosion (14) |
-| 5 | Blizzard |
-| 6 | Shoot (wand) |
+| 5 | Fireball; Blizzard when trained |
+| 6 | Wand (shared general macro) |
 | 7 (click) | Evocation |
 | 8 (click) | Cold Snap |
 | 9 (click) | Cannibalize / racial |
@@ -64,20 +64,30 @@ The exact point per level is not on the page; follow this order.
 
 | Button | Key | Macro | From level |
 | :--- | :--- | :--- | :--- |
-| Sniper | F6 | Mana gem; Shift: Evocation | 28 / 20 |
+| Sniper | F6 | Wand until 28, then Mana gem; Shift: Evocation | 1 / 28 / 20 |
 | Thumb front | F7 | Frost Nova | when trained |
-| Thumb back | F8 | Counterspell (mouseover) | when trained |
+| Thumb back | F8 | Counterspell (mouseover); empty until trained | when trained |
 | Left front | F9 | Polymorph (mouseover) | when trained |
 | Left back | F10 | Ice Barrier; Shift: Ice Block (Frost Ward before 40) | 40 / talent |
 | Scroll left | F11 | Blink | 20 |
 | Scroll right | F12 | Remove Lesser Curse (mouseover); Shift: mount | when trained |
+
+State on Laura, December 21, 2026 (level 15): Bar 1 and the mouse as above; Arcane Explosion (14) is not trained yet: visit the trainer and put it on 4.
 
 Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure food, water and gems, teleports and portals.
 
 ## Macros
 
 ```lua
--- Frostbolt (key 1)
+-- Wand (general macro, shared by every character): finds a target, never toggles the wand off
+#showtooltip Shoot
+/cleartarget [dead][help]
+/targetenemy [noexists]
+/cast !Shoot
+```
+
+```lua
+-- Bolt (key 1)
 #showtooltip Frostbolt
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -105,16 +115,15 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 ```
 
 ```lua
--- Polymorph (F9)
+-- Poly (F9): the mouse is over the target in the world, so mouseover works here
 #showtooltip Polymorph
 /cast [@mouseover,harm,nodead][] Polymorph
 ```
 
 ```lua
--- Ice Barrier / Ice Block (F10). Pressing again while in Ice Block cancels it
+-- Ice Barrier / Ice Block (F10)
 #showtooltip
 /stopcasting
-/cancelaura [mod:shift] Ice Block
 /cast [mod:shift] Ice Block; Ice Barrier
 ```
 
@@ -126,7 +135,7 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 ```
 
 ```lua
--- Remove Lesser Curse / mount (F12)
+-- Curse Mount (F12): Remove Lesser Curse; Shift = mount. Icon set to Remove Curse by file ID 136082
 #showtooltip
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod,@mouseover,help,nodead][nomod] Remove Lesser Curse
