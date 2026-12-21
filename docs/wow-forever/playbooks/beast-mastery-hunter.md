@@ -74,6 +74,10 @@ Shania's macros as they are (checked December 21, 2026).
 /cast [pet] Growl
 ```
 
+**What it does, exactly:** Drops a dead or friendly target; if you then have no target, it targets the nearest enemy in front of you; casts Hunter's Mark on it; sends the pet in when the pet has no living enemy target; the pet then Growls (taunt).
+
+**Test:** No target, near a mob, press 1: the mob gets the Hunter's Mark arrow, the pet runs to it and taunts. Press again on the same mob: the pet stays on it.
+
 ```lua
 -- AutoShot (key 2 "é")
 #showtooltip Auto Shot
@@ -82,12 +86,20 @@ Shania's macros as they are (checked December 21, 2026).
 /cast [@mouseover,harm,nodead][] !Auto Shot
 ```
 
+**What it does, exactly:** Same target finder; starts Auto Shot on the enemy under the mouse, else on your target. The `!` means a second press never stops Auto Shot.
+
+**Test:** Mouse on empty ground, no target, press `é`: nearest enemy targeted, shooting starts (Auto Shot icon flashes). Press again: it keeps shooting. Mouse on another mob: it shoots that one, your target stays.
+
 ```lua
 -- Pet (F6): attack if the pet has no target, otherwise follow
 #showtooltip
 /petattack [@pettarget,noexists]
 /petfollow [@pettarget,exists]
 ```
+
+**What it does, exactly:** If the pet has no target it attacks yours; if it already has one it comes back to you.
+
+**Test:** Target a mob, F6: the pet attacks. F6 again: the pet comes back.
 
 ```lua
 -- Multi (F7)
@@ -98,6 +110,10 @@ Shania's macros as they are (checked December 21, 2026).
 /cast !Auto Shot
 ```
 
+**What it does, exactly:** Target finder, Multi-Shot on the target (hits it and nearby enemies), then keeps Auto Shot running. Fixed December 21, 2026: it said `#showtooltop`, so the button showed no tooltip.
+
+**Test:** Next to a group of mobs, F7: several take damage and Auto Shot continues. Hover the button: the Multi-Shot tooltip shows.
+
 ```lua
 -- Hawk (F8). Fixed December 21: the last line said /cst, so Auto Shot never restarted
 #showtooltip Summon Hawk
@@ -107,6 +123,10 @@ Shania's macros as they are (checked December 21, 2026).
 /cast !Auto Shot
 ```
 
+**What it does, exactly:** Target finder, Summon Hawk on the target, then Auto Shot.
+
+**Test:** Target a mob at range, F8: the hawk attacks it and Auto Shot keeps going (level 25+).
+
 ```lua
 -- Melee (F10)
 #showtooltip Wing Clip
@@ -115,11 +135,19 @@ Shania's macros as they are (checked December 21, 2026).
 /cast Wing Clip
 ```
 
+**What it does, exactly:** Starts melee, queues Raptor Strike on the next swing and casts Wing Clip (slow).
+
+**Test:** With a mob next to you, F10: the mob gets the Wing Clip slow and your next swing is a Raptor Strike. Press again later for the next Raptor Strike.
+
 ```lua
 -- Disengage (F11), new December 21: Shift = Aspect of the Cheetah
 #showtooltip
 /cast [mod:shift] Aspect of the Cheetah; Disengage
 ```
+
+**What it does, exactly:** Without Shift, Disengage (jump back); with Shift, Aspect of the Cheetah.
+
+**Test:** F11 with a mob in your face: you jump back. Shift+F11: the Cheetah aspect icon lights up (take it off before combat: you get dazed).
 
 ```lua
 -- FD Mount (F12), new December 21: Shift = random favorite mount (same line as Courteney's Bear)
@@ -128,11 +156,19 @@ Shania's macros as they are (checked December 21, 2026).
 /cast [nomod] Feign Death
 ```
 
+**What it does, exactly:** With Shift, a random favorite mount (or dismount); without Shift, Feign Death.
+
+**Test:** Shift+F12 outside: a mount, again: dismount. F12 in combat: you drop dead and mobs lose interest (it can be resisted: you see 'Resisted').
+
 ```lua
 -- AiO Pet Utility (side bar): Shift or dead pet = Revive, no pet = Call, otherwise Mend
 #showtooltip
 /cast [mod:shift] Revive Pet; [@pet,dead] Revive Pet; [nopet] Call Pet; Mend Pet
 ```
+
+**What it does, exactly:** Shift or a dead pet: Revive Pet. No pet: Call Pet. Otherwise Mend Pet.
+
+**Test:** Pet dismissed: click, it is called. Pet hurt: click, the Mend Pet channel starts. Pet dead: click, Revive Pet casts. Shift+click: always Revive Pet.
 
 Not on a bar: `Feign` (Feign Death in combat, pet passive, Freezing Trap) and `Pet Panic Button` (pet passive and follow).
 

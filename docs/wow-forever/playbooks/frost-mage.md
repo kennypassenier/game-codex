@@ -78,6 +78,8 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 
 ## Macros
 
+On Laura now (checked in the game files, December 21, 2026): Bolt, Poly, Curse Mount and the shared Wand. The others below are planned for when the spells are trained; the icons of Bolt and Poly were fixed (they showed a question mark).
+
 ```lua
 -- Wand (general macro, shared by every character): finds a target, never toggles the wand off
 #showtooltip Shoot
@@ -86,6 +88,10 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 /cast !Shoot
 ```
 
+**What it does, exactly:** Drops a dead or friendly target; if you then have no target, it targets the nearest enemy in front of you; starts the wand. The `!` means a second press never stops it.
+
+**Test:** With a wand and no target, press 6: the nearest mob is targeted and the wand starts shooting.
+
 ```lua
 -- Bolt (key 1)
 #showtooltip Frostbolt
@@ -93,6 +99,10 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 /targetenemy [noexists]
 /cast Frostbolt
 ```
+
+**What it does, exactly:** Same target finder, then Frostbolt on the target.
+
+**Test:** No target near a mob, press 1: it gets targeted and Frostbolt casts. With a corpse targeted: the next mob is picked.
 
 ```lua
 -- Ice Lance (key 2 "é"): also works while running
@@ -120,6 +130,10 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 /cast [@mouseover,harm,nodead][] Polymorph
 ```
 
+**What it does, exactly:** Polymorph on the enemy under the mouse, else on your target.
+
+**Test:** Fight mob A, mouse on humanoid or beast B, F9: B turns into a sheep, A stays your target.
+
 ```lua
 -- Ice Barrier / Ice Block (F10)
 #showtooltip
@@ -140,6 +154,10 @@ Side bar: Arcane Intellect, Frost/Ice Armor, Mage Armor, Dampen Magic, conjure f
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod,@mouseover,help,nodead][nomod] Remove Lesser Curse
 ```
+
+**What it does, exactly:** With Shift, a random favorite mount (or dismount). Without Shift, Remove Lesser Curse on the friend under the mouse, else on your target or yourself.
+
+**Test:** Shift+F12 outside: a mount; again: dismount. F12 with a curse on you and the mouse on empty ground: the curse is removed ('Nothing to dispel' without a curse).
 
 ```lua
 -- Food and water (side bar): Shift = conjure, otherwise eat and drink

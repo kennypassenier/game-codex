@@ -85,11 +85,19 @@ Flip's macros (December 21, 2026). Each has the icon of its main spell.
 /cast Sunder Armor
 ```
 
+**What it does, exactly:** Drops a dead or friendly target; if you then have no target, it targets the nearest enemy in front of you; starts auto-attack and casts Sunder Armor (needs rage).
+
+**Test:** No target near a mob, press 1: it gets targeted and you attack; with 15 rage the Sunder Armor debuff appears on it.
+
 ```lua
 -- Rage (F6)
 #showtooltip
 /cast [mod:shift] Berserker Rage; Bloodrage
 ```
+
+**What it does, exactly:** Without Shift, Bloodrage (rage for health); with Shift, Berserker Rage.
+
+**Test:** Out of combat, F6: your rage bar fills a bit and you lose a little health. Shift+F6 (from 30): the Berserker Rage buff.
 
 ```lua
 -- Pull (F7): ranged pull with whatever is equipped
@@ -102,12 +110,20 @@ Flip's macros (December 21, 2026). Each has the icon of its main spell.
 /cast Throw
 ```
 
+**What it does, exactly:** Target finder, then tries Shoot Gun, Shoot Bow, Shoot Crossbow and Throw; only the one matching the ranged weapon you wear works, the others do nothing.
+
+**Test:** Wear a gun, bow, crossbow or thrown weapon. No target, F7: the nearest mob is targeted and shot and comes to you. With nothing in the ranged slot it does nothing.
+
 ```lua
 -- Charge attack (F8), kept as it was. Before level 25 (Vanguard) Charge only works in Battle Stance
 #showtooltip Charge
 /startattack
 /cast Charge
 ```
+
+**What it does, exactly:** Starts auto-attack and charges your target.
+
+**Test:** Target a mob 8–25 yards away in Battle Stance (from 25 also in Defensive), F8: you charge and stun it. Too close or too far: 'Out of range'.
 
 ```lua
 -- Taunt (F9): goes Defensive first; Shift = Challenging Shout
@@ -116,6 +132,10 @@ Flip's macros (December 21, 2026). Each has the icon of its main spell.
 /cast [mod:shift] Challenging Shout; Taunt
 ```
 
+**What it does, exactly:** If you are not in Defensive Stance, the first press switches to it; in Defensive it taunts (Shift: Challenging Shout).
+
+**Test:** In Battle Stance with a mob targeted, F9: you switch to Defensive. F9 again: Taunt, the mob turns to you. Shift+F9 in Defensive: Challenging Shout.
+
 ```lua
 -- Block (F10): goes Defensive first; Shift = Shield Wall
 #showtooltip [mod:shift] Shield Wall; Shield Block
@@ -123,11 +143,19 @@ Flip's macros (December 21, 2026). Each has the icon of its main spell.
 /cast [mod:shift] Shield Wall; Shield Block
 ```
 
+**What it does, exactly:** Switches to Defensive Stance when needed, then Shield Block (Shift: Shield Wall). Needs a shield.
+
+**Test:** With a shield, in Battle Stance, F10: Defensive. F10 again: the Shield Block buff. Shift+F10: Shield Wall (long cooldown, only test it when you need it).
+
 ```lua
 -- Battle (F11): Shift = Berserker Stance (30)
 #showtooltip
 /cast [mod:shift] Berserker Stance; Battle Stance
 ```
+
+**What it does, exactly:** Without Shift, Battle Stance; with Shift, Berserker Stance.
+
+**Test:** F11: the stance bar shows Battle. Shift+F11 (from 30): Berserker.
 
 ```lua
 -- Def Mount (F12): Shift = random favorite mount
@@ -135,6 +163,10 @@ Flip's macros (December 21, 2026). Each has the icon of its main spell.
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod] Defensive Stance
 ```
+
+**What it does, exactly:** With Shift, a random favorite mount (or dismount); without Shift, Defensive Stance.
+
+**Test:** F12: Defensive Stance. Shift+F12 outside: a mount; again: dismount.
 
 Also present, not on a bar: `Stances` (toggles Battle and Defensive).
 

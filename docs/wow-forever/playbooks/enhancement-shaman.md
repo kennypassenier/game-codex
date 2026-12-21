@@ -74,6 +74,10 @@ Spark's macros (December 21, 2026). Each has its main spell's icon.
 /startattack
 ```
 
+**What it does, exactly:** Drops a dead or friendly target; if you then have no target, it targets the nearest enemy in front of you; starts auto-attack. At 25 a Stormstrike line is added.
+
+**Test:** No target near a mob, press 1: it gets targeted and you start swinging. Restored December 21, 2026 (the macro had lost its text).
+
 ```lua
 -- Pull (F7)
 #showtooltip Lightning Bolt
@@ -82,11 +86,19 @@ Spark's macros (December 21, 2026). Each has its main spell's icon.
 /cast Lightning Bolt
 ```
 
+**What it does, exactly:** Same target finder, then Lightning Bolt.
+
+**Test:** No target, F7: the nearest mob is targeted and hit by Lightning Bolt. Restored December 21, 2026.
+
 ```lua
 -- Heal (F10): the mouse is over the friend in the world, so mouseover works
 #showtooltip Healing Wave
 /cast [@mouseover,help,nodead][@player] Healing Wave
 ```
+
+**What it does, exactly:** Healing Wave on the friend under the mouse, else on you. Your target does not change.
+
+**Test:** Mouse on empty ground, F10: you heal yourself. Mouse on a party frame: that player. Restored December 21, 2026.
 
 ```lua
 -- Shield Mount (F12)
@@ -94,6 +106,10 @@ Spark's macros (December 21, 2026). Each has its main spell's icon.
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod] Lightning Shield
 ```
+
+**What it does, exactly:** With Shift, a random favorite mount (or dismount); without Shift, Lightning Shield.
+
+**Test:** F12: the Lightning Shield buff (when trained). Shift+F12 outside: a mount. Restored December 21, 2026.
 
 Later (Suggestion):
 

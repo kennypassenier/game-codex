@@ -73,6 +73,10 @@ Side bar: Demon Armor (Demon Skin before), Create Healthstone, Create Soulstone,
 
 ## Macros
 
+On Grim now (checked in the game files, December 21, 2026): Opener, Pet Mount and the shared Wand. Opener still casts Shadow Bolt: change it to Bane of Agony once trained. The others below are planned.
+
+**Opener, what it does exactly:** drops a dead or friendly target, targets the nearest enemy in front of you if you have none, sends the pet, then casts the spell. **Test:** no target near a mob, press 1: it gets targeted, the pet runs in and Shadow Bolt casts.
+
 ```lua
 -- Wand (general macro, shared by every character): finds a target, never toggles the wand off
 #showtooltip Shoot
@@ -80,6 +84,10 @@ Side bar: Demon Armor (Demon Skin before), Create Healthstone, Create Soulstone,
 /targetenemy [noexists]
 /cast !Shoot
 ```
+
+**What it does, exactly:** Drops a dead or friendly target; if you then have no target, it targets the nearest enemy in front of you; starts the wand. The `!` means a second press never stops it.
+
+**Test:** With a wand and no target, press 6: the nearest mob is targeted and the wand starts shooting.
 
 ```lua
 -- Opener (key 1)
@@ -134,6 +142,10 @@ Side bar: Demon Armor (Demon Skin before), Create Healthstone, Create Soulstone,
 /petattack [nomod,@pettarget,noexists]
 /petfollow [nomod,@pettarget,exists]
 ```
+
+**What it does, exactly:** With Shift, a random favorite mount (or dismount). Without Shift: if the pet has no target it attacks yours, otherwise it comes back.
+
+**Test:** Target a mob, F12: the pet attacks. F12 again: it comes back. Shift+F12 outside: a mount. Restored December 21, 2026 (the macro had lost its text).
 
 ## Level guide
 

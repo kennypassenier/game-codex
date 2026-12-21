@@ -72,6 +72,10 @@ State on December 21, 2026 (level 8): F8 is empty until Kick is trained; Slice a
 /cast Sinister Strike
 ```
 
+**What it does, exactly:** Drops a dead or friendly target; if you then have no target, it targets the nearest enemy in front of you; starts auto-attack and casts Sinister Strike.
+
+**Test:** No target near a mob, press 1: it gets targeted, you attack and Sinister Strike hits (a combo point appears).
+
 ```lua
 -- Pull (F7): Throw, or the bow, gun or crossbow you wear
 #showtooltip
@@ -83,11 +87,19 @@ State on December 21, 2026 (level 8): F8 is empty until Kick is trained; Slice a
 /cast Shoot Crossbow
 ```
 
+**What it does, exactly:** Target finder, then tries Throw, Shoot Bow, Shoot Gun and Shoot Crossbow; only the one matching the ranged weapon you wear works.
+
+**Test:** Wear a thrown weapon (or bow, gun, crossbow). No target, F7: the nearest mob is hit and comes to you.
+
 ```lua
 -- Gouge Sap (F9): Sap from Stealth, Gouge in a fight; mouseover first
 #showtooltip
 /cast [stealth,@mouseover,harm,nodead][stealth] Sap; [@mouseover,harm,nodead][] Gouge
 ```
+
+**What it does, exactly:** In stealth, Sap on the enemy under the mouse, else on your target. Out of stealth, Gouge the same way.
+
+**Test:** In Stealth, mouse on a humanoid, F9: it is sapped (it stands still with a sap icon). In a fight, F9 on your target: Gouge (it is stunned until damaged).
 
 ```lua
 -- Evade (F10)
@@ -95,12 +107,20 @@ State on December 21, 2026 (level 8): F8 is empty until Kick is trained; Slice a
 /cast [mod:shift] Vanish; Evasion
 ```
 
+**What it does, exactly:** Without Shift, Evasion; with Shift, Vanish.
+
+**Test:** F10 in a fight: the Evasion buff. Shift+F10: you vanish. If the game says a reagent is missing, check the Vanish tooltip for what it needs.
+
 ```lua
 -- Sprint Mount (F12). Icon set to Sprint by file ID 132307
 #showtooltip
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod] Sprint
 ```
+
+**What it does, exactly:** With Shift, a random favorite mount (or dismount); without Shift, Sprint.
+
+**Test:** F12: the Sprint buff and you run faster. Shift+F12 outside: a mount; again: dismount.
 
 From 18 (Suggestion): turn key 2 into an opener and key 1 into the Hemorrhage builder at 30:
 
