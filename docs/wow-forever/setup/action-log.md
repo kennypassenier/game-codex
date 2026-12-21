@@ -147,6 +147,14 @@ Three lists from Icy Veins, entered by item ID, each "only for" its spec: `Icy V
 | Keybinds | Mouse on F6–F12 (G HUB profile for WoW only), old numpad and navigation bindings removed: see [Keybind scheme](../controls/keybind-scheme) |
 | Laura's bank | Tailoring materials in the bank, Linen, Wool, Coarse Thread and old cooking/herb leftovers in the bags to sell |
 
+### Character pass (December 21, one character at a time)
+
+Each character is checked in turn: UI and profiles, bars against the playbook, macros. Changes are small and agreed first; rotations stay manual (no one-button sequence macros).
+
+| Character | Change |
+| :--- | :--- |
+| Courteney | Bars match the [Feral playbook](../playbooks/feral-druid); Maul macro gets a target finder; new `Buff` macro (Mark of the Wild, Shift = Thorns) replaces Mark of the Wild on the side bar |
+
 ### Still to do in game
 
 | Addon | Step |
@@ -154,9 +162,8 @@ Three lists from Icy Veins, entered by item ID, each "only for" its spec: `Icy V
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
 | Naowh BiS List | Defensive bear list and raid lists for Courteney; lists for the other characters |
 | Damage meter | Turn on per character (Options, search "damage meter") on the other alts |
-| Shania | Untick "Character Specific Keybindings" so F6–F12 work |
+| Shania | Untick "Character Specific Keybindings" so F6–F12 work; Baganator profile `Personal`; pet bar off the XP bar in both layouts |
 | Bars and macros | Set up each character from its [playbook](../playbooks/) |
-| Laura | Mail Grim's and Pray's cloth gear; sell the level 35+ BoE gear |
 | Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
 
 ### Undo

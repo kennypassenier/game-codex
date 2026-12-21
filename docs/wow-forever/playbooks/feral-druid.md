@@ -37,29 +37,35 @@ Icy Veins does not list the point for every single level; follow this order and 
 | 2 `é` | Pounce / Rake (macro) – opener | Swipe | Moonfire |
 | 3 | Ferocious Bite | Demoralizing Roar | Rejuvenation |
 | 4 | Rip | Primal Bite (40) | Healing Touch |
-| 5 | Ravage / Shred (macro) | Bash | Regrowth |
-| 6 | Tiger's Fury (if trained) | Lacerate (25) | Entangling Roots |
+| 5 | Shred | Bash | Regrowth |
+| 6 | Ravage | Lacerate (25) | Entangling Roots |
 | 7 (click) | Prowl | Enrage | Innervate |
 | 8 (click) | Dash | Frenzied Regeneration | Tranquility |
 | 9 (click) | Cower | Challenging Roar | Rebirth |
+| 10–11 | – | – | Hibernate, War Stomp |
+| 12 | Cure (macro) | – | Cultivation |
 
 ### Mouse
 
 | Button | Key | Macro | From level |
 | :--- | :--- | :--- | :--- |
 | Sniper | F6 | Shifting Bark: Shifting Power, Shift: Barkskin | 40 (Barkskin earlier) |
-| Thumb front | F7 | Pull: Faerie Fire, any form | 18 |
+| Thumb front | F7 | Faerie Fire (spell; the Pull macro also exists) | 18 |
 | Thumb back | F8 | Int: Feral Charge | 20 (talent) |
 | Left front | F9 | Growl (goes Bear first) | 10 |
 | Left back | F10 | Nature's Grasp | 10 |
 | Scroll left | F11 | Cat; Shift: Travel, in water Aquatic | 20 / 30 / 16 |
 | Scroll right | F12 | Bear; Shift: mount | 10 |
 
-Side bar: Mark of the Wild, Thorns, Omen of Clarity, Teleport: Moonglade, Revive, Hibernate, Soothe Animal, Cure.
+Bar 2, slots 8–12: Healthstone on 10, Remove Curse on 12.
+
+Bar 3: Transformative Cocoon, Emblem of Slamming, R.O.I.D.S., pet, Aquatic Form, Teleport: Moonglade.
+
+Bar 4 (side bar, click only): Cozy Sleeping Bag, Rebirth, Revive, Thorns, Buff (macro).
 
 ## Macros
 
-Current macros, kept as they are, plus suggested additions.
+Current macros on Courteney (checked December 21, 2026). Do not change Bear: the mount line took a lot of debugging.
 
 ```lua
 -- Bear (F12): Shift = random favorite mount, otherwise Dire Bear Form
@@ -75,7 +81,22 @@ Current macros, kept as they are, plus suggested additions.
 ```
 
 ```lua
--- Pull (F7): targets the nearest enemy and casts the right Faerie Fire for the form
+-- Maul (Bear key 1): finds a target if you have none, starts auto attack
+#showtooltip Maul
+/cleartarget [dead][help]
+/targetenemy [noexists]
+/startattack
+/cast Maul
+```
+
+```lua
+-- Buff (side bar): Mark of the Wild; Shift = Thorns. On the friend under the mouse, else on yourself
+#showtooltip
+/cast [mod:shift,@mouseover,help][mod:shift,@player] Thorns; [@mouseover,help][@player] Mark of the Wild
+```
+
+```lua
+-- Pull: nearest enemy, the right Faerie Fire for the form (not on a bar yet)
 #showtooltip
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -90,7 +111,7 @@ Current macros, kept as they are, plus suggested additions.
 ```
 
 ```lua
--- Rake (Bar 1, key 2 "é"): Pounce from stealth, Rake otherwise
+-- Rake (Cat key 2 "é"): Pounce from stealth, Rake otherwise
 #showtooltip
 /cast [stealth] Pounce; Rake
 ```
@@ -101,43 +122,9 @@ Current macros, kept as they are, plus suggested additions.
 /cast [mod:shift] Barkskin; Shifting Power
 ```
 
-### Suggested improvements
+Also present: Int (Feral Charge, F8) and Cure (Abolish Poison + Remove Curse, Cat key 12).
 
-**Suggestion – Maul with a target finder.** The same start as the Pull macro, so Bear key 1 works even without a target:
-
-```lua
-#showtooltip Maul
-/cleartarget [dead][help]
-/targetenemy [noexists]
-/startattack
-/cast Maul
-```
-
-**Suggestion – Cure on mouseover.** Your Cure macro always leaves form and only cures yourself. This one cures the party member under your mouse, or yourself, and only shifts out when needed (put it on the side bar or Shift on F10):
-
-```lua
-#showtooltip Remove Curse
-/cast [@mouseover,help,nodead][@player] Remove Curse
-/cast [@mouseover,help,nodead][@player] Abolish Poison
-```
-
-**Suggestion – one buff button** for the side bar: Mark of the Wild, Shift for Thorns, always on yourself unless you hover a friend:
-
-```lua
-#showtooltip
-/cast [mod:shift,@mouseover,help][mod:shift,@player] Thorns; [@mouseover,help][@player] Mark of the Wild
-```
-
-**Suggestion – Rebirth and Innervate on mouseover** (Bar 1 caster 9 and 7):
-
-```lua
-#showtooltip Rebirth
-/cast [@mouseover,help,dead][] Rebirth
-```
-
-**Suggestion – Lacerate instead of Swipe on key 2 in Bear for single targets.** Icy Veins' tank priority is Primal Bite > Lacerate > Maul at 35+ rage; Lacerate is the button you press most, so it belongs on 1 or 2, not 6. Swipe then moves to 6 for packs. Only change this if it does not fight your muscle memory.
-
-**Suggestion – Shred and Claw split.** Shred only works from behind. Keep Claw on 1 (front) and the Ravage/Shred macro on 5 (behind): that is already right.
+Declined for now: Cure on mouseover, Rebirth on mouseover, Lacerate on Bear key 2, a Claw/Shred split. Rotations stay manual: no one-button sequence macros.
 
 ## Level guide
 
