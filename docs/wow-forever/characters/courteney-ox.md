@@ -25,13 +25,14 @@ Three Naowh gear sets (December 20, 2026), one click each on the bar bottom left
 | :--- | :--- |
 | Cat | Bludgeon of the Grinning Dog, Masons Fraternity Ring |
 | Bear | Embrace of the Lycan, Jangdor's Handcrafted Tunic, Freebooter's Armband, Heraldic Belt, Masons Fraternity Ring |
-| Resto | Conk Hammer of the Hierophant, Chieftain's Cloak of Spirit, Jinxed Hoodoo Kilt, Crystal-flecked Cord, Stonewalker's Slippers, Owlbeast Hide Gloves, Rugwood Mantle, War Handler's Gaze, Ring of Subtlety |
+| Resto | Conk Hammer of the Hierophant, Chieftain's Cloak of Spirit, Jinxed Hoodoo Kilt, Crystal-flecked Cord, Stonewalker's Slippers, Owlbeast Hide Gloves, Rugwood Mantle, War Handler's Gaze, Ring of Subtlety, Earth Warder's Vest |
 
 Updated December 21, 2026 after Zul'Farrak, compared with Naowh's stat weights (Feral DPS and Restoration):
 
 - Masons Fraternity Ring (+14 Agility, +5 Stamina) replaces Hematite Link of the Tiger in Cat and Bear (+0.9% for Cat).
 - Embrace of the Lycan (+16 Stamina, +32 Attack Power) replaces Undercity Reservist's Cap in Bear only; for Cat the cap stays better.
 - Resto: nothing in the bags beat the set.
+- Second check after a dungeon run (same evening): Earth Warder's Vest (+13 Intellect, 6 mana per 5 sec.) replaces Grimtotem Naturalist's Tunic in Resto (+6.5%). Nothing new for Cat or Bear; Greater Maul of Frost Protection (+13 Stamina) loses to The Chief's Enforcer.
 - Waiting for my OK: The Chief's Enforcer (43.5 DPS and a 323-damage stun proc) in Cat and Bear (+2.9% for Cat). Equipping it makes it non-tradeable, so it is not in the sets yet.
 
 ## Goals
