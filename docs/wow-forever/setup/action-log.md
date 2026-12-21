@@ -167,6 +167,8 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | TSM | New groups `Keep` (reagents, ammo, tools: never posted, sold or mailed), `Sell Food` and `Sell Consumables` (sold like the Base Group); `#Default` normal and maximum price set to the `Safe Sell` formulas; see [TSM setup](../gold/tsm-setup#in-use-since-december-21-2026) |
 | TSM names | Groups and operations renamed by role instead of character: parent groups `Prof` (Alchemy, Blacksmithing, Enchanting, Leatherworking, Tailoring) and `Sell` (Consumables, Food, Proven Sellers), `Keep (Never Sell)`; operations `Send to Alchemist`/`Blacksmith`/`Enchanter`/`Leatherworker`/`Tailor`/`Main`, `Post at Market`, `Vendor When Cheap` |
 | TSM categories | `Keep (Never Sell)` holds only the Skinning Knife and fishing poles; `Sell` has ten categories (Consumables, Food, Leather and Hides, Herbs, Metal and Stone, Elemental, Gems, Meat and Fish, Reagents and Tools, Quest Drops), each usable alone at the auction house and the vendor; `Proven Sellers` split into them |
+| RestedXP Active Items | Item window moved next to Bar 2: left edge on the micro menu's left edge (1277), buttons level with Bar 2; saved by RestedXP at logout or `/reload` |
+| Naowh Discovery quest pins | Were all off (found December 21, 2026): Quest Givers, Quest Objectives (Tracked Quests Only off) and Quests on Minimap turned on. Without them no addon showed quest objectives, because Questie's map and minimap icons are off on purpose |
 
 ### Still to do in game
 
