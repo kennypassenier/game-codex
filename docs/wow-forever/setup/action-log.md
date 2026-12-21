@@ -169,6 +169,10 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | TSM categories | `Keep (Never Sell)` holds only the Skinning Knife and fishing poles; `Sell` has ten categories (Consumables, Food, Leather and Hides, Herbs, Metal and Stone, Elemental, Gems, Meat and Fish, Reagents and Tools, Quest Drops), each usable alone at the auction house and the vendor; `Proven Sellers` split into them |
 | RestedXP Active Items | Item window moved next to Bar 2: left edge on the micro menu's left edge (1277), buttons level with Bar 2; saved by RestedXP at logout or `/reload` |
 | Naowh Discovery quest pins | Were all off (found December 21, 2026): Quest Givers, Quest Objectives (Tracked Quests Only off) and Quests on Minimap turned on. Without them no addon showed quest objectives, because Questie's map and minimap icons are off on purpose |
+| Naowh Junk Marker | Off: its "Sell your marked junk" window doubled RestedXP (grey junk) and TSM (Sell groups) |
+| Edit Mode layout `Healer Role Sort` | Copy of `Healer` with party frames sorted by role (tank, healer, DPS: the game's fixed order) |
+| Baganator category `Tools` | Under Equipment, before Weapon: Skinning Knife and every fishing pole (item IDs 7005, 6256, 6365, 6366, 6367, 12225, 19022, 19970), so Weapon and Armor show only gear in no set: free to sell or mail |
+| Courteney gear sets | The Chief's Enforcer now in Cat and Bear |
 
 ### Still to do in game
 
