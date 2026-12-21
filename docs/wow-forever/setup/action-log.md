@@ -155,6 +155,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | :--- | :--- |
 | Courteney | Bars match the [Feral playbook](../playbooks/feral-druid); Maul macro gets a target finder; new `Buff` macro (Mark of the Wild, Shift = Thorns) replaces Mark of the Wild and Thorns on the side bar; Pull macro on F7 instead of the Faerie Fire spell |
 | Shania | Account keybind set (was character-specific: F6–F12 and Ctrl+F now work); Hawk macro typo fixed; new Disengage (Shift: Cheetah) on F11 and FD Mount (Shift: mount) on F12; pet bar off the XP bar, centered above Bar 3 in `Personal` and `Healer`; damage meter on; Baganator was already on `Personal` |
+| Flip | Mouse moved to the scheme: F6 Rage, F7 Pull, F8 Charge (kept), F9 Taunt, F10 Block, F11 Battle, F12 Def Mount (Shift: mount); Battle Shout and War Stomp to Bar 2 slots 8–9; Bar 1: Revenge on `é`, Thunder Clap on 4 (Defensive), Overpower 3 / Thunder Clap 4 / Hamstring 5 (Battle); Sunder macro: tooltip typo fixed, target finder; macro icons set to their main spell; damage meter on; Baganator already `Personal` |
 | Account keybinds | Interact Key on Ctrl+F: stops the "Assign an Interact Key binding" tip at every login, on every character |
 
 ### Still to do in game
@@ -163,8 +164,9 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | :--- | :--- |
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
 | Naowh BiS List | Defensive bear list and raid lists for Courteney; lists for the other characters |
-| Damage meter | Turn on per character (Options, search "damage meter"); done: Courteney, Laura, Shania |
+| Damage meter | Turn on per character (Options, search "damage meter"); done: Courteney, Laura, Shania, Flip |
 | Bars and macros | Set up each character from its [playbook](../playbooks/) |
+| Macro icons | Courteney's `Buff` and Shania's `Disengage` and `FD Mount` still show the question mark in the macro window: set to Mark of the Wild, Disengage and Feign Death at next login |
 | Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
 
 ### Undo

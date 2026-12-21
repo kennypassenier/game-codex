@@ -99,4 +99,6 @@ Pet bar (hunters, warlocks): `Ctrl+1` to `Ctrl+0`, from the account set.
 - [ ] Put every spell on its final slot the first time you learn it; new ranks land on the same button.
 - [ ] Bar 1: 1–6 rotation, 7–9 clicked. Bar 2: the seven mouse roles above, in this order.
 - [ ] F12 macro starts with the mount line.
+- [ ] Every macro gets the icon of the main spell it casts (not the question mark), so it is recognizable in the macro window.
+- [ ] Rotations stay manual: no one-button sequence macros. Bigger changes to bars or macros are asked first.
 - [ ] Never bind spells to A, E, R, F or W X C V `<` without updating this page first.

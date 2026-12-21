@@ -44,13 +44,13 @@ Class quest at 30 unlocks Berserker Stance.
 | :--- | :--- | :--- |
 | 1 | Sunder Armor (macro, starts attack) | Heroic Strike |
 | 2 `é` | Revenge | Rend |
-| 3 | Shield Slam (40) | Overpower |
+| 3 | Demoralizing Shout; Shield Slam from 40 | Overpower |
 | 4 | Thunder Clap | Thunder Clap |
-| 5 | Demoralizing Shout | Hamstring |
-| 6 | Heroic Strike / Cleave (macro) | Execute |
-| 7 (click) | Victory Rush | Victory Rush |
-| 8 (click) | Last Stand | Retaliation |
-| 9 (click) | Concussion Blow | Mocking Blow |
+| 5 | Shield Bash | Hamstring |
+| 6 | Heroic Strike (Cleave macro later) | Execute (empty until trained) |
+| 7 (click) | Bloodrage | Mocking Blow |
+| 8–9 (click) | Victory Rush, Last Stand, Concussion Blow when trained | Retaliation when trained |
+| 11 | Disarm | – |
 
 Revenge on `é` mirrors the druid's main filler; Sunder on 1 mirrors Maul.
 
@@ -66,12 +66,18 @@ Revenge on `é` mirrors the druid's main filler; Sunder on 1 mirrors Maul.
 | Scroll left | F11 | Battle Stance; Shift: Berserker Stance | 1 / 30 |
 | Scroll right | F12 | Defensive Stance; Shift: mount | 10 |
 
-Side bar: Battle Shout, Hamstring, Disarm, Intimidating Shout, Pummel.
+Bar 2, slots 8–9 (click): Battle Shout, War Stomp; slot 10 Shoot Bow.
+
+Bar 3: Battle Stance, Defensive Stance, bandages, potion, weapons and shield for quick swaps.
+
+State on Flip, December 21, 2026 (level 20): Bar 1 and Bar 2 as above, all mouse macros in place.
 
 ## Macros
 
+Flip's macros (December 21, 2026). Each has the icon of its main spell.
+
 ```lua
--- Sunder Armor (key 1): finds a target and starts attacking
+-- Sunder attack (Defensive key 1): finds a target and starts attacking
 #showtooltip Sunder Armor
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -80,30 +86,61 @@ Side bar: Battle Shout, Hamstring, Disarm, Intimidating Shout, Pummel.
 ```
 
 ```lua
--- Heroic Strike / Cleave (key 6): Shift = Cleave for two or more mobs
-#showtooltip
-/cast [mod:shift] Cleave; Heroic Strike
-```
-
-```lua
--- Bloodrage (F6)
+-- Rage (F6)
 #showtooltip
 /cast [mod:shift] Berserker Rage; Bloodrage
 ```
 
 ```lua
--- Ranged pull (F7)
+-- Pull (F7): ranged pull with whatever is equipped
 #showtooltip
 /cleartarget [dead][help]
 /targetenemy [noexists]
-/cast Shoot Bow
 /cast Shoot Gun
+/cast Shoot Bow
 /cast Shoot Crossbow
 /cast Throw
 ```
 
 ```lua
--- Charge / Intercept / Shield Bash (F8). With Vanguard (25) Charge works in Defensive Stance
+-- Charge attack (F8), kept as it was. Before level 25 (Vanguard) Charge only works in Battle Stance
+#showtooltip Charge
+/startattack
+/cast Charge
+```
+
+```lua
+-- Taunt (F9): goes Defensive first; Shift = Challenging Shout
+#showtooltip [mod:shift] Challenging Shout; Taunt
+/cast [nostance:2] Defensive Stance
+/cast [mod:shift] Challenging Shout; Taunt
+```
+
+```lua
+-- Block (F10): goes Defensive first; Shift = Shield Wall
+#showtooltip [mod:shift] Shield Wall; Shield Block
+/cast [nostance:2] Defensive Stance
+/cast [mod:shift] Shield Wall; Shield Block
+```
+
+```lua
+-- Battle (F11): Shift = Berserker Stance (30)
+#showtooltip
+/cast [mod:shift] Berserker Stance; Battle Stance
+```
+
+```lua
+-- Def Mount (F12): Shift = random favorite mount
+#showtooltip Defensive Stance
+/run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
+/cast [nomod] Defensive Stance
+```
+
+Also present, not on a bar: `Stances` (toggles Battle and Defensive).
+
+Later (Suggestion): from 25 (Vanguard) or 30 (Intercept), Charge can grow into the full F8 macro: Charge out of combat, Intercept in combat, Shift = Shield Bash on mouseover:
+
+```lua
 #showtooltip
 /cast [mod:shift,@mouseover,harm,nodead][mod:shift] Shield Bash
 /stopmacro [mod:shift]
@@ -112,35 +149,6 @@ Side bar: Battle Shout, Hamstring, Disarm, Intimidating Shout, Pummel.
 /cast [combat,nostance:3] Berserker Stance
 /cast [combat] Intercept
 ```
-
-```lua
--- Taunt (F9)
-#showtooltip
-/cast [nostance:2] Defensive Stance
-/cast [mod:shift] Challenging Shout; Taunt
-```
-
-```lua
--- Shield Block / Shield Wall (F10)
-#showtooltip
-/cast [nostance:2] Defensive Stance
-/cast [mod:shift] Shield Wall; Shield Block
-```
-
-```lua
--- Battle / Berserker (F11)
-#showtooltip
-/cast [mod:shift] Berserker Stance; Battle Stance
-```
-
-```lua
--- Defensive Stance / mount (F12)
-#showtooltip
-/run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
-/cast [nomod] Defensive Stance
-```
-
-Before level 25 (no Vanguard), Charge needs Battle Stance: add `/cast [nocombat,nostance:1] Battle Stance` above the Charge line until then.
 
 ## Level guide
 
