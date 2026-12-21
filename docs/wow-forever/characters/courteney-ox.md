@@ -1,13 +1,13 @@
 # Courteney Ox
 
-Druid, level 52. Main character and the account's main gatherer: Travel Form lets a druid pick herbs and skin without dismounting.
+Druid, level 53. Main character and the account's main gatherer: Travel Form lets a druid pick herbs and skin without dismounting.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Druid |
-| Level | 52 (December 19, 2026) |
+| Level | 53 (December 21, 2026) |
 | Primary professions | Skinning 300, Herbalism 73 |
 | Secondary professions | Fishing 257, Cooking 129 |
 | Keybinds | Account-wide (no character-specific bindings file) |
@@ -31,64 +31,22 @@ Three Naowh gear sets (December 20, 2026), one click each on the bar bottom left
 
 - [ ] Level 60
 - [ ] Herbalism to 300
-- [ ] Mouse map and keybinds documented (phase 5)
+- [x] Mouse map, keybinds and macros (December 21, 2026)
+- [ ] Set the `Buff` macro icon to Mark of the Wild (still a question mark in the macro window)
 
 ## Macros
 
-Current macros, exactly as they are in the game.
+The macros exactly as they are in the game (checked December 21, 2026), with their text, are on the [playbook](../playbooks/feral-druid#macros). Where each one sits:
 
-### Bear
-
-Shift: summon a random favorite mount. No modifier: Dire Bear Form.
-
-<<< @/snippets/wow-forever/macros/druid.txt#bear{lua}
-
-### Cat
-
-Shift while swimming: Aquatic Form. Shift: Travel Form. No modifier: Cat Form.
-
-<<< @/snippets/wow-forever/macros/druid.txt#cat{lua}
-
-### Cure
-
-Leaves the current form, then removes poison and a curse from yourself.
-
-<<< @/snippets/wow-forever/macros/druid.txt#cure{lua}
-
-### Growl
-
-Goes into Bear Form if needed, then taunts.
-
-<<< @/snippets/wow-forever/macros/druid.txt#growl{lua}
-
-### Int
-
-Feral Charge in form 1 or form 3.
-
-<<< @/snippets/wow-forever/macros/druid.txt#int{lua}
-
-::: info To test in game
-Check that the cat version of Feral Charge has the same spell name as the bear version in Forever. If it does not, the macro does nothing in Cat Form.
-:::
-
-### Maul
-
-<<< @/snippets/wow-forever/macros/druid.txt#maul{lua}
-
-### Pull
-
-Clears a dead or friendly target, targets the nearest enemy, then casts Faerie Fire (Feral) in form 1 or 3, or Faerie Fire otherwise.
-
-<<< @/snippets/wow-forever/macros/druid.txt#pull{lua}
-
-### Rake
-
-Pounce from stealth, Rake otherwise.
-
-<<< @/snippets/wow-forever/macros/druid.txt#rake{lua}
-
-### Shifting Bark
-
-Shift: Barkskin. No modifier: Shifting Power.
-
-<<< @/snippets/wow-forever/macros/druid.txt#shifting-bark{lua}
+| Macro | Button |
+| :--- | :--- |
+| Maul | Bear key 1 (target finder added December 21) |
+| Rake | Cat key 2 `é` |
+| Cure | Cat key 12 |
+| Shifting Bark | F6 |
+| Pull | F7 (replaced the Faerie Fire spell December 21) |
+| Int | F8 |
+| Growl | F9 |
+| Cat | F11 |
+| Bear | F12 (mount on Shift; do not change) |
+| Buff | Side bar (new December 21): Mark of the Wild, Shift: Thorns, on a friendly target or yourself |

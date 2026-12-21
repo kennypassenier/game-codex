@@ -14,69 +14,28 @@ Hunter, level 30. Leatherworker.
 
 ## Playbook
 
-[Beast Mastery Hunter playbook](../playbooks/beast-mastery-hunter). Receives the TSM group `Shania Leather`. Uses the account keybind set since December 21, 2026.
+[Beast Mastery Hunter playbook](../playbooks/beast-mastery-hunter). Receives the TSM group `Shania Leather`. Uses the account keybind set since December 21, 2026. Pet bar centered above Bar 3 in both layouts.
 
 ## Goals
 
 - [ ] Level 35 for Artisan Leatherworking
-- [ ] Remove the two keybinds to BetterFishing (`G`, `H`); the addon is no longer installed
-- [ ] Fix the macros below that have a typo
-- [ ] Mouse map and keybinds documented (phase 5)
+- [x] Account keybind set instead of her own (December 21, 2026); the old G/H BetterFishing binds are gone with it
+- [x] Hawk typo fixed, mouse map and macros (December 21, 2026)
+- [ ] Set the `Disengage` and `FD Mount` macro icons (still a question mark in the macro window)
 
 ## Macros
 
-Current macros, exactly as they are in the game.
+The macros exactly as they are in the game (checked December 21, 2026), with their text, are on the [playbook](../playbooks/beast-mastery-hunter#macros). Where each one sits:
 
-### AiO Pet Utility
-
-Shift or dead pet: Revive Pet. No pet: Call Pet. Otherwise: Mend Pet.
-
-<<< @/snippets/wow-forever/macros/hunter.txt#aio-pet-utility{lua}
-
-### AutoShot
-
-Clears a dead or friendly target, targets the nearest enemy, then starts Auto Shot on the mouseover enemy or the target.
-
-<<< @/snippets/wow-forever/macros/hunter.txt#autoshot{lua}
-
-### Feign
-
-In combat: Feign Death and set the pet to passive. Then Freezing Trap.
-
-<<< @/snippets/wow-forever/macros/hunter.txt#feign{lua}
-
-### Hawk
-
-<<< @/snippets/wow-forever/macros/hunter.txt#hawk{lua}
-
-::: danger Typo
-The last line reads `/cst` instead of `/cast`, so Auto Shot never starts. Change it to `/cast !Auto Shot`.
-:::
-
-### Hunter's Growl
-
-Hunter's Mark, sends the pet in, and taunts with the pet.
-
-<<< @/snippets/wow-forever/macros/hunter.txt#hunters-growl{lua}
-
-### Melee
-
-<<< @/snippets/wow-forever/macros/hunter.txt#melee{lua}
-
-### Multi
-
-<<< @/snippets/wow-forever/macros/hunter.txt#multi{lua}
-
-::: danger Typo
-The first line reads `#showtooltop` instead of `#showtooltip`, so the button does not show the Multi-Shot icon and cooldown.
-:::
-
-### Pet
-
-Attack when the pet has no target, follow when it has one.
-
-<<< @/snippets/wow-forever/macros/hunter.txt#pet{lua}
-
-### Pet Panic Button
-
-<<< @/snippets/wow-forever/macros/hunter.txt#pet-panic-button{lua}
+| Macro | Button |
+| :--- | :--- |
+| Hunter's Growl | Key 1 |
+| AutoShot | Key 2 `é` |
+| Pet | F6 |
+| Multi | F7 |
+| Hawk | F8 (typo fixed December 21) |
+| Melee | F10 |
+| Disengage | F11 (new December 21; Shift: Aspect of the Cheetah) |
+| FD Mount | F12 (new December 21; Shift: mount) |
+| AiO Pet Utility | Side bar |
+| Feign, Pet Panic Button | Not on a bar |

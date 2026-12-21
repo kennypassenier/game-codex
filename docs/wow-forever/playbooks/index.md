@@ -9,6 +9,7 @@ One page per spec I play: the Icy Veins (WoW Forever) build, which spells to tra
 | [Beast Mastery Hunter](./beast-mastery-hunter) | Shania Gooris | [Beast Mastery Hunter](https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-guide) |
 | [Frost Mage](./frost-mage) | Laura Tesoro | [Frost Mage](https://www.icy-veins.com/wow-forever/frost-mage-ranged-dps-pve-guide) |
 | [Affliction Warlock](./affliction-warlock) | Grim Burton | [Affliction Warlock](https://www.icy-veins.com/wow-forever/affliction-warlock-ranged-dps-pve-guide) |
+| [Subtlety Rogue](./subtlety-rogue) | Keira Quietly | No full build page used; spec chosen from the [DPS tier list](https://www.icy-veins.com/wow-forever/pve-tier-list-dps-specs) and the [Subtlety guide](https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-guide) |
 | Restoration Druid | Courteney Ox (second spec) | Coming: [Restoration Druid](https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-guide) |
 
 Every playbook follows the [Keybind scheme](../controls/keybind-scheme): Bar 1 keys 1–6 for the rotation, 7–9 clicked, Bar 2 on the mouse with the same role per button on every class.

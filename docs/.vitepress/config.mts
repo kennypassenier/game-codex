@@ -117,7 +117,8 @@ export default withMermaid({
                         { text: 'Protection Warrior', link: '/wow-forever/playbooks/protection-warrior' },
                         { text: 'Beast Mastery Hunter', link: '/wow-forever/playbooks/beast-mastery-hunter' },
                         { text: 'Frost Mage', link: '/wow-forever/playbooks/frost-mage' },
-                        { text: 'Affliction Warlock', link: '/wow-forever/playbooks/affliction-warlock' }
+                        { text: 'Affliction Warlock', link: '/wow-forever/playbooks/affliction-warlock' },
+                        { text: 'Subtlety Rogue', link: '/wow-forever/playbooks/subtlety-rogue' }
                     ]
                 },
                 {

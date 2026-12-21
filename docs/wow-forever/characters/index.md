@@ -6,13 +6,13 @@ My WoW Forever characters, their professions and their role in the setup. Each a
 
 | Character | Class | Level | Primary professions | Secondary professions | Role |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Courteney Ox](./courteney-ox) | Druid | 52 | Skinning 300, Herbalism 73 | Fishing 257, Cooking 129 | Main; gathers herbs, leather and scarce materials |
+| [Courteney Ox](./courteney-ox) | Druid | 53 | Skinning 300, Herbalism 73 | Fishing 257, Cooking 129 | Main; gathers herbs, leather and scarce materials |
 | [Shania Gooris](./shania-gooris) | Hunter | 30 | Skinning, Leatherworking (low) | – | Leatherworking |
 | [Laura Tesoro](./laura-tesoro) | Mage | 15 | Skinning, Tailoring (both low) | – | Tailoring |
-| [Flip Kowlier](./flip-kowlier) | Warrior | 21 | Skinning, Mining (becomes Blacksmithing) | – | Blacksmithing |
-| [Keira Quietly](./keira-quietly) | Rogue | 7 | Skinning | – | Open |
+| [Flip Kowlier](./flip-kowlier) | Warrior | 20 | Skinning, Mining (becomes Blacksmithing) | – | Blacksmithing |
+| [Keira Quietly](./keira-quietly) | Rogue | 8 | Skinning | – | Subtlety |
 
-Levels and skills as of December 19, 2026. The goal is every class and every profession on the account.
+Levels as of December 21, 2026; skills as of December 19, 2026. The goal is every class and every profession on the account.
 
 ### New alts
 

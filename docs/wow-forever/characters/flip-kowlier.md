@@ -1,13 +1,13 @@
 # Flip Kowlier
 
-Warrior, level 21. Future blacksmith.
+Warrior, level 20. Future blacksmith.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Warrior |
-| Level | 21 (December 19, 2026) |
+| Level | 20 (December 21, 2026) |
 | Primary professions | Skinning, Mining (to be replaced by Blacksmithing) |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
@@ -19,27 +19,21 @@ Warrior, level 21. Future blacksmith.
 ## Goals
 
 - [ ] Replace Mining with Blacksmithing
-- [ ] Fix the macro below that has a typo
-- [ ] Mouse map and keybinds documented (phase 5)
+- [x] Sunder typo fixed, mouse map on the scheme, stance bars (December 21, 2026)
+- [ ] Bags: one free slot on December 21; Mail/plate for later was sorted by hand
 
 ## Macros
 
-Current macros, exactly as they are in the game.
+The macros exactly as they are in the game (checked December 21, 2026), with their text, are on the [playbook](../playbooks/protection-warrior#macros). Where each one sits:
 
-### Charge attack
-
-<<< @/snippets/wow-forever/macros/warrior.txt#charge-attack{lua}
-
-### Stances
-
-Defensive Stance from stance 1, Battle Stance otherwise.
-
-<<< @/snippets/wow-forever/macros/warrior.txt#stances{lua}
-
-### Sunder attack
-
-<<< @/snippets/wow-forever/macros/warrior.txt#sunder-attack{lua}
-
-::: danger Typo
-The first line reads `#showtooltipo` instead of `#showtooltip`, so the button does not show the Sunder Armor icon.
-:::
+| Macro | Button |
+| :--- | :--- |
+| Sunder attack | Defensive key 1 (typo fixed, target finder) |
+| Rage | F6 |
+| Pull | F7 |
+| Charge attack | F8 |
+| Taunt | F9 |
+| Block | F10 |
+| Battle | F11 |
+| Def Mount | F12 (Shift: mount) |
+| Stances | Not on a bar |
