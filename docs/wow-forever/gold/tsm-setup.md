@@ -242,7 +242,9 @@ A round takes about five minutes, at a mailbox and the auction house.
 | `Pray Alchemy` | Herbs and vials | Mailing `To Pray`; Auctioning and Vendoring overridden with nothing |
 | `Grim Enchanting` | 24 dusts, essences, shards, Nexus Crystal | Mailing `To Grim`; Auctioning and Vendoring overridden with nothing |
 | `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`; no mailing (every character posts its own); Vendoring `Vendor Cheap` (inherited), so an item whose market drops near vendor price goes to the vendor instead of staying in the bags |
-| `Keep` | 511 items I use myself: food and drink (vendor and cooked), potions, elixirs, flasks, scrolls, bandages, weapon stones, oils and poisons, class reagents, ammo, profession tools (skinning knife, mining pick, blacksmith hammer, fishing poles, lures, enchanting rods) | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
+| `Keep` | 53 items: class reagents, arrows and bullets, profession tools (skinning knife, mining pick, blacksmith hammer, fishing poles, lures, enchanting rods) | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
+| `Sell Food` | 172 items: vendor food and water, everything Cooking makes, buff food and drinks | Inherits `#Default` and `Vendor Cheap`: everything is offered, no amount kept back |
+| `Sell Consumables` | 286 items: potions, elixirs, flasks, scrolls, bandages, sharpening and weight stones, oils, poisons, Juju and other special consumables | Inherits `#Default` and `Vendor Cheap`: everything is offered, no amount kept back |
 | Base Group (everything else) | Ungrouped items | Auctioning `#Default` (same prices as `Safe Sell` since December 21, 2026), Vendoring `Vendor Cheap` |
 
 Vendoring `Vendor Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell` (min number of expires 0: with 20 nothing was ever sold); never soulbound items; buying off. Dry run: Ctrl+click "Sell Groups" at a vendor prints "Would sell …" lines in the General chat tab without selling. Use only "Sell Groups" in the vendor window: "Sell Trash", "Sell BoEs" and "Sell All" ignore the groups.
@@ -252,16 +254,16 @@ Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmit
 Routine on every character, with full bags:
 
 1. **Mailbox:** TSM Mailing tab, send the profession groups. Every profession character gets its materials; on the crafter itself the group stays in the bags.
-2. **Auction house:** TSM Auctioning, select `Base Group` and `Sell AH`, Run Post Scan, scroll through. `Keep` and the profession groups are never offered; items below their minimum price are skipped.
+2. **Auction house:** TSM Auctioning, select `Base Group`, `Sell AH`, `Sell Food` and `Sell Consumables`, Run Post Scan, scroll through. `Keep` and the profession groups are never offered; items below their minimum price are skipped. To keep food or potions for myself, I untick `Sell Food` or `Sell Consumables` for that round.
 3. **Vendor:** TSM Vendoring, "Sell Groups" (Ctrl+click first for a dry run). Only items worth less than 120% of their vendor price on the AH go; soulbound items, so all gear in my equipment sets, never.
 
 What still needs me: soulbound gear that is in no equipment set (TSM never sells soulbound items), and recipes, patterns and plans, which the Base Group posts unless I move them to `Keep`.
 
-### `Keep`
+### `Keep`, `Sell Food` and `Sell Consumables`
 
-Built on December 21, 2026 from the game data in my addons: ForeverBuffed's consumables list (flasks, elixirs, food, drinks, weapon buffs, scrolls, protection potions), every item made by First Aid, Cooking and Alchemy in Naowh Forever's recipe data, plus vendor food and water, class reagents, arrows and bullets, and profession tools. Left out on purpose, so they stay sellable: transmuted bars (Gold, Truesilver, Arcanite), elemental essences, Living Essence, Essence of Undeath, Blackmouth Oil, Fire Oil, Stonescale Oil, Ghost Dye, Goblin Rocket Fuel and the Alchemist's Stone. Nine items that were already in a group stayed there ("move already grouped items" off).
+First built as one `Keep` group of 511 items; the same day split in three, because I usually sell food and consumables too (no buffer kept back, my choice). Built on December 21, 2026 from the game data in my addons: ForeverBuffed's consumables list (flasks, elixirs, food, drinks, weapon buffs, scrolls, protection potions), every item made by First Aid, Cooking and Alchemy in Naowh Forever's recipe data, plus vendor food and water, class reagents, arrows and bullets, and profession tools. Left out on purpose, so they stay sellable: transmuted bars (Gold, Truesilver, Arcanite), elemental essences, Living Essence, Essence of Undeath, Blackmouth Oil, Fire Oil, Stonescale Oil, Ghost Dye, Goblin Rocket Fuel and the Alchemist's Stone. Items that were already in another group stayed there ("move already grouped items" off).
 
-To sell something from `Keep` after all (for example potions once Pray crafts them to sell): drag it to `Sell AH` in TSM, Groups.
+To move an item between these groups: drag it in TSM, Groups.
 
 ### `#Default` posting prices
 

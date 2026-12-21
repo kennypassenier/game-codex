@@ -164,7 +164,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Account keybinds | Interact Key on Ctrl+F: stops the "Assign an Interact Key binding" tip at every login, on every character |
 | ForeverBuffed | Reminder bar moved 16 units down (`barY` 252 → 236), just above Courteney's form bar; account-wide, so the same spot on every character |
 | Naowh Roll Bars | On (QoL, Loot & Items); anchor `BOTTOM` at y 267, growth Up: the first roll sits just above the ForeverBuffed icon, more rolls stack upward, never over the action bars |
-| TSM | New group `Keep` (511 consumables, reagents and tools: never posted, sold or mailed); `#Default` normal and maximum price set to the `Safe Sell` formulas; see [TSM setup](../gold/tsm-setup#keep) |
+| TSM | New groups `Keep` (reagents, ammo, tools: never posted, sold or mailed), `Sell Food` and `Sell Consumables` (sold like the Base Group); `#Default` normal and maximum price set to the `Safe Sell` formulas; see [TSM setup](../gold/tsm-setup#keep-sell-food-and-sell-consumables) |
 
 ### Still to do in game
 
