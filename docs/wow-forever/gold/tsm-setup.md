@@ -45,7 +45,7 @@ The app already delivers data: on December 19, 2026 the App Helper held region d
 Today only Courteney uses the profile `Personal`; every other character uses `Default`. Following the naming rule, everyone goes to `Personal`.
 
 - [ ] On every character: `/tsm`, Settings, General, Profiles, choose `Personal`
-- [ ] New characters (Spark, Pray, Kevin, Aura, Stephen, Mace, Henry, Grim): the same at first login
+- [ ] New characters: the same at first login (done for Spark, Grim, Aura and Pray; Henry when he is needed)
 - [ ] Delete the profile `Default` only when no character uses it any more
 
 Groups and operations belong to the profile, so all characters then share the same lists.
