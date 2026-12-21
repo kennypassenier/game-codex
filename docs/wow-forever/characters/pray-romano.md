@@ -7,7 +7,7 @@ Priest, level 1. The account's alchemist.
 | Topic | Value |
 | :--- | :--- |
 | Class | Priest |
-| Spec | Not chosen yet |
+| Spec | Shadow, by Icy Veins' recommended route: Naowh build `Shadow (Meditation to 40)` to level 40, then a respec (1 gold) to `Shadow (Respec at 40)` |
 | Level | 1 (December 21, 2026) |
 | Primary professions | Herbalism + Alchemy (planned) |
 | Role | Alchemist: the TSM mailing operation `Send to Alchemist` sends herbs here |
@@ -28,7 +28,8 @@ Done with the [first-login checklist](../setup/action-log#first-login-checklist-
 ## Goals
 
 - [ ] Pick a RestedXP guide (the guide picker is still open)
-- [ ] Choose a spec; Naowh has every Icy Veins priest leveling build (Discipline, Holy and three Shadow routes)
+- [x] Spec: Shadow (chosen December 21, 2026). Icy Veins recommends taking Meditation early for less downtime, then respeccing at 40 for Shadowform
+- [ ] Level 40: respec and switch to the `Shadow (Respec at 40)` build
 - [ ] Bars and macros
 - [ ] Learn Herbalism and Alchemy
 - [ ] Alchemy goal: transmutes at 275 (see [crafting profits](../gold/crafting-profits))

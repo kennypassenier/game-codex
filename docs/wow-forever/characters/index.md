@@ -21,7 +21,7 @@ Created on December 19, 2026; professions not chosen yet unless noted.
 | Character | Class | Note |
 | :--- | :--- | :--- |
 | [Spark Twain](./spark-twain) | Shaman | Enhancement; level 1, set up December 21 |
-| [Pray Romano](./pray-romano) | Priest | Herbalism + Alchemy; level 1, set up December 21 |
+| [Pray Romano](./pray-romano) | Priest | Shadow; Herbalism + Alchemy; level 1, set up December 21 |
 | Kevin Dart | Hunter | – |
 | [Aura Dern](./aura-dern) | Paladin | Retribution; level 1, set up December 21 |
 | Stephen Coldbert | Mage | – |
