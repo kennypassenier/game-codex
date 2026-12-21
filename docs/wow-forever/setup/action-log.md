@@ -173,6 +173,8 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Edit Mode layout `Healer Role Sort` | Copy of `Healer` with party frames sorted by role (tank, healer, DPS: the game's fixed order) |
 | Baganator category `Tools` | Under Equipment, before Weapon: Skinning Knife and every fishing pole (item IDs 7005, 6256, 6365, 6366, 6367, 12225, 19022, 19970), so Weapon and Armor show only gear in no set: free to sell or mail |
 | Courteney gear sets | The Chief's Enforcer now in Cat and Bear |
+| TSM `Post at Market` | Deleted: no group or item used it, `#Default` holds the same prices |
+| Naowh Plan for Other Characters | On (`statWeights.planAlts`): the BiS List, Stat Weights and the Market's Upgrades can weigh gear for another character, picked under "Plan Gear For". Each alt must log in once with Naowh on to be known; gear is as last logged out |
 
 ### Still to do in game
 

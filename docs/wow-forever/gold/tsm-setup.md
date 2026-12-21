@@ -163,9 +163,9 @@ Grey junk is not TSM's job: RestedXP sells it at every merchant.
 
 Two earlier tries went wrong. The default formula showed items at full price, and `80% vendorsell` let everything through for items a vendor does not buy (vendor price 0). With `vendorsell - 1s` an item without vendor price never shows. The "%" column in the sniper is the price against this maximum, not the profit.
 
-### Auctioning "Safe Sell" (in use)
+### Auctioning "Safe Sell" (history, deleted)
 
-The operation that is actually set up, attached to the group `Sell AH` (60 items from my own sales history, "override parent" on).
+The first selling operation, attached to the group `Sell AH` (60 items from my own sales history, "override parent" on). Later renamed `Post at Market`; its prices moved into `#Default` and it was deleted on December 21, 2026, once no group used it.
 
 | Field | Value |
 | :--- | :--- |
@@ -256,11 +256,10 @@ Names describe the role, never the character: when a new character takes over a 
 | `Sell > Meat and Fish` | 11: raw meat, eggs, clam and fish for cooking | |
 | `Sell > Reagents and Tools` | 42: class reagents, arrows and bullets, Light Feather, Small Flame Sac, Gyrochronatom, mining pick, blacksmith hammer, enchanting rods, spanner | |
 | `Sell > Quest Drops` | 7: Power Crystals, Un'Goro Soil, Vibrant Plume, Soft Bushy Tail, Torn Bear Pelt | |
-| Base Group (everything else) | Ungrouped items | Auctioning `#Default` (same prices as `Post at Market`), Vendoring `Vendor When Cheap`. Works as the category "everything else": gear, recipes and any item not in a list |
+| Base Group (everything else) | Ungrouped items | Auctioning `#Default`, Vendoring `Vendor When Cheap`. Works as the category "everything else": gear, recipes and any item not in a list |
 
 | Operation | Old name | Module |
 | :--- | :--- | :--- |
-| `Post at Market` | `Safe Sell` | Auctioning; attached to nothing since `Sell > Proven Sellers` was split into categories, same prices as `#Default` |
 | `#Default` | – (TSM's own default, cannot be renamed) | Every module |
 | `Send to Alchemist`, `Send to Blacksmith`, `Send to Enchanter`, `Send to Leatherworker`, `Send to Tailor` | `To Pray`, `To Flip`, `To Grim`, `To Shania`, `To Laura` | Mailing |
 | `Send to Main` | `To Courteney` (not attached to a group) | Mailing |
@@ -288,6 +287,6 @@ To move an item between these groups: drag it in TSM, Groups.
 
 ### `#Default` posting prices
 
-Until December 21, 2026 the normal and maximum price of `#Default` were TSM's defaults: `max(2*avg(crafting,dbmarket,dbregionmarketavg),12*vendorsell)` and `max(5*avg(…),30*vendorsell)`. For cheap green gear that meant 12 times the vendor price, about ten times the market value (Wolf Rider's Boots of the Beast: 6g 52s against a market of 59s). Now they match `Post at Market` (then called `Safe Sell`): normal `max(250% vendorsell, 120% first(dbmarket, dbregionmarketavg))`, maximum `max(300% vendorsell, 200% first(dbmarket, dbregionmarketavg))`.
+Until December 21, 2026 the normal and maximum price of `#Default` were TSM's defaults: `max(2*avg(crafting,dbmarket,dbregionmarketavg),12*vendorsell)` and `max(5*avg(…),30*vendorsell)`. For cheap green gear that meant 12 times the vendor price, about ten times the market value (Wolf Rider's Boots of the Beast: 6g 52s against a market of 59s). Now they match `Safe Sell` (later `Post at Market`, deleted on December 21, 2026): normal `max(250% vendorsell, 120% first(dbmarket, dbregionmarketavg))`, maximum `max(300% vendorsell, 200% first(dbmarket, dbregionmarketavg))`.
 
 When the profession groups were imported, items already in `Sell AH` stayed there ("move already grouped items" off); they are now in the `Sell` categories: 20 items such as Light, Medium, Heavy and Thick Leather, hides, Heavy Stone, Mithril Ore, Blindweed and Ghost Mushroom. Drag one to a profession group in TSM to mail it instead.
