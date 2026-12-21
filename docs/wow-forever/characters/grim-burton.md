@@ -8,7 +8,7 @@ Warlock. Enchanter for the account; the cloth-wearer I want to play most after C
 | :--- | :--- |
 | Class | Warlock |
 | Level | 1 (December 21, 2026) |
-| Spec | Affliction, see [playbook](../playbooks/affliction-warlock) |
+| Spec | Affliction, see [playbook](../playbooks/affliction-warlock); Naowh talent build `Affliction` follows the Icy Veins leveling order (updated December 21, 2026) |
 | Primary profession | Enchanting (planned) |
 | Keybinds | Account-wide (F6–F12 on the mouse) |
 | Mail | Receives the TSM group `Prof > Enchanting` (mailing `Send to Enchanter`) (dusts, essences, shards) |
