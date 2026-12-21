@@ -15,7 +15,7 @@ Mage, level 15. Tailor.
 
 ## Playbook
 
-[Frost Mage playbook](../playbooks/frost-mage). Tailoring plan: Naowh Recipe Window → Skill-up Plan to 300 (on since December 21, 2026). She receives the TSM group `Laura Tailoring`; Linen, Wool and Coarse Thread no longer go to her (skill 128+).
+[Frost Mage playbook](../playbooks/frost-mage). Tailoring plan: Naowh Recipe Window → Skill-up Plan to 300 (on since December 21, 2026). She receives the TSM group `Prof > Tailoring` (mailing `Send to Tailor`); Linen, Wool and Coarse Thread no longer go to her (skill 128+).
 
 ## Goals
 

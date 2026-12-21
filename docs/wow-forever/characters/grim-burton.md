@@ -11,7 +11,7 @@ Warlock. Enchanter for the account; the cloth-wearer I want to play most after C
 | Spec | Affliction, see [playbook](../playbooks/affliction-warlock) |
 | Primary profession | Enchanting (planned) |
 | Keybinds | Account-wide (F6–F12 on the mouse) |
-| Mail | Receives the TSM group `Grim Enchanting` (dusts, essences, shards) |
+| Mail | Receives the TSM group `Prof > Enchanting` (mailing `Send to Enchanter`) (dusts, essences, shards) |
 
 ## Goals
 
