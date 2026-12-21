@@ -153,7 +153,8 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 
 | Character | Change |
 | :--- | :--- |
-| Courteney | Bars match the [Feral playbook](../playbooks/feral-druid); Maul macro gets a target finder; new `Buff` macro (Mark of the Wild, Shift = Thorns) replaces Mark of the Wild on the side bar |
+| Courteney | Bars match the [Feral playbook](../playbooks/feral-druid); Maul macro gets a target finder; new `Buff` macro (Mark of the Wild, Shift = Thorns) replaces Mark of the Wild and Thorns on the side bar; Pull macro on F7 instead of the Faerie Fire spell |
+| Account keybinds | Interact Key on Ctrl+F: stops the "Assign an Interact Key binding" tip at every login, on every character |
 
 ### Still to do in game
 

@@ -31,6 +31,7 @@ On AZERTY the key above the letters that sends 2 is `é`; that is why the opener
 | `A`, `E`, `R`, `F` | Their standard game functions; never bound to spells |
 | `²` | Autorun |
 | Middle mouse click | Ping |
+| `Ctrl+F` | Interact Key: talk to the NPC or loot the object you face (account-wide, December 21, 2026) |
 | `W` | Sheathe or unsheathe weapon |
 | `W` `X` `C` `V` `<` | Free for now; not used for spells until we decide otherwise |
 

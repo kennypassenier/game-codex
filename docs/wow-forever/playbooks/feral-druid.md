@@ -50,7 +50,7 @@ Icy Veins does not list the point for every single level; follow this order and 
 | Button | Key | Macro | From level |
 | :--- | :--- | :--- | :--- |
 | Sniper | F6 | Shifting Bark: Shifting Power, Shift: Barkskin | 40 (Barkskin earlier) |
-| Thumb front | F7 | Faerie Fire (spell; the Pull macro also exists) | 18 |
+| Thumb front | F7 | Pull: Faerie Fire, any form | 18 |
 | Thumb back | F8 | Int: Feral Charge | 20 (talent) |
 | Left front | F9 | Growl (goes Bear first) | 10 |
 | Left back | F10 | Nature's Grasp | 10 |
@@ -61,7 +61,7 @@ Bar 2, slots 8–12: Healthstone on 10, Remove Curse on 12.
 
 Bar 3: Transformative Cocoon, Emblem of Slamming, R.O.I.D.S., pet, Aquatic Form, Teleport: Moonglade.
 
-Bar 4 (side bar, click only): Cozy Sleeping Bag, Rebirth, Revive, Thorns, Buff (macro).
+Bar 4 (side bar, click only): Cozy Sleeping Bag, Rebirth, Revive, Buff (macro; Thorns is Shift on it).
 
 ## Macros
 
@@ -96,7 +96,7 @@ Current macros on Courteney (checked December 21, 2026). Do not change Bear: the
 ```
 
 ```lua
--- Pull: nearest enemy, the right Faerie Fire for the form (not on a bar yet)
+-- Pull (F7): nearest enemy, the right Faerie Fire for the form
 #showtooltip
 /cleartarget [dead][help]
 /targetenemy [noexists]
