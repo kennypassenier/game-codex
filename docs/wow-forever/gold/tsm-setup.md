@@ -241,7 +241,7 @@ A round takes about five minutes, at a mailbox and the auction house.
 | `Flip Mining` | Ore, bars, stones, grinding stones, flux | Mailing `To Flip`; Auctioning and Vendoring overridden with nothing |
 | `Pray Alchemy` | Herbs and vials | Mailing `To Pray`; Auctioning and Vendoring overridden with nothing |
 | `Grim Enchanting` | 24 dusts, essences, shards, Nexus Crystal | Mailing `To Grim`; Auctioning and Vendoring overridden with nothing |
-| `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`; no mailing (every character posts its own), Vendoring overridden with nothing |
+| `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`; no mailing (every character posts its own); Vendoring `Vendor Cheap` (inherited), so an item whose market drops near vendor price goes to the vendor instead of staying in the bags |
 | Base Group (everything else) | Ungrouped items | Auctioning `#Default` (minimum price never below 200% vendor price), Vendoring `Vendor Cheap` |
 
 Vendoring `Vendor Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell`, or after 20 expired auctions; never soulbound items; buying off.
