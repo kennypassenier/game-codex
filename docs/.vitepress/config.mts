@@ -120,7 +120,8 @@ export default withMermaid({
                         { text: 'Affliction Warlock', link: '/wow-forever/playbooks/affliction-warlock' },
                         { text: 'Subtlety Rogue', link: '/wow-forever/playbooks/subtlety-rogue' },
                         { text: 'Enhancement Shaman', link: '/wow-forever/playbooks/enhancement-shaman' },
-                        { text: 'Retribution Paladin', link: '/wow-forever/playbooks/retribution-paladin' }
+                        { text: 'Retribution Paladin', link: '/wow-forever/playbooks/retribution-paladin' },
+                        { text: 'Shadow Priest', link: '/wow-forever/playbooks/shadow-priest' }
                     ]
                 },
                 {

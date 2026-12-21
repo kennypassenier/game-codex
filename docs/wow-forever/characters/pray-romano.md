@@ -12,7 +12,12 @@ Priest, level 1. The account's alchemist.
 | Primary professions | Herbalism + Alchemy (planned) |
 | Role | Alchemist: the TSM mailing operation `Send to Alchemist` sends herbs here |
 | Keybinds | Account-wide |
+| Macros | Nuke, Pain, Heal, Silence, Shackle, Shield, Fade Mount; shared Wand |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
+
+## Playbook
+
+[Shadow Priest playbook](../playbooks/shadow-priest).
 
 ## First login setup (December 21, 2026)
 
@@ -30,6 +35,7 @@ Done with the [first-login checklist](../setup/action-log#first-login-checklist-
 - [ ] Pick a RestedXP guide (the guide picker is still open)
 - [x] Spec: Shadow (chosen December 21, 2026). Icy Veins recommends taking Meditation early for less downtime, then respeccing at 40 for Shadowform
 - [ ] Level 40: respec and switch to the `Shadow (Respec at 40)` build
-- [ ] Bars and macros
+- [x] Bars and macros (December 21, 2026)
+- [ ] Level 20: Heal macro to Flash Heal; level 28: Nuke macro to Mind Flay
 - [ ] Learn Herbalism and Alchemy
 - [ ] Alchemy goal: transmutes at 275 (see [crafting profits](../gold/crafting-profits))

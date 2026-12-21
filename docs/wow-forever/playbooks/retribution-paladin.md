@@ -79,18 +79,24 @@ Blessings: Naowh's Blessing Bar above Action Bar 4 (Auto Buff button and one but
 
 ## Macros
 
-Aura's macros (created December 21, 2026, character-specific). Each has its main spell's icon; spells not learned yet simply do nothing until trained.
+Aura's macros (created December 21, 2026, character-specific), each with its main spell's icon. A spell that is not trained yet does nothing until you learn it.
+
+### Strike (key 1)
 
 ```lua
--- Strike (key 1). At level 6, add the line: /cast Holy Strike
 #showtooltip
 /cleartarget [dead][help]
 /targetenemy [noexists]
 /startattack
 ```
 
+**What it does, exactly:** if your target is dead or friendly, it drops it; if you then have no target, it targets the nearest enemy in front of you; then it turns on auto-attack. A living enemy you already target stays your target.
+
+**Test:** no target, stand near a mob and press 1: it gets targeted and you start swinging. Leave a corpse targeted and press 1: the next mob is picked. From 6: add the line `/cast Holy Strike` at the end; then each press also casts Holy Strike when it is off cooldown (the button shows its cooldown).
+
+### Pull (F7)
+
 ```lua
--- Pull (F7)
 #showtooltip Judgement
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -98,30 +104,54 @@ Aura's macros (created December 21, 2026, character-specific). Each has its main
 /cast Judgement
 ```
 
+**What it does, exactly:** the same target finder as Strike, auto-attack on, then Judgement on the target. Judgement needs an active seal (key 3); without a seal the game says so.
+
+**Test (from 4):** put up Seal of Righteousness (3), no target, press F7: the nearest mob is targeted and judged (the seal is used up, the mob takes Holy damage) and you run in attacking. Without a seal: the error "You have no seal active" or similar, which is correct.
+
+### Stun (F8)
+
 ```lua
--- Stun (F8)
 #showtooltip Hammer of Justice
 /cast [@mouseover,harm,nodead][] Hammer of Justice
 ```
 
+**What it does, exactly:** Hammer of Justice on the living enemy under the mouse; if the mouse is not on one, on your target. Stuns (and so interrupts) without switching target.
+
+**Test (from 8):** fight mob A, put the mouse on a second mob B and press F8: B is stunned (stars over its head), A stays your target. Mouse on empty ground: your target is stunned.
+
+### Bless (F6)
+
 ```lua
--- Bless (F6)
 #showtooltip
 /cast [mod:shift,@mouseover,help,nodead][mod:shift,@player] Blessing of Protection; [@mouseover,help,nodead][@player] Blessing of Might
 ```
 
+**What it does, exactly:** without Shift, Blessing of Might on the living friendly player under the mouse, otherwise on you. With Shift, Blessing of Protection on the friend under the mouse, otherwise on you. Your target never changes.
+
+**Test (from 4):** mouse on empty ground, F6: you get Blessing of Might (buff icon). Mouse on a friendly player or party frame, F6: they get it. From 10: Shift+F6 with the mouse on empty ground gives you Blessing of Protection (you cannot attack for its duration, so test it out of combat).
+
+### Heal (F10)
+
 ```lua
--- Heal (F10)
 #showtooltip
 /cast [mod:shift,@mouseover,help,nodead][mod:shift,@player] Lay on Hands; [@mouseover,help,nodead][@player] Holy Light
 ```
 
+**What it does, exactly:** without Shift, Holy Light on the living friend under the mouse, otherwise on you. With Shift, Lay on Hands the same way (full heal, long cooldown).
+
+**Test (from 6):** with an enemy targeted and the mouse on empty ground, F10: you heal yourself and keep your target. Mouse on a party frame: that player is healed. From 10, Shift+F10 heals you fully and starts the long cooldown; only test it when you need it.
+
+### Shield Mount (F12)
+
 ```lua
--- Shield Mount (F12). At 34: replace Divine Protection with Divine Shield
 #showtooltip
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod] Divine Protection
 ```
+
+**What it does, exactly:** with Shift held, a random favorite mount (or dismount when mounted). Without Shift, Divine Protection on yourself.
+
+**Test:** Shift+F12 outside: a mount appears (at least one favorite mount needed); again: you dismount. From 6, F12 without Shift: the Divine Protection buff appears. At 34: change `Divine Protection` to `Divine Shield`.
 
 ## Level guide
 

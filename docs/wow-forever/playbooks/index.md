@@ -12,6 +12,7 @@ One page per spec I play: the Icy Veins (WoW Forever) build, which spells to tra
 | [Subtlety Rogue](./subtlety-rogue) | Keira Quietly | No full build page used; spec chosen from the [DPS tier list](https://www.icy-veins.com/wow-forever/pve-tier-list-dps-specs) and the [Subtlety guide](https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-guide) |
 | [Enhancement Shaman](./enhancement-shaman) | Spark Twain | [Enhancement Shaman](https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-guide), chosen from the [DPS tier list](https://www.icy-veins.com/wow-forever/pve-tier-list-dps-specs) |
 | [Retribution Paladin](./retribution-paladin) | Aura Dern | [Retribution Paladin leveling](https://www.icy-veins.com/wow-forever/retribution-paladin-leveling), chosen from the [DPS tier list](https://www.icy-veins.com/wow-forever/pve-tier-list-dps-specs) |
+| [Shadow Priest](./shadow-priest) | Pray Romano | [Shadow Priest leveling](https://www.icy-veins.com/wow-forever/shadow-priest-leveling) (Meditation route, respec at 40) |
 | Restoration Druid | Courteney Ox (second spec) | Coming: [Restoration Druid](https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-guide) |
 
 Every playbook follows the [Keybind scheme](../controls/keybind-scheme): Bar 1 keys 1–6 for the rotation, 7–9 clicked, Bar 2 on the mouse with the same role per button on every class.
@@ -21,7 +22,7 @@ Every playbook follows the [Keybind scheme](../controls/keybind-scheme): Bar 1 k
 1. **Build** – the talent order from Icy Veins, by level.
 2. **Spells** – what to train and what to skip.
 3. **Bars** – Bar 1 (per form or stance) and the mouse, with the level each button gets filled.
-4. **Macros** – ready to paste. Create them in `/macro` under the character's own tab.
+4. **Macros** – ready to paste. Create them in `/macro` under the character's own tab. Every macro says what it does exactly and how to test it.
 5. **Level guide** – per level range: what is new, and the rotation for one mob, several mobs and (for tanks) dungeon pulls.
 
 ::: info Sources
