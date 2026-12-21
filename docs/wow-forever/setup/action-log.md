@@ -162,6 +162,9 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Account | New general macro `Wand` (finds a target, `/cast !Shoot`), shared by every caster |
 | Laura | Wand on key 6 and F6; Bolt (Frostbolt with target finder) on 1; Fire Blast on `é`, Missiles 3, Fireball 5; Poly (mouseover) on F9; Curse Mount (Remove Lesser Curse, Shift: mount) on F12; F8 empty until Counterspell; `nameplateShowAll` set back to 0 after an accidental Ctrl+V (that key toggles all nameplates) |
 | Account keybinds | Interact Key on Ctrl+F: stops the "Assign an Interact Key binding" tip at every login, on every character |
+| ForeverBuffed | Reminder bar moved 16 units down (`barY` 252 → 236), just above Courteney's form bar; account-wide, so the same spot on every character |
+| Naowh Roll Bars | On (QoL, Loot & Items); anchor `BOTTOM` at y 267, growth Up: the first roll sits just above the ForeverBuffed icon, more rolls stack upward, never over the action bars |
+| TSM | New group `Keep` (511 consumables, reagents and tools: never posted, sold or mailed); `#Default` normal and maximum price set to the `Safe Sell` formulas; see [TSM setup](../gold/tsm-setup#keep) |
 
 ### Still to do in game
 
