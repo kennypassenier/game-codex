@@ -166,6 +166,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Naowh Roll Bars | On (QoL, Loot & Items); anchor `BOTTOM` at y 267, growth Up: the first roll sits just above the ForeverBuffed icon, more rolls stack upward, never over the action bars |
 | TSM | New groups `Keep` (reagents, ammo, tools: never posted, sold or mailed), `Sell Food` and `Sell Consumables` (sold like the Base Group); `#Default` normal and maximum price set to the `Safe Sell` formulas; see [TSM setup](../gold/tsm-setup#in-use-since-december-21-2026) |
 | TSM names | Groups and operations renamed by role instead of character: parent groups `Prof` (Alchemy, Blacksmithing, Enchanting, Leatherworking, Tailoring) and `Sell` (Consumables, Food, Proven Sellers), `Keep (Never Sell)`; operations `Send to Alchemist`/`Blacksmith`/`Enchanter`/`Leatherworker`/`Tailor`/`Main`, `Post at Market`, `Vendor When Cheap` |
+| TSM categories | `Keep (Never Sell)` holds only the Skinning Knife and fishing poles; `Sell` has ten categories (Consumables, Food, Leather and Hides, Herbs, Metal and Stone, Elemental, Gems, Meat and Fish, Reagents and Tools, Quest Drops), each usable alone at the auction house and the vendor; `Proven Sellers` split into them |
 
 ### Still to do in game
 

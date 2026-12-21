@@ -238,22 +238,29 @@ Names describe the role, never the character: when a new character takes over a 
 
 | Group | Items | Operations |
 | :--- | :--- | :--- |
-| `Keep (Never Sell)` (`Keep`) | 53 items: class reagents, arrows and bullets, profession tools (skinning knife, mining pick, blacksmith hammer, fishing poles, lures, enchanting rods) | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
+| `Keep (Never Sell)` (`Keep`) | 8 items: Skinning Knife and every fishing pole | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
 | `Prof` | Parent of the five profession groups; no items of its own | One tick at the mailbox selects all five |
 | `Prof > Alchemy` (`Pray Alchemy`) | Herbs and vials | Mailing `Send to Alchemist` (Pray Romano); Auctioning and Vendoring overridden with nothing |
 | `Prof > Blacksmithing` (`Flip Mining`) | Ore, bars, stones, grinding stones, flux | Mailing `Send to Blacksmith` (Flip Kowlier); Auctioning and Vendoring overridden with nothing |
 | `Prof > Enchanting` (`Grim Enchanting`) | 24 dusts, essences, shards, Nexus Crystal | Mailing `Send to Enchanter` (Grim Burton); Auctioning and Vendoring overridden with nothing |
-| `Prof > Leatherworking` (`Shania Leather`) | 21 leathers, cured hides, salts, scales (core leathers that already sold well stayed in `Sell > Proven Sellers`) | Mailing `Send to Leatherworker` (Shania Gooris); Auctioning and Vendoring overridden with nothing |
+| `Prof > Leatherworking` (`Shania Leather`) | 21 leathers, cured hides, salts, scales | Mailing `Send to Leatherworker` (Shania Gooris); Auctioning and Vendoring overridden with nothing |
 | `Prof > Tailoring` (`Laura Tailoring`) | 31 items, imported by item ID and checked by name in game: Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `Send to Tailor` (Laura Tesoro); Auctioning and Vendoring overridden with nothing, so cloth is never posted or sold |
-| `Sell` | Parent of the three sell groups; no items of its own | One tick at the auction house selects all three |
-| `Sell > Consumables` (`Sell Consumables`) | 286 items: potions, elixirs, flasks, scrolls, bandages, sharpening and weight stones, oils, poisons, Juju and other special consumables | Inherits `#Default` and `Vendor When Cheap`: everything is offered, no amount kept back |
-| `Sell > Food` (`Sell Food`) | 172 items: vendor food and water, everything Cooking makes, buff food and drinks | Inherits `#Default` and `Vendor When Cheap`: everything is offered, no amount kept back |
-| `Sell > Proven Sellers` (`Sell AH`) | 60 items from my sales history | Auctioning `Post at Market`; no mailing (every character posts its own); Vendoring `Vendor When Cheap` (inherited), so an item whose market drops near vendor price goes to the vendor instead of staying in the bags |
-| Base Group (everything else) | Ungrouped items | Auctioning `#Default` (same prices as `Post at Market`), Vendoring `Vendor When Cheap` |
+| `Sell` | Parent of ten categories; no items of its own. Every category inherits `#Default` and `Vendor When Cheap` and keeps nothing back | One tick sells everything; tick a single category to sell only that, at the auction house or the vendor |
+| `Sell > Consumables` | 292: potions, elixirs, flasks, scrolls, bandages, stones, oils, poisons, Juju, armor kits, fishing lures | |
+| `Sell > Food` | 173: vendor food and water, everything Cooking makes, buff food, drinks and rum | |
+| `Sell > Leather and Hides` | 15: leathers, hides, scales, salt that sold well before (not mailed to the leatherworker) | |
+| `Sell > Herbs` | 2: Ghost Mushroom, Blindweed | |
+| `Sell > Metal and Stone` | 3: Mithril Ore, Heavy Stone, Solid Stone | |
+| `Sell > Elemental` | 4: Elemental Earth, Fire, Air, Heart of Fire | |
+| `Sell > Gems` | 5: Moss Agate, Citrine, Blue, Black and Iridescent Pearl | |
+| `Sell > Meat and Fish` | 11: raw meat, eggs, clam and fish for cooking | |
+| `Sell > Reagents and Tools` | 42: class reagents, arrows and bullets, Light Feather, Small Flame Sac, Gyrochronatom, mining pick, blacksmith hammer, enchanting rods, spanner | |
+| `Sell > Quest Drops` | 7: Power Crystals, Un'Goro Soil, Vibrant Plume, Soft Bushy Tail, Torn Bear Pelt | |
+| Base Group (everything else) | Ungrouped items | Auctioning `#Default` (same prices as `Post at Market`), Vendoring `Vendor When Cheap`. Works as the category "everything else": gear, recipes and any item not in a list |
 
 | Operation | Old name | Module |
 | :--- | :--- | :--- |
-| `Post at Market` | `Safe Sell` | Auctioning |
+| `Post at Market` | `Safe Sell` | Auctioning; attached to nothing since `Sell > Proven Sellers` was split into categories, same prices as `#Default` |
 | `#Default` | – (TSM's own default, cannot be renamed) | Every module |
 | `Send to Alchemist`, `Send to Blacksmith`, `Send to Enchanter`, `Send to Leatherworker`, `Send to Tailor` | `To Pray`, `To Flip`, `To Grim`, `To Shania`, `To Laura` | Mailing |
 | `Send to Main` | `To Courteney` (not attached to a group) | Mailing |
@@ -266,14 +273,16 @@ Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmit
 Routine on every character, with full bags:
 
 1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials; on the crafter itself the group stays in the bags.
-2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell`, Run Post Scan, scroll through. `Keep` and the profession groups are never offered; items below their minimum price are skipped. To keep food or potions for myself, I untick `Sell > Food` or `Sell > Consumables` for that round.
+2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell`, Run Post Scan, scroll through. `Keep` and the profession groups are never offered; items below their minimum price are skipped. To keep food or potions for myself, I untick that category for the round. At the vendor the same: TSM Vendoring, tick `Sell` or single categories, "Sell Groups".
 3. **Vendor:** TSM Vendoring, "Sell Groups" (Ctrl+click first for a dry run). Only items worth less than 120% of their vendor price on the AH go; soulbound items, so all gear in my equipment sets, never.
+
+TSM groups are fixed item lists, not filters by item type: a new kind of item lands in the Base Group until I drag it into a category (TSM, Groups, the ungrouped list shows my bag items first).
 
 What still needs me: soulbound gear that is in no equipment set (TSM never sells soulbound items), and recipes, patterns and plans, which the Base Group posts unless I move them to `Keep (Never Sell)`.
 
-### `Keep (Never Sell)`, `Sell > Food` and `Sell > Consumables`
+### How `Keep (Never Sell)` and the `Sell` categories came about
 
-First built as one `Keep` group of 511 items; the same day split in three, because I usually sell food and consumables too (no buffer kept back, my choice). Built on December 21, 2026 from the game data in my addons: ForeverBuffed's consumables list (flasks, elixirs, food, drinks, weapon buffs, scrolls, protection potions), every item made by First Aid, Cooking and Alchemy in Naowh Forever's recipe data, plus vendor food and water, class reagents, arrows and bullets, and profession tools. Left out on purpose, so they stay sellable: transmuted bars (Gold, Truesilver, Arcanite), elemental essences, Living Essence, Essence of Undeath, Blackmouth Oil, Fire Oil, Stonescale Oil, Ghost Dye, Goblin Rocket Fuel and the Alchemist's Stone. Items that were already in another group stayed there ("move already grouped items" off).
+First built as one `Keep` group of 511 items; the same day split up, because I usually sell food and consumables too (no buffer kept back, my choice), and `Keep` shrank to what I hold on to: the Skinning Knife and fishing poles. `Sell > Proven Sellers` (60 items from my sales history) was split into the categories by item type. Built on December 21, 2026 from the game data in my addons: ForeverBuffed's consumables list (flasks, elixirs, food, drinks, weapon buffs, scrolls, protection potions), every item made by First Aid, Cooking and Alchemy in Naowh Forever's recipe data, plus vendor food and water, class reagents, arrows and bullets, and profession tools. Left out on purpose, so they stay sellable: transmuted bars (Gold, Truesilver, Arcanite), elemental essences, Living Essence, Essence of Undeath, Blackmouth Oil, Fire Oil, Stonescale Oil, Ghost Dye, Goblin Rocket Fuel and the Alchemist's Stone. Items that were already in another group stayed there ("move already grouped items" off).
 
 To move an item between these groups: drag it in TSM, Groups.
 
@@ -281,4 +290,4 @@ To move an item between these groups: drag it in TSM, Groups.
 
 Until December 21, 2026 the normal and maximum price of `#Default` were TSM's defaults: `max(2*avg(crafting,dbmarket,dbregionmarketavg),12*vendorsell)` and `max(5*avg(…),30*vendorsell)`. For cheap green gear that meant 12 times the vendor price, about ten times the market value (Wolf Rider's Boots of the Beast: 6g 52s against a market of 59s). Now they match `Post at Market` (then called `Safe Sell`): normal `max(250% vendorsell, 120% first(dbmarket, dbregionmarketavg))`, maximum `max(300% vendorsell, 200% first(dbmarket, dbregionmarketavg))`.
 
-When an imported item was already in `Sell > Proven Sellers` (then `Sell AH`), I kept it there ("move already grouped items" off): 20 items such as Light, Medium, Heavy and Thick Leather, hides, Heavy Stone, Mithril Ore, Blindweed and Ghost Mushroom. Drag one to a profession group in TSM to mail it instead.
+When the profession groups were imported, items already in `Sell AH` stayed there ("move already grouped items" off); they are now in the `Sell` categories: 20 items such as Light, Medium, Heavy and Thick Leather, hides, Heavy Stone, Mithril Ore, Blindweed and Ghost Mushroom. Drag one to a profession group in TSM to mail it instead.
