@@ -90,9 +90,10 @@ Current macros on Courteney (checked December 21, 2026). Do not change Bear: the
 ```
 
 ```lua
--- Buff (side bar): Mark of the Wild; Shift = Thorns. On the friend under the mouse, else on yourself
+-- Buff (side bar, clicked): Mark of the Wild; Shift = Thorns. On your friendly target, else on yourself
+-- (no mouseover: on a clicked button the mouse is over the button itself)
 #showtooltip
-/cast [mod:shift,@mouseover,help][mod:shift,@player] Thorns; [@mouseover,help][@player] Mark of the Wild
+/cast [mod:shift,help,nodead][mod:shift,@player] Thorns; [help,nodead][@player] Mark of the Wild
 ```
 
 ```lua
