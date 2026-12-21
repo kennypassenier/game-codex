@@ -13,7 +13,11 @@ Paladin, level 1. Undead.
 | Primary professions | Not chosen |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
-| Macros | None yet |
+| Macros | Strike, Pull, Stun, Bless, Heal, Shield Mount |
+
+## Playbook
+
+[Retribution Paladin playbook](../playbooks/retribution-paladin).
 
 ## First login setup (December 21, 2026)
 
@@ -39,5 +43,7 @@ Naowh's Blessing Bar sits above Action Bar 4, left-aligned with it. It shows the
 ## Goals
 
 - [x] Spec: Retribution; Naowh talent build `Retribution` (Icy Veins leveling order)
-- [ ] Bars and macros from a Paladin playbook (none yet)
+- [x] Bars and macros from the [Retribution Paladin playbook](../playbooks/retribution-paladin) (December 21, 2026)
+- [ ] Level 6: add `/cast Holy Strike` to the Strike macro; put Judgement on `é` (4) and Seal of the Crusader on 5 when trained
+- [ ] Level 34: Divine Shield instead of Divine Protection in Shield Mount
 - [ ] Choose professions
