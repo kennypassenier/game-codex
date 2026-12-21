@@ -8,7 +8,7 @@ Paladin, level 1. Undead.
 | :--- | :--- |
 | Class | Paladin |
 | Race | Undead (starts in Tirisfal Glades) |
-| Spec | Not chosen yet |
+| Spec | Retribution (chosen December 21, 2026: A tier on the Icy Veins Forever DPS tier list, "a very solid specialization for leveling") |
 | Level | 1 (December 21, 2026) |
 | Primary professions | Not chosen |
 | Keybinds | Account-wide |
@@ -38,6 +38,6 @@ Naowh's Blessing Bar sits above Action Bar 4, left-aligned with it. It shows the
 
 ## Goals
 
-- [ ] Choose a spec
+- [x] Spec: Retribution; Naowh talent build `Retribution` (Icy Veins leveling order)
 - [ ] Bars and macros from a Paladin playbook (none yet)
 - [ ] Choose professions

@@ -23,7 +23,7 @@ Created on December 19, 2026; professions not chosen yet unless noted.
 | [Spark Twain](./spark-twain) | Shaman | Enhancement; level 1, set up December 21 |
 | Pray Romano | Priest | Herbalism + Alchemy |
 | Kevin Dart | Hunter | – |
-| [Aura Dern](./aura-dern) | Paladin | Undead; level 1, set up December 21; spec not chosen |
+| [Aura Dern](./aura-dern) | Paladin | Retribution; level 1, set up December 21 |
 | Stephen Coldbert | Mage | – |
 | Mace Jones | Warrior | – |
 | Henry Hoard | Warrior | Bank character |
