@@ -183,6 +183,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Naowh Blessing Bar | Paladins only, shared `Personal` profile. Moved out of the middle of the screen: left edge on Action Bar 4's left edge (x 440), 15 units above it (y 184), four class buttons per row so it never gets wider than Bar 4. Classes already blessed are hidden (`blessHideBlessed`), Smart Blessings on (no Might for casters, no Wisdom for warriors and rogues), Auto Buff button on (left-click: next blessing to whoever needs it most). Still used solo and in groups |
 | TSM `Post at Market` | Deleted: no group or item used it, `#Default` holds the same prices |
 | Naowh Plan for Other Characters | On (`statWeights.planAlts`): the BiS List, Stat Weights and the Market's Upgrades can weigh gear for another character, picked under "Plan Gear For". Each alt must log in once with Naowh on to be known; gear is as last logged out |
+| GearRouter (own addon) | Step 1 installed in `AddOns\GearRouter` (December 21, 2026): inventory of every character (equipped, bags, bank, mail, soulbound or not), window `/grt` and settings. Seen by the game after the next restart. See [GearRouter](gearrouter). Undo: delete the `AddOns\GearRouter` folder and `SavedVariables\GearRouter.lua` |
 
 ### Still to do in game
 

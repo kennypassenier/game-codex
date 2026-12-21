@@ -97,6 +97,7 @@ export default withMermaid({
                         { text: 'Features: dungeons and raids', link: '/wow-forever/setup/features/dungeons' },
                         { text: 'Features: interface', link: '/wow-forever/setup/features/interface' },
                         { text: 'Action log', link: '/wow-forever/setup/action-log' },
+                        { text: 'GearRouter (own addon)', link: '/wow-forever/setup/gearrouter' },
                         { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]
