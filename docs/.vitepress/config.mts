@@ -118,7 +118,8 @@ export default withMermaid({
                         { text: 'Beast Mastery Hunter', link: '/wow-forever/playbooks/beast-mastery-hunter' },
                         { text: 'Frost Mage', link: '/wow-forever/playbooks/frost-mage' },
                         { text: 'Affliction Warlock', link: '/wow-forever/playbooks/affliction-warlock' },
-                        { text: 'Subtlety Rogue', link: '/wow-forever/playbooks/subtlety-rogue' }
+                        { text: 'Subtlety Rogue', link: '/wow-forever/playbooks/subtlety-rogue' },
+                        { text: 'Enhancement Shaman', link: '/wow-forever/playbooks/enhancement-shaman' }
                     ]
                 },
                 {
@@ -131,7 +132,8 @@ export default withMermaid({
                         { text: 'Laura Tesoro', link: '/wow-forever/characters/laura-tesoro' },
                         { text: 'Flip Kowlier', link: '/wow-forever/characters/flip-kowlier' },
                         { text: 'Keira Quietly', link: '/wow-forever/characters/keira-quietly' },
-                        { text: 'Grim Burton', link: '/wow-forever/characters/grim-burton' }
+                        { text: 'Grim Burton', link: '/wow-forever/characters/grim-burton' },
+                        { text: 'Spark Twain', link: '/wow-forever/characters/spark-twain' }
                     ]
                 },
                 {

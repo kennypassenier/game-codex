@@ -20,7 +20,7 @@ Created on December 19, 2026; professions not chosen yet unless noted.
 
 | Character | Class | Note |
 | :--- | :--- | :--- |
-| Spark Twain | Shaman | – |
+| [Spark Twain](./spark-twain) | Shaman | Enhancement; level 1, set up December 21 |
 | Pray Romano | Priest | Herbalism + Alchemy |
 | Kevin Dart | Hunter | – |
 | Aura Dern | Paladin | – |

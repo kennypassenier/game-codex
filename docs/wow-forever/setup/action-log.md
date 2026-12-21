@@ -156,6 +156,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Courteney | Bars match the [Feral playbook](../playbooks/feral-druid); Maul macro gets a target finder; new `Buff` macro (Mark of the Wild, Shift = Thorns) replaces Mark of the Wild and Thorns on the side bar; Pull macro on F7 instead of the Faerie Fire spell |
 | Shania | Account keybind set (was character-specific: F6–F12 and Ctrl+F now work); Hawk macro typo fixed; new Disengage (Shift: Cheetah) on F11 and FD Mount (Shift: mount) on F12; pet bar off the XP bar, centered above Bar 3 in `Personal` and `Healer`; damage meter on; Baganator was already on `Personal` |
 | Flip | Mouse moved to the scheme: F6 Rage, F7 Pull, F8 Charge (kept), F9 Taunt, F10 Block, F11 Battle, F12 Def Mount (Shift: mount); Battle Shout and War Stomp to Bar 2 slots 8–9; Bar 1: Revenge on `é`, Thunder Clap on 4 (Defensive), Overpower 3 / Thunder Clap 4 / Hamstring 5 (Battle); Sunder macro: tooltip typo fixed, target finder; macro icons set to their main spell; damage meter on; Baganator already `Personal` |
+| Spark | First login: Edit Mode `Personal`, six Ace addons and Naowh switched to `Personal`, Baganator, Chattynator and TSM to `Personal`, Action Bars 2–4 on, damage meter on; spec Enhancement; macros Strike (key 1), Pull F7, Heal F10, Shield Mount F12; Healing Wave 5, Lightning Bolt 6 |
 | Keira | Spec Subtlety (tier list); macros SS (key 1, also on the Stealth bar), Pull F7, Gouge Sap F9, Evade F10, Sprint Mount F12, Pick Pocket F6, Stealth F11; Backstab on `é`, Gouge on 5, Attack on 9; bar 1 copied to the Stealth bar; macro icons set; damage meter on; Baganator already `Personal` |
 | Account | New general macro `Wand` (finds a target, `/cast !Shoot`), shared by every caster |
 | Laura | Wand on key 6 and F6; Bolt (Frostbolt with target finder) on 1; Fire Blast on `é`, Missiles 3, Fireball 5; Poly (mouseover) on F9; Curse Mount (Remove Lesser Curse, Shift: mount) on F12; F8 empty until Counterspell; `nameplateShowAll` set back to 0 after an accidental Ctrl+V (that key toggles all nameplates) |
@@ -171,7 +172,24 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Bars and macros | Set up each character from its [playbook](../playbooks/) |
 | Macro icons | Courteney's `Buff` and Shania's `Disengage` and `FD Mount` still show the question mark in the macro window: set to Mark of the Wild, Disengage and Feign Death at next login |
 | Laura | Train Arcane Explosion (14) and put it on key 4 |
-| Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
+| Characters made later | Run the first-login checklist below |
+
+### First-login checklist for a new character
+
+A brand-new character starts with the default UI and per-character addon profiles. Logged in on it, once:
+
+| Step | How |
+| :--- | :--- |
+| Edit Mode layout | Esc → Edit Mode → Layout: `Personal` → close |
+| Ace addons (IceHUD, Threat Plates, RestedXP and others) | Switch every addon that has a `Personal` profile to it; RestedXP's tracking databases stay per character |
+| Naowh Forever | Esc → Naowh Forever → Profiles: `Personal` in use |
+| Baganator | `/baganator` → Profiles: `Personal` |
+| Chattynator | `/chattynator` → Profiles: `Personal` → reload |
+| TSM | `/tsm` → Settings → Profiles: `Personal` (the groups appear under Groups) |
+| Action bars | Options → Action Bars: Action Bar 2, 3 and 4 on (5 off: it shows an empty column on the right) |
+| Damage meter | Options → search "damage meter": both boxes on |
+| Keybinds | Options → Keybindings: "Character Specific Keybindings" off |
+| Bars and macros | From the class playbook; macro icons set to the main spell |
 
 ### Undo
 
