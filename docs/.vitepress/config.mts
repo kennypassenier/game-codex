@@ -134,7 +134,8 @@ export default withMermaid({
                         { text: 'Keira Quietly', link: '/wow-forever/characters/keira-quietly' },
                         { text: 'Grim Burton', link: '/wow-forever/characters/grim-burton' },
                         { text: 'Spark Twain', link: '/wow-forever/characters/spark-twain' },
-                        { text: 'Aura Dern', link: '/wow-forever/characters/aura-dern' }
+                        { text: 'Aura Dern', link: '/wow-forever/characters/aura-dern' },
+                        { text: 'Pray Romano', link: '/wow-forever/characters/pray-romano' }
                     ]
                 },
                 {
