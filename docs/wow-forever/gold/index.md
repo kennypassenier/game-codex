@@ -37,3 +37,4 @@ Source: [Blizzard, WoW: Forever hotfixes](https://worldofwarcraft.blizzard.com/e
 | :--- | :--- |
 | [TSM setup](./tsm-setup) | Desktop app, groups, operations and price strings |
 | [Professions plan](./professions-plan) | Which character gets which profession and cooldown |
+| [Checked methods](./checked-methods) | Tips from others, checked with Forever prices (Heavy Dynamite, Stonescale Oil) |

@@ -59,7 +59,7 @@ Points not listed fill the Affliction tree toward these talents.
 
 | Button | Key | Macro | From level |
 | :--- | :--- | :--- | :--- |
-| Sniper | F6 | Life Tap; Shift: Healthstone | when trained / 10 |
+| Sniper | F6 | Wand until Life Tap is trained, then Life Tap; Shift: Healthstone | 1 / when trained / 10 |
 | Thumb front | F7 | Curse (Weakness, from 20 Elements); Shift: the other curse | when trained / 20 |
 | Thumb back | F8 | Pet special: Spell Lock, Seduction, Suffering, Fire Shield | per demon |
 | Left front | F9 | Fear (mouseover); Shift: Howl of Terror | when trained |
@@ -67,7 +67,7 @@ Points not listed fill the Affliction tree toward these talents.
 | Scroll left | F11 | Drain Soul rank 1 (shards) | 10 |
 | Scroll right | F12 | Pet attack / follow; Shift: mount | 1 |
 
-State on Grim, December 21, 2026 (level 1): Opener on 1 casts Shadow Bolt until Bane of Agony is trained (then change its last line and tooltip to Bane of Agony); Shadow Bolt 5, Wand 6, Pet Mount on F12; the other mouse buttons fill in as the spells are trained.
+State on Grim, December 21, 2026 (level 1): Opener on 1 casts Shadow Bolt until Bane of Agony is trained (then change its last line and tooltip to Bane of Agony); Shadow Bolt 5, Wand on 6 and F6, Pet Mount on F12; the other mouse buttons fill in as the spells are trained.
 
 Side bar: Demon Armor (Demon Skin before), Create Healthstone, Create Soulstone, summon demons, Ritual of Summoning, Banish, Unending Breath, Detect Invisibility.
 

@@ -31,7 +31,7 @@ The macros with their text are on the [playbook](../playbooks/affliction-warlock
 | Macro | Button |
 | :--- | :--- |
 | Opener | Key 1 (Shadow Bolt until Bane of Agony is trained) |
-| Wand (general) | Key 6 |
+| Wand (general) | Key 6 and F6 (F6 until Life Tap is trained; set by me, December 21) |
 | Pet Mount | F12 (pet attack / follow; Shift: mount) |
 
 Shadow Bolt on 5, Demon Skin on the side bar (Bar 4, slot 12), Shatter Curse and Blood Fury on 9 and 10.
