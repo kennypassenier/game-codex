@@ -30,52 +30,76 @@ Shania Gooris. The pet tanks, you shoot, and from 25 the Forever-only **Summon H
 
 | Key | Spell |
 | :--- | :--- |
-| 1 | Opener: Hunter's Mark + pet attack + Auto Shot (macro) |
+| 1 | Opener "Hunter's Growl": Hunter's Mark + pet attack + pet Growl (macro) |
 | 2 `é` | Auto Shot on mouseover or target (macro) |
 | 3 | Serpent Sting |
-| 4 | Aimed Shot (when trained), before that Arcane Shot |
+| 4 | Arcane Shot; Aimed Shot here when trained |
 | 5 | Concussive Shot |
 | 6 | Mend Pet |
 | 7 (click) | Rapid Fire |
-| 8 (click) | Intimidation |
-| 9 (click) | Bestial Wrath |
+| 8 (click) | Intimidation (when trained) |
+| 9 (click) | Bestial Wrath (when trained) |
 
 ### Mouse
 
 | Button | Key | Macro | From level |
 | :--- | :--- | :--- | :--- |
-| Sniper | F6 | Pet attack / follow toggle | 10 |
+| Sniper | F6 | Pet: attack / follow toggle | 10 |
 | Thumb front | F7 | Multi-Shot | when trained |
 | Thumb back | F8 | Summon Hawk | 25 |
-| Left front | F9 | Freezing Trap (Feign Death first in combat) | when trained |
+| Left front | F9 | Freezing Trap (spell) | when trained |
 | Left back | F10 | Melee panic: Wing Clip + Raptor Strike | 1 |
 | Scroll left | F11 | Disengage; Shift: Aspect of the Cheetah | – / 20 |
-| Scroll right | F12 | Feign Death; Shift: mount | 30 |
+| Scroll right | F12 | FD Mount: Feign Death; Shift: mount | 30 |
 
-Side bar: Aspects (Hawk, Monkey, Pack at 40), Call/Revive/Mend pet macro, Feed Pet, Dismiss Pet, pet passive, tracking, Explosive Trap, Volley, Arcane Shot.
+Bar 2, slots 8–12: Raptor Strike, Frost Trap, Scare Beast.
+
+Bar 3: Aspect of the Hawk, Aspect of the Cheetah, Aspect of the Monkey.
+
+Side bar: AiO Pet Utility (macro), Feed Pet, Beast Lore, Dismiss Pet, Tame Beast, Beast Training, tracking (Hidden, Humanoids, Beasts, Undead), Eyes of the Beast, Eagle Eye.
+
+Pet bar: centered just above Bar 3 in both layouts, `Ctrl+1` to `Ctrl+0`.
 
 ## Macros
 
+Shania's macros as they are (checked December 21, 2026).
+
 ```lua
--- Opener (key 1)
+-- Hunter's Growl (key 1): opener; mark, send the pet, pet taunts
 #showtooltip Hunter's Mark
 /cleartarget [dead][help]
 /targetenemy [noexists]
 /cast Hunter's Mark
-/petattack
-/cast !Auto Shot
+/petattack [@pettarget,noharm][@pettarget,dead]
+/cast [pet] Growl
 ```
 
 ```lua
--- Auto Shot (key 2 "é"): pet follows if it has nothing to do, otherwise attacks with you
+-- AutoShot (key 2 "é")
 #showtooltip Auto Shot
-/petfollow [@target,noexists]
-/petattack [@pettarget,noexists]
+/cleartarget [dead][help]
+/targetenemy [noexists]
 /cast [@mouseover,harm,nodead][] !Auto Shot
 ```
 
 ```lua
--- Summon Hawk (F8)
+-- Pet (F6): attack if the pet has no target, otherwise follow
+#showtooltip
+/petattack [@pettarget,noexists]
+/petfollow [@pettarget,exists]
+```
+
+```lua
+-- Multi (F7)
+#showtooltip Multi-Shot
+/cleartarget [dead][help]
+/targetenemy [noexists]
+/cast Multi-Shot
+/cast !Auto Shot
+```
+
+```lua
+-- Hawk (F8). Fixed December 21: the last line said /cst, so Auto Shot never restarted
 #showtooltip Summon Hawk
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -84,29 +108,7 @@ Side bar: Aspects (Hawk, Monkey, Pack at 40), Call/Revive/Mend pet macro, Feed P
 ```
 
 ```lua
--- Multi-Shot (F7)
-#showtooltip Multi-Shot
-/cast Multi-Shot
-/cast !Auto Shot
-```
-
-```lua
--- Pet toggle (F6)
-#showtooltip
-/petattack [@pettarget,noexists]
-/petfollow [@pettarget,exists]
-```
-
-```lua
--- Freezing Trap (F9)
-#showtooltip Freezing Trap
-/cast [combat] Feign Death
-/petpassive [combat]
-/cast Freezing Trap
-```
-
-```lua
--- Melee panic (F10)
+-- Melee (F10)
 #showtooltip Wing Clip
 /startattack
 /cast Raptor Strike
@@ -114,30 +116,25 @@ Side bar: Aspects (Hawk, Monkey, Pack at 40), Call/Revive/Mend pet macro, Feed P
 ```
 
 ```lua
--- Disengage / Cheetah (F11)
+-- Disengage (F11), new December 21: Shift = Aspect of the Cheetah
 #showtooltip
 /cast [mod:shift] Aspect of the Cheetah; Disengage
 ```
 
 ```lua
--- Feign Death / mount (F12)
-#showtooltip
+-- FD Mount (F12), new December 21: Shift = random favorite mount (same line as Courteney's Bear)
+#showtooltip Feign Death
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod] Feign Death
 ```
 
 ```lua
--- Pet all-in-one (side bar): Shift or dead = Revive, no pet = Call, otherwise Mend
+-- AiO Pet Utility (side bar): Shift or dead pet = Revive, no pet = Call, otherwise Mend
 #showtooltip
 /cast [mod:shift] Revive Pet; [@pet,dead] Revive Pet; [nopet] Call Pet; Mend Pet
 ```
 
-```lua
--- Pet stop (side bar)
-/petstopattack
-/petpassive
-/petfollow
-```
+Not on a bar: `Feign` (Feign Death in combat, pet passive, Freezing Trap) and `Pet Panic Button` (pet passive and follow).
 
 ## Level guide
 

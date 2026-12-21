@@ -89,9 +89,9 @@ Read and set on December 21, 2026. Account-wide; every character without own key
 
 Removed on December 21: the old `NUMPAD1–7`, `END`, `HOME`, `PAGEDOWN` and arrow-key bindings to Bar 2. The numpad caused the Shift problem: with Num Lock off, Windows turns numpad keys into arrows and drops the Shift.
 
-::: warning Shania Gooris
-Shania still has character-specific keybinds with the old numpad set, so F6–F12 do nothing on her. Fix once, logged in on her: Options → Keybindings → untick "Character Specific Keybindings".
-:::
+Every character uses the account keybind set. Shania was switched from her old character-specific set on December 21, 2026. A character with its own set misses F6–F12 and Ctrl+F (Interact); fix: Options → Keybindings → untick "Character Specific Keybindings".
+
+Pet bar (hunters, warlocks): `Ctrl+1` to `Ctrl+0`, from the account set.
 
 ## Rules for new characters
 

@@ -154,6 +154,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Character | Change |
 | :--- | :--- |
 | Courteney | Bars match the [Feral playbook](../playbooks/feral-druid); Maul macro gets a target finder; new `Buff` macro (Mark of the Wild, Shift = Thorns) replaces Mark of the Wild and Thorns on the side bar; Pull macro on F7 instead of the Faerie Fire spell |
+| Shania | Account keybind set (was character-specific: F6–F12 and Ctrl+F now work); Hawk macro typo fixed; new Disengage (Shift: Cheetah) on F11 and FD Mount (Shift: mount) on F12; pet bar off the XP bar, centered above Bar 3 in `Personal` and `Healer`; damage meter on; Baganator was already on `Personal` |
 | Account keybinds | Interact Key on Ctrl+F: stops the "Assign an Interact Key binding" tip at every login, on every character |
 
 ### Still to do in game
@@ -162,8 +163,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | :--- | :--- |
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
 | Naowh BiS List | Defensive bear list and raid lists for Courteney; lists for the other characters |
-| Damage meter | Turn on per character (Options, search "damage meter") on the other alts |
-| Shania | Untick "Character Specific Keybindings" so F6–F12 work; Baganator profile `Personal`; pet bar off the XP bar in both layouts |
+| Damage meter | Turn on per character (Options, search "damage meter"); done: Courteney, Laura, Shania |
 | Bars and macros | Set up each character from its [playbook](../playbooks/) |
 | Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
 

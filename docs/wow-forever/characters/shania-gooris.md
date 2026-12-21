@@ -14,7 +14,7 @@ Hunter, level 30. Leatherworker.
 
 ## Playbook
 
-[Beast Mastery Hunter playbook](../playbooks/beast-mastery-hunter). Receives the TSM group `Shania Leather`. Her character-specific keybinds still need switching to the account set (see [Keybind scheme](../controls/keybind-scheme)).
+[Beast Mastery Hunter playbook](../playbooks/beast-mastery-hunter). Receives the TSM group `Shania Leather`. Uses the account keybind set since December 21, 2026.
 
 ## Goals
 
