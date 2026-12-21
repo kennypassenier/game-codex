@@ -110,6 +110,17 @@ export default withMermaid({
                     ]
                 },
                 {
+                    text: 'Playbooks',
+                    items: [
+                        { text: 'Overview', link: '/wow-forever/playbooks/' },
+                        { text: 'Feral Druid', link: '/wow-forever/playbooks/feral-druid' },
+                        { text: 'Protection Warrior', link: '/wow-forever/playbooks/protection-warrior' },
+                        { text: 'Beast Mastery Hunter', link: '/wow-forever/playbooks/beast-mastery-hunter' },
+                        { text: 'Frost Mage', link: '/wow-forever/playbooks/frost-mage' },
+                        { text: 'Affliction Warlock', link: '/wow-forever/playbooks/affliction-warlock' }
+                    ]
+                },
+                {
                     text: 'Characters',
                     collapsed: false,
                     items: [
@@ -118,7 +129,8 @@ export default withMermaid({
                         { text: 'Shania Gooris', link: '/wow-forever/characters/shania-gooris' },
                         { text: 'Laura Tesoro', link: '/wow-forever/characters/laura-tesoro' },
                         { text: 'Flip Kowlier', link: '/wow-forever/characters/flip-kowlier' },
-                        { text: 'Keira Quietly', link: '/wow-forever/characters/keira-quietly' }
+                        { text: 'Keira Quietly', link: '/wow-forever/characters/keira-quietly' },
+                        { text: 'Grim Burton', link: '/wow-forever/characters/grim-burton' }
                     ]
                 },
                 {

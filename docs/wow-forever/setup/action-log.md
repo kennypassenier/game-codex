@@ -130,14 +130,33 @@ Three lists from Icy Veins, entered by item ID, each "only for" its spec: `Icy V
 | RestedXP | Guide window just above the bags; frames locked again |
 | Chattynator | Chat a little higher, so it no longer touches the bars |
 
+### Fourth pass (December 20–21, in game)
+
+| Where | Change |
+| :--- | :--- |
+| Edit Mode, both layouts | Micro menu and bags side by side bottom right; RestedXP guide just above the bags |
+| Damage meter | Game option "Enable Damage Meter" and "Auto Reset Damage Meter" on (per character: done on Courteney and Laura); placed above the chat, chat width, "Overall" segment; `Healer` layout party frames moved up to make room |
+| Naowh Damage Meter | "Move and Resize" stays **on**: turning it off tainted the party frames (`NaowhForever_Combat` Lua errors, error sound at flight masters and menus) |
+| Chattynator | Theme Boxed, white tab text, active tab always opaque, fade to 21%; the "has come online" toast belongs to the game's Social button, not an addon |
+| IceHUD | Click-targeting on player and target health: left click targets, right click opens the unit menu (Invite, Inspect, Trade …); target buffs and debuffs moved to the right side, debuffs below buffs, 22 px spacing |
+| Naowh gear sets | Courteney: Cat, Bear and Resto sets; Gear Set Bar on, 32 px, bottom left between Top Bar and Food & Drink, evenly spaced |
+| Baganator | Own categories Resto, Cat and Bear removed (the automatic gear-set categories replace them) |
+| Naowh Junk Marker | Hydra Leather Legs and Greater Maul of the Tiger marked as junk (not in any set) |
+| Naowh Recipe Window | Skill-up Plan, Skill-up Plan to 300, Plan by Best Sale Price, Plan Recipes You Can Buy on |
+| TSM | Groups per crafter, `Vendor Cheap`, every character posts its own: see [TSM setup](../gold/tsm-setup#in-use-since-december-21-2026) |
+| Keybinds | Mouse on F6–F12 (G HUB profile for WoW only), old numpad and navigation bindings removed: see [Keybind scheme](../controls/keybind-scheme) |
+| Laura's bank | Tailoring materials in the bank, Linen, Wool, Coarse Thread and old cooking/herb leftovers in the bags to sell |
+
 ### Still to do in game
 
 | Addon | Step |
 | :--- | :--- |
 | Addon list | Untick GatherMate2Storage_Dragonflight, _TheWarWithin and _Midnight |
 | Naowh BiS List | Defensive bear list and raid lists for Courteney; lists for the other characters |
-| Damage meter | Turn it on in the options (it is greyed out in Edit Mode), then bottom right, as big as the chat |
-| Action bars | Move abilities so the used buttons sit together, then lower the number of icons |
+| Damage meter | Turn on per character (Options, search "damage meter") on the other alts |
+| Shania | Untick "Character Specific Keybindings" so F6–F12 work |
+| Bars and macros | Set up each character from its [playbook](../playbooks/) |
+| Laura | Mail Grim's and Pray's cloth gear; sell the level 35+ BoE gear |
 | Characters made later | Pick `Personal` in TSM and Naowh at first login if they do not get it by themselves |
 
 ### Undo

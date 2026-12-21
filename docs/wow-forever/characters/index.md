@@ -1,6 +1,6 @@
 # Characters
 
-My WoW Forever characters, their professions and their role in the setup. Each active character gets its own page with mouse map, keybinds and macros (phase 5).
+My WoW Forever characters, their professions and their role in the setup. Each active character has a page; bars, macros and level guides are on the [playbooks](../playbooks/).
 
 ## Roster
 
@@ -21,13 +21,13 @@ Created on December 19, 2026; professions not chosen yet unless noted.
 | Character | Class | Note |
 | :--- | :--- | :--- |
 | Spark Twain | Shaman | – |
-| Pray Romano | Priest | – |
+| Pray Romano | Priest | Herbalism + Alchemy |
 | Kevin Dart | Hunter | – |
 | Aura Dern | Paladin | – |
 | Stephen Coldbert | Mage | – |
 | Mace Jones | Warrior | – |
 | Henry Hoard | Warrior | Bank character |
-| Grim Burton | Warlock | Candidate for Enchanting |
+| [Grim Burton](./grim-burton) | Warlock | Enchanting; Affliction |
 
 Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake, Lionel Mercy, Robert Mosuse, Sabine Hagedoren and Simon Mignolet. Seidr Isgandr and Jason Baitman were deleted.
 
@@ -37,12 +37,12 @@ Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake
 | :--- | :--- | :--- |
 | Herbalism | Courteney Ox | Leveling to 300 |
 | Skinning | Courteney Ox (300), Shania, Laura, Flip, Keira | Courteney maxed |
-| Mining | Flip Kowlier | Being replaced by Blacksmithing |
+| Mining | Flip Kowlier | Kept, with Blacksmithing (Flip drops Skinning) |
 | Leatherworking | Shania Gooris | Low |
 | Tailoring | Laura Tesoro | Low |
 | Blacksmithing | Flip Kowlier | Planned |
-| Alchemy | – | Not on any character yet |
-| Enchanting | – | Not on any character yet |
+| Herbalism + Alchemy | Pray Romano | Planned |
+| Enchanting | Grim Burton | Planned |
 | Engineering | – | Not on any character yet |
 | Fishing | Courteney Ox | 257 |
 | Cooking | Courteney Ox | 129 |

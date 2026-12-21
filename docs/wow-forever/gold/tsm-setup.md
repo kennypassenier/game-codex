@@ -244,7 +244,7 @@ A round takes about five minutes, at a mailbox and the auction house.
 | `Sell AH` | 60 items from my sales history | Auctioning `Safe Sell`; no mailing (every character posts its own); Vendoring `Vendor Cheap` (inherited), so an item whose market drops near vendor price goes to the vendor instead of staying in the bags |
 | Base Group (everything else) | Ungrouped items | Auctioning `#Default` (minimum price never below 200% vendor price), Vendoring `Vendor Cheap` |
 
-Vendoring `Vendor Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell`, or after 20 expired auctions; never soulbound items; buying off.
+Vendoring `Vendor Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell` (min number of expires 0: with 20 nothing was ever sold); never soulbound items; buying off. Dry run: Ctrl+click "Sell Groups" at a vendor prints "Would sell …" lines in the General chat tab without selling. Use only "Sell Groups" in the vendor window: "Sell Trash", "Sell BoEs" and "Sell All" ignore the groups.
 
 Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmithing (drops Skinning), Pray Romano Herbalism + Alchemy, Grim Burton Enchanting.
 

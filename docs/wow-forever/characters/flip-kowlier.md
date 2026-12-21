@@ -12,6 +12,10 @@ Warrior, level 21. Future blacksmith.
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 
+## Playbook
+
+[Protection Warrior playbook](../playbooks/protection-warrior). Professions: Mining + Blacksmithing (Skinning goes).
+
 ## Goals
 
 - [ ] Replace Mining with Blacksmithing

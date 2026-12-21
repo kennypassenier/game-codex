@@ -13,6 +13,20 @@ Druid, level 52. Main character and the account's main gatherer: Travel Form let
 | Keybinds | Account-wide (no character-specific bindings file) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 
+## Playbook
+
+Feral build, bars, macros and level guide: [Feral Druid playbook](../playbooks/feral-druid). Restoration follows when Icy Veins publishes its Forever guide.
+
+## Gear sets
+
+Three Naowh gear sets (December 20, 2026), one click each on the bar bottom left; Shift+click saves what you wear into the set.
+
+| Set | Differs from Cat |
+| :--- | :--- |
+| Cat | Bludgeon of the Grinning Dog |
+| Bear | Jangdor's Handcrafted Tunic, Freebooter's Armband, Heraldic Belt |
+| Resto | Conk Hammer of the Hierophant, Chieftain's Cloak of Spirit, Jinxed Hoodoo Kilt, Crystal-flecked Cord, Stonewalker's Slippers, Owlbeast Hide Gloves, Rugwood Mantle, War Handler's Gaze, Ring of Subtlety |
+
 ## Goals
 
 - [ ] Level 60

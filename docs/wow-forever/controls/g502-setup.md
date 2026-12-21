@@ -1,56 +1,51 @@
 # G502 setup
 
-How my Logitech G502 HERO is set up for WoW Forever. One G HUB profile serves every character: the mouse sends fixed keys, and each character decides in game what those keys do.
+How my Logitech G502 HERO is set up for WoW Forever. The mouse sends fixed F-keys; WoW sends those to Action Bar 2; each character decides what is in those slots.
 
 ```mermaid
 flowchart LR
-    A[G502 button] --> B[G HUB profile<br/>sends a fixed key]
-    B --> C[WoW keybind<br/>key to action bar slot]
-    C --> D[Spell or macro<br/>in that slot, per character]
+    A[G502 button] --> B[G HUB profile<br/>World of Warcraft<br/>sends F6-F12]
+    B --> C[WoW keybind<br/>F-key to Bar 2 slot]
+    C --> D[Spell or macro<br/>per character]
 ```
 
-## Current G HUB profile
-
-Read from `%LOCALAPPDATA%\LGHUB\settings.db` on December 19, 2026.
+## G HUB profile
 
 | Item | Value |
 | :--- | :--- |
-| Profile | Default profile of the application "World of Warcraft Launcher" |
-| Application path | `C:\Program Files (x86)\World of Warcraft\World of Warcraft Launcher.exe` (added by hand) |
-| Automatic profile switching | On |
-| Onboard memory mode | Not in use (the assignments work from G HUB) |
-| G-Shift layer | Not set up |
+| Application | "World of Warcraft Launcher" (custom application) |
+| Paths | `World of Warcraft Launcher.exe` and `C:\Program Files (x86)\World of Warcraft\_forever_\Wow.exe` |
+| Profile switching | On: the profile is only active while WoW is the active window |
+| Effect outside WoW | None: other programs get the desktop profile |
 
-The profile is attached to the launcher, but it is active while the game runs: confirmed in game. If it ever stops switching, add `C:\Program Files (x86)\World of Warcraft\_forever_\Wow.exe` as a game in G HUB and give it the same assignments.
+## Button map (since December 21, 2026)
 
-## Button map
-
-| Button | G HUB sends | In-game keybind | Result |
+| Button | G HUB sends | In game | Role |
 | :--- | :--- | :--- | :--- |
-| G1 | Left click | – | Left click |
-| G2 | Right click | – | Right click |
-| G3 | Middle click | `BUTTON3` → ping | Ping |
-| G4 | `NUMPAD3` | `NUMPAD3` → `MULTIACTIONBAR1BUTTON3` | Slot 3 of `MULTIACTIONBAR1` |
-| G5 | `NUMPAD2` | `NUMPAD2` → `MULTIACTIONBAR1BUTTON2` | Slot 2 of `MULTIACTIONBAR1` |
-| G6 | `NUMPAD1` | `NUMPAD1` → `MULTIACTIONBAR1BUTTON1` | Slot 1 of `MULTIACTIONBAR1` |
-| G7 | `NUMPAD5` | `NUMPAD5` → `MULTIACTIONBAR1BUTTON5` | Slot 5 of `MULTIACTIONBAR1` |
-| G8 | `NUMPAD4` | `NUMPAD4` → `MULTIACTIONBAR1BUTTON4` | Slot 4 of `MULTIACTIONBAR1` |
-| G9 | Not remapped | – | Device default |
-| G10 | `NUMPAD7` | `NUMPAD7` → `MULTIACTIONBAR1BUTTON7` | Slot 7 of `MULTIACTIONBAR1` |
-| G11 | `NUMPAD6` | `NUMPAD6` → `MULTIACTIONBAR1BUTTON6` | Slot 6 of `MULTIACTIONBAR1` |
+| Left click | Primary click | – | – |
+| Right click | Secondary click | – | – |
+| Middle click | Middle click | Ping | – |
+| Sniper button (thumb, small, front) | F6 | Bar 2, button 1 | Resource / self-utility |
+| Thumb front | F7 | Bar 2, button 2 | Pull, debuff, AoE |
+| Thumb back | F8 | Bar 2, button 3 | Gap closer, interrupt, burst |
+| Left of left click, front | F9 | Bar 2, button 4 | Taunt or CC |
+| Left of left click, back | F10 | Bar 2, button 5 | Emergency |
+| Scroll wheel left | F11 | Bar 2, button 6 | Offensive form or mobility |
+| Scroll wheel right | F12 | Bar 2, button 7 | Defensive form; Shift: mount |
 
-`MULTIACTIONBAR1` is the first extra action bar; which bar that is on screen is checked in phase 4. What each slot does differs per character: that is set on each [character page](../characters/).
+Roles per class: [Keybind scheme](./keybind-scheme#mouse-roles-action-bar-2).
 
-The numpad keys are a good choice: they do not depend on the keyboard layout and never clash with typing or movement.
+## Why F-keys and not numpad
 
-::: warning AZERTY and G HUB
-G HUB stores key presses by position on a US keyboard. On the desktop profile, the assignment named "Undo" sends the key G HUB labels `CTRL + W`. When assigning letter keys in G HUB, check the result in game; numpad keys are not affected.
-:::
+Before December 21 the buttons sent numpad 1–7. That clashed with Shift:
 
-## Open decisions
+- Num Lock on: Windows turns Shift+numpad into an arrow key and drops the Shift, so `[mod:shift]` macros failed.
+- Num Lock off: numpad keys become arrows and "Clear" (numpad 5), so one button did nothing.
 
-- [ ] What G9 does in game
-- [ ] Whether to use the G-Shift layer for a second set of 10 actions
-- [ ] Which role each button has on every character (same role on every class, for example G4 is always the interrupt)
+F6–F12 have neither problem, and because the profile only runs in WoW they do nothing elsewhere. F1–F5 stay free for the game's party targeting.
 
-See [Keybind scheme](./keybind-scheme).
+## If a button stops working
+
+1. In G HUB, check that the profile of "World of Warcraft Launcher" is the active one while WoW is in front.
+2. Press the button in Notepad with WoW not focused: nothing should happen.
+3. In game: `/run print(GetBindingAction("F6"))` should print `MULTIACTIONBAR1BUTTON1`.

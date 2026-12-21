@@ -12,6 +12,10 @@ Hunter, level 30. Leatherworker.
 | Keybinds | Character-specific (own `bindings-cache.wtf`) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 
+## Playbook
+
+[Beast Mastery Hunter playbook](../playbooks/beast-mastery-hunter). Receives the TSM group `Shania Leather`. Her character-specific keybinds still need switching to the account set (see [Keybind scheme](../controls/keybind-scheme)).
+
 ## Goals
 
 - [ ] Level 35 for Artisan Leatherworking
