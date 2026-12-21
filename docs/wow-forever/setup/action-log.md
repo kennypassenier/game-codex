@@ -158,6 +158,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | Flip | Mouse moved to the scheme: F6 Rage, F7 Pull, F8 Charge (kept), F9 Taunt, F10 Block, F11 Battle, F12 Def Mount (Shift: mount); Battle Shout and War Stomp to Bar 2 slots 8–9; Bar 1: Revenge on `é`, Thunder Clap on 4 (Defensive), Overpower 3 / Thunder Clap 4 / Hamstring 5 (Battle); Sunder macro: tooltip typo fixed, target finder; macro icons set to their main spell; damage meter on; Baganator already `Personal` |
 | Grim | First login (level 1): Edit Mode `Personal`, six Ace addons, Baganator, Chattynator and TSM on `Personal`, Action Bars 2–4, damage meter; Opener (1), Wand (6), Pet Mount (F12); Shadow Bolt 5, Demon Skin to the side bar |
 | Spark | First login: Edit Mode `Personal`, six Ace addons and Naowh switched to `Personal`, Baganator, Chattynator and TSM to `Personal`, Action Bars 2–4 on, damage meter on; spec Enhancement; macros Strike (key 1), Pull F7, Heal F10, Shield Mount F12; Healing Wave 5, Lightning Bolt 6 |
+| Aura | First login (level 1, Undead): six Ace addons (IceHUD, RareScanner, GatherMate2, Questie, Threat Plates, RestedXP settings) and Naowh on `Personal`; Baganator, Chattynator and TSM on `Personal`; Edit Mode `Personal`; Action Bars 2–4 on; damage meter and auto reset on; keybinds were already account-wide. Spec, bars and macros still to do |
 | Keira | Spec Subtlety (tier list); macros SS (key 1, also on the Stealth bar), Pull F7, Gouge Sap F9, Evade F10, Sprint Mount F12, Pick Pocket F6, Stealth F11; Backstab on `é`, Gouge on 5, Attack on 9; bar 1 copied to the Stealth bar; macro icons set; damage meter on; Baganator already `Personal` |
 | Account | New general macro `Wand` (finds a target, `/cast !Shoot`), shared by every caster |
 | Laura | Wand on key 6 and F6; Bolt (Frostbolt with target finder) on 1; Fire Blast on `é`, Missiles 3, Fireball 5; Poly (mouseover) on F9; Curse Mount (Remove Lesser Curse, Shift: mount) on F12; F8 empty until Counterspell; `nameplateShowAll` set back to 0 after an accidental Ctrl+V (that key toggles all nameplates) |
@@ -204,6 +205,8 @@ A brand-new character starts with the default UI and per-character addon profile
 | Damage meter | Options → search "damage meter": both boxes on |
 | Keybinds | Options → Keybindings: "Character Specific Keybindings" off |
 | Bars and macros | From the class playbook; macro icons set to the main spell |
+
+The Edit Mode layout only sticks when picked in the Edit Mode window's dropdown: `C_EditMode.SetActiveLayout` from a script was undone at the next reload (seen on Aura, December 21, 2026).
 
 ### Undo
 
