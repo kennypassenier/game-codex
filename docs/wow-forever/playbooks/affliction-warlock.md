@@ -67,7 +67,9 @@ Points not listed fill the Affliction tree toward these talents.
 | Scroll left | F11 | Drain Soul rank 1 (shards) | 10 |
 | Scroll right | F12 | Pet attack / follow; Shift: mount | 1 |
 
-Side bar: Demon Armor, Create Healthstone, Create Soulstone, summon demons, Ritual of Summoning, Banish, Unending Breath, Detect Invisibility.
+State on Grim, December 21, 2026 (level 1): Opener on 1 casts Shadow Bolt until Bane of Agony is trained (then change its last line and tooltip to Bane of Agony); Shadow Bolt 5, Wand 6, Pet Mount on F12; the other mouse buttons fill in as the spells are trained.
+
+Side bar: Demon Armor (Demon Skin before), Create Healthstone, Create Soulstone, summon demons, Ritual of Summoning, Banish, Unending Breath, Detect Invisibility.
 
 ## Macros
 
@@ -126,7 +128,7 @@ Side bar: Demon Armor, Create Healthstone, Create Soulstone, summon demons, Ritu
 ```
 
 ```lua
--- Pet attack / follow, mount (F12)
+-- Pet Mount (F12): pet attack / follow; Shift: mount. Icon: Summon Imp
 #showtooltip
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /petattack [nomod,@pettarget,noexists]
