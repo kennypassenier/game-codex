@@ -26,6 +26,16 @@ Aura still had the default UI. Done with the [first-login checklist](../setup/ac
 - Damage meter and its auto reset on
 - Keybinds were already account-wide
 
+## Blessings
+
+Naowh's Blessing Bar sits above Action Bar 4, left-aligned with it. It shows the Auto Buff button and one button per class in the group that still needs a blessing; blessed classes disappear.
+
+- Auto Buff (left-click) gives the next blessing to whoever needs it most
+- A class button blesses the next member of that class; right-click it for the blessing choice, the player list (one person) and assignments
+- Smart Blessings keeps Might off casters and Wisdom off warriors and rogues
+- Auto-Assign in the Blessings window (`/nfbless`) picks per class: Might then Kings for warriors and rogues; Might, Kings, Wisdom for hunters; Wisdom then Kings for casters; Wisdom, Kings, Might for paladins, shamans and druids. It works per class, not per spec: a feral druid or an enhancement shaman gets Might through the player list
+- Run Auto-Assign again after learning a new blessing (nothing is learned at level 1, so the buttons show a question mark)
+
 ## Goals
 
 - [ ] Choose a spec
