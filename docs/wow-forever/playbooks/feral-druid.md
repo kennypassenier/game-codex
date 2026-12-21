@@ -25,7 +25,7 @@ Icy Veins does not list the point for every single level; follow this order and 
 
 | Train | Skip (Suggestion) |
 | :--- | :--- |
-| Every rank of: Claw, Shred, Rake, Rip, Ferocious Bite, Ravage, Pounce, Maul, Swipe, Lacerate, Demoralizing Roar, Faerie Fire (Feral), Growl, Bash, Feral Charge, Prowl, Dash, Mark of the Wild, Thorns, Rejuvenation, Healing Touch, Regrowth, Abolish Poison, Remove Curse, Rebirth, Innervate | Higher ranks of Wrath, Moonfire, Starfire, Hurricane, Entangling Roots, Hibernate, Soothe Animal: you never cast them in Cat or Bear. Keep rank 1 for pulling or utility. Heals: train them, they matter for Restoration later |
+| Every rank of: Claw, Shred, Rake, Rip, Ferocious Bite, Ravage, Pounce, Maul, Swipe, Lacerate, Demoralizing Roar, Faerie Fire (in Forever one spell, usable in every form), Growl, Bash, Feral Charge, Prowl, Dash, Mark of the Wild, Thorns, Rejuvenation, Healing Touch, Regrowth, Abolish Poison, Remove Curse, Rebirth, Innervate | Higher ranks of Wrath, Moonfire, Starfire, Hurricane, Entangling Roots, Hibernate, Soothe Animal: you never cast them in Cat or Bear. Keep rank 1 for pulling or utility. Heals: train them, they matter for Restoration later |
 
 ## Bars
 
@@ -65,23 +65,40 @@ Bar 4 (side bar, click only): Cozy Sleeping Bag, Rebirth, Revive, Buff (macro; T
 
 ## Macros
 
-Current macros on Courteney (checked December 21, 2026). Do not change Bear: the mount line took a lot of debugging.
+Courteney's macros, checked in game on December 21, 2026. Forms on Courteney: 1 Dire Bear, 2 Aquatic, 3 Cat, 4 Travel (`[form:1]` is Bear, `[form:3]` is Cat). Rotations stay manual: no one-button sequence macros.
+
+::: warning Fixed December 21, 2026
+- **Pull** used `Faerie Fire (Feral)`. That spell does not exist in Forever: Faerie Fire is one spell that works in Bear and Cat too (checked in game). In a form the macro cast nothing. It now casts plain Faerie Fire.
+- **Growl** shifted with `Bear Form`, which no longer exists once Dire Bear Form is learned. It now uses Dire Bear Form.
+- **Cure** cast Abolish Poison and Remove Curse in one press; the second always failed on the global cooldown. Now: Abolish Poison, Shift for Remove Curse.
+:::
+
+### Bear (F12)
 
 ```lua
--- Bear (F12): Shift = random favorite mount, otherwise Dire Bear Form
 #showtooltip [mod:shift] Veteran Adventurer's Loyal Companion; Dire Bear Form
 /run if SecureCmdOptionParse("[mod:shift]") then C_MountJournal.SummonByID(0) end
 /cast [nomod] Dire Bear Form
 ```
 
+**What it does, exactly:** with Shift, a random favorite mount (or dismount when mounted). Without Shift, Dire Bear Form; pressed in Bear it leaves Bear. Do not change it: the mount line took a lot of debugging.
+
+**Test:** F12: you become a bear; F12 again: back to caster. Shift+F12 outside: a mount; again: dismount.
+
+### Cat (F11)
+
 ```lua
--- Cat (F11): Shift in water = Aquatic, Shift on land = Travel
 #showtooltip Cat Form
 /cast [mod:shift,swimming] Aquatic Form; [mod:shift] Travel Form; Cat Form
 ```
 
+**What it does, exactly:** without Shift, Cat Form. With Shift: Aquatic Form when swimming, Travel Form on land (outdoors only).
+
+**Test:** F11: Cat. Shift+F11 outside on land: Travel Form. Shift+F11 in water: Aquatic Form.
+
+### Maul (Bear key 1)
+
 ```lua
--- Maul (Bear key 1): finds a target if you have none, starts auto attack
 #showtooltip Maul
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -89,43 +106,92 @@ Current macros on Courteney (checked December 21, 2026). Do not change Bear: the
 /cast Maul
 ```
 
-```lua
--- Buff (side bar, clicked): Mark of the Wild; Shift = Thorns. On your friendly target, else on yourself
--- (no mouseover: on a clicked button the mouse is over the button itself)
-#showtooltip
-/cast [mod:shift,help,nodead][mod:shift,@player] Thorns; [help,nodead][@player] Mark of the Wild
-```
+**What it does, exactly:** drops a dead or friendly target, targets the nearest enemy if you have none, starts auto-attack and queues Maul on your next swing (needs rage).
+
+**Test:** in Bear with no target near a mob, press 1: the mob gets targeted, you attack, and with enough rage the Maul button lights up until the next swing hits.
+
+### Pull (F7)
 
 ```lua
--- Pull (F7): nearest enemy, the right Faerie Fire for the form
-#showtooltip
+#showtooltip Faerie Fire
 /cleartarget [dead][help]
 /targetenemy [noexists]
-/cast [form:1/3] Faerie Fire (Feral)(); Faerie Fire
+/cast Faerie Fire
 ```
 
+**What it does, exactly:** the same target finder as Maul, then Faerie Fire on the target, in caster, Bear or Cat.
+
+**Test:** in Bear with no target, near a mob, press F7: the nearest mob gets targeted and gets the Faerie Fire debuff (purple glow) and comes to you. Do the same in Cat (it breaks Prowl, so not as a Prowl opener). If the button shows red or "Out of range", walk closer (30 yards).
+
+### Growl (F9)
+
 ```lua
--- Growl (F9): goes Bear if needed, then taunts
 #showtooltip Growl
-/cast [noform:1] Bear Form
+/cast [noform:1] Dire Bear Form
 /cast Growl
 ```
 
+**What it does, exactly:** if you are not in Bear, the first press shifts to Dire Bear Form; in Bear it taunts your target.
+
+**Test:** in Bear with a mob targeted that is hitting someone else, press F9: the mob turns to you. In caster or Cat, press F9 once: you become a bear; press again: Growl (the shift starts a global cooldown, so expect two presses from another form).
+
+### Rake (Cat key 2 `é`)
+
 ```lua
--- Rake (Cat key 2 "é"): Pounce from stealth, Rake otherwise
 #showtooltip
 /cast [stealth] Pounce; Rake
 ```
 
+**What it does, exactly:** from Prowl (stealth), Pounce (stun opener); otherwise Rake.
+
+**Test:** in Cat, Prowl, stand behind or next to a mob and press `é`: Pounce stuns it. Out of stealth, press `é`: Rake (bleed on the target).
+
+### Shifting Bark (F6)
+
 ```lua
--- Shifting Bark (F6)
 #showtooltip Shifting Power
 /cast [mod:shift] Barkskin; Shifting Power
 ```
 
-Also present: Int (Feral Charge, F8) and Cure (Abolish Poison + Remove Curse, Cat key 12).
+**What it does, exactly:** without Shift, Shifting Power (energy, at 50 energy or less); with Shift, Barkskin.
 
-Declined for now: Cure on mouseover, Rebirth on mouseover, Lacerate on Bear key 2, a Claw/Shred split. Rotations stay manual: no one-button sequence macros.
+**Test:** in Cat with low energy, F6: energy refills. Shift+F6 in any form: the Barkskin buff appears.
+
+### Buff (side bar, clicked)
+
+```lua
+#showtooltip
+/cast [mod:shift,help,nodead][mod:shift,@player] Thorns; [help,nodead][@player] Mark of the Wild
+```
+
+**What it does, exactly:** without Shift, Mark of the Wild on your friendly living target, otherwise on you. With Shift, Thorns the same way. No mouseover: on a clicked button the mouse is over the button itself.
+
+**Test:** no target, click: Mark of the Wild on you. Target a friendly player, click: they get it. Shift+click: Thorns.
+
+### Int (F8)
+
+```lua
+#showtooltip
+/cast [form:1] Feral Charge; [form:3] Feral Charge
+```
+
+**What it does, exactly:** Feral Charge on your target, only in Bear or Cat (in caster it does nothing).
+
+**Test:** in Bear, target a mob 8–25 yards away, F8: you charge to it (in Bear it also interrupts). In Cat: you leap to it.
+
+### Cure (Cat key 12)
+
+```lua
+#showtooltip
+/cancelform
+/cast [mod:shift,@player] Remove Curse; [@player] Abolish Poison
+```
+
+**What it does, exactly:** leaves your form, then Abolish Poison on yourself; with Shift, Remove Curse on yourself. You shift back yourself (F11 or F12).
+
+**Test:** in Cat, press it: you are in caster form and get the Abolish Poison buff. Shift+press: Remove Curse is cast (it says "Nothing to dispel" without a curse, which is fine).
+
+Declined for now: Cure on mouseover, Rebirth on mouseover, Lacerate on Bear key 2, a Claw/Shred split.
 
 ## Level guide
 

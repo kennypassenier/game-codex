@@ -26,7 +26,7 @@ Created on December 19, 2026; professions not chosen yet unless noted.
 | Henry Hoard | Warrior | Bank character; not set up yet (not needed yet) |
 | [Grim Burton](./grim-burton) | Warlock | Enchanting; Affliction |
 
-Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake, Lionel Mercy, Robert Mosuse, Sabine Hagedoren and Simon Mignolet. Seidr Isgandr, Jason Baitman, Kevin Dart, Stephen Coldbert and Mace Jones were deleted.
+Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake, Lionel Mercy, Robert Mosuse, Sabine Hagedoren and Simon Mignolet.
 
 ## Professions on the account
 
