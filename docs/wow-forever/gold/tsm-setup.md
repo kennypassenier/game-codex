@@ -238,21 +238,22 @@ Names describe the role, never the character: when a new character takes over a 
 
 | Group | Items | Operations |
 | :--- | :--- | :--- |
-| `Keep (Never Sell)` (`Keep`) | 8 items: Skinning Knife and every fishing pole | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
-| `Prof` | Parent of the five profession groups; no items of its own | One tick at the mailbox selects all five |
-| `Prof > Alchemy` (`Pray Alchemy`) | Herbs and vials | Mailing `Send to Alchemist` (Pray Romano); Auctioning and Vendoring overridden with nothing |
-| `Prof > Blacksmithing` (`Flip Mining`) | Ore, bars, stones, grinding stones, flux | Mailing `Send to Blacksmith` (Flip Kowlier); Auctioning and Vendoring overridden with nothing |
-| `Prof > Enchanting` (`Grim Enchanting`) | 24 dusts, essences, shards, Nexus Crystal | Mailing `Send to Enchanter` (Grim Burton); Auctioning and Vendoring overridden with nothing |
-| `Prof > Leatherworking` (`Shania Leather`) | 21 leathers, cured hides, salts, scales | Mailing `Send to Leatherworker` (Shania Gooris); Auctioning and Vendoring overridden with nothing |
-| `Prof > Tailoring` (`Laura Tailoring`) | 31 items, imported by item ID and checked by name in game: Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `Send to Tailor` (Laura Tesoro); Auctioning and Vendoring overridden with nothing, so cloth is never posted or sold |
+| `Keep (Never Sell)` (`Keep`) | 10 items: Skinning Knife, every fishing pole, Waylaid Crate: Expert Ore, Scum Covered Bag | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
+| `Prof` | Parent of the six profession groups (323 items); no items of its own | One tick at the mailbox selects all six. Every group inherits `#Default` and `Vendor When Cheap`, so what I do not mail can still go to the auction house or the vendor |
+| `Prof > Alchemy` (`Pray Alchemy`) | Herbs and vials | Mailing `Send to Alchemist` (Pray Romano) |
+| `Prof > Blacksmithing` (`Flip Mining`) | Ore, bars, stones, grinding stones, flux | Mailing `Send to Blacksmith` (Flip Kowlier) |
+| `Prof > Enchanting` (`Grim Enchanting`) | Dusts, essences, shards, Nexus Crystal | Mailing `Send to Enchanter` (Grim Burton) |
+| `Prof > Engineering` | Parts, powders, gears and other engineering materials | Mailing `Send to Engineer` (Spark Twain) |
+| `Prof > Leatherworking` (`Shania Leather`) | Leathers, hides, cured hides, salts, scales | Mailing `Send to Leatherworker` (Shania Gooris) |
+| `Prof > Tailoring` (`Laura Tailoring`) | Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `Send to Tailor` (Laura Tesoro) |
 | `Sell` | Parent of ten categories; no items of its own. Every category inherits `#Default` and `Vendor When Cheap` and keeps nothing back | One tick sells everything; tick a single category to sell only that, at the auction house or the vendor |
 | `Sell > Consumables` | 292: potions, elixirs, flasks, scrolls, bandages, stones, oils, poisons, Juju, armor kits, fishing lures | |
 | `Sell > Food` | 173: vendor food and water, everything Cooking makes, buff food, drinks and rum | |
-| `Sell > Leather and Hides` | 15: leathers, hides, scales, salt that sold well before (not mailed to the leatherworker) | |
-| `Sell > Herbs` | 2: Ghost Mushroom, Blindweed | |
-| `Sell > Metal and Stone` | 3: Mithril Ore, Heavy Stone, Solid Stone | |
-| `Sell > Elemental` | 4: Elemental Earth, Fire, Air, Heart of Fire | |
-| `Sell > Gems` | 5: Moss Agate, Citrine, Blue, Black and Iridescent Pearl | |
+| `Sell > Leather and Hides` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
+| `Sell > Herbs` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
+| `Sell > Metal and Stone` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
+| `Sell > Elemental` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
+| `Sell > Gems` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
 | `Sell > Meat and Fish` | 11: raw meat, eggs, clam and fish for cooking | |
 | `Sell > Reagents and Tools` | 42: class reagents, arrows and bullets, Light Feather, Small Flame Sac, Gyrochronatom, mining pick, blacksmith hammer, enchanting rods, spanner | |
 | `Sell > Quest Drops` | 7: Power Crystals, Un'Goro Soil, Vibrant Plume, Soft Bushy Tail, Torn Bear Pelt | |
@@ -262,18 +263,30 @@ Names describe the role, never the character: when a new character takes over a 
 | :--- | :--- | :--- |
 | `#Default` | – (TSM's own default, cannot be renamed) | Every module |
 | `Send to Alchemist`, `Send to Blacksmith`, `Send to Enchanter`, `Send to Leatherworker`, `Send to Tailor` | `To Pray`, `To Flip`, `To Grim`, `To Shania`, `To Laura` | Mailing |
+| `Send to Engineer` | – (new on December 22, 2026) | Mailing |
 | `Send to Main` | `To Courteney` (not attached to a group) | Mailing |
 | `Vendor When Cheap` | `Vendor Cheap` | Vendoring |
 
-Vendoring `Vendor When Cheap`: market value `first(dbmarket, dbregionmarketavg)`, sell when it is below `120% vendorsell` (min number of expires 0: with 20 nothing was ever sold); never soulbound items; buying off. Dry run: Ctrl+click "Sell Groups" at a vendor prints "Would sell …" lines in the General chat tab without selling. Use only "Sell Groups" in the vendor window: "Sell Trash", "Sell BoEs" and "Sell All" ignore the groups.
+Vendoring `Vendor When Cheap`, since December 22, 2026:
 
-Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmithing (drops Skinning), Pray Romano Herbalism + Alchemy, Grim Burton Enchanting.
+| Field | Value |
+| :--- | :--- |
+| Market value | `first(ifgte(itemquality, 2, ifeq(maxstack, 1, 2c, 1c), 1c), 2c)` |
+| Maximum market value | `2c` |
+| Sell soulbound items | Off |
+| Buying | Off |
+
+These are not real prices but a switch: 2c means keep, 1c means sell. A green or better item that does not stack (weapons and armor) is kept, and so is an item of unknown quality. Green or better items that do stack, such as essences, are sold. Everything else in a ticked group is sold. The rule does not look at auction prices, so the auction house always comes before the vendor.
+
+Dry run: Ctrl+click "Sell Groups" at a vendor prints "Would sell …" lines in the General chat tab without selling. Done on December 22, 2026 on the Base Group, `Prof` and `Sell`: white materials were listed, a green two-handed mace was not. Use only "Sell Groups" in the vendor window: "Sell Trash", "Sell BoEs" and "Sell All" ignore the groups.
+
+Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmithing (drops Skinning), Pray Romano Herbalism + Alchemy, Grim Burton Enchanting, Spark Twain Engineering.
 
 Routine on every character, with full bags:
 
-1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials; on the crafter itself the group stays in the bags.
-2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell`, Run Post Scan, scroll through. `Keep` and the profession groups are never offered; items below their minimum price are skipped. To keep food or potions for myself, I untick that category for the round. At the vendor the same: TSM Vendoring, tick `Sell` or single categories, "Sell Groups".
-3. **Vendor:** TSM Vendoring, "Sell Groups" (Ctrl+click first for a dry run). Only items worth less than 120% of their vendor price on the AH go; soulbound items, so all gear in my equipment sets, never.
+1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials; on the crafter itself I leave its own group unticked.
+2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell` (and `Prof` for materials I did not mail), Run Post Scan, scroll through. Everything that brings in at least 110% of its vendor price is offered, which covers the 5% auction house cut. The Base Group also offers green or better gear that is not soulbound; I leave it unticked when I want to sell that by hand. To keep food or potions for myself, I untick that category for the round.
+3. **Vendor:** TSM Vendoring, tick the same groups, "Sell Groups" (Ctrl+click first for a dry run). Everything left goes, except green or better weapons and armor, soulbound items and `Keep (Never Sell)`.
 
 TSM groups are fixed item lists, not filters by item type: a new kind of item lands in the Base Group until I drag it into a category (TSM, Groups, the ungrouped list shows my bag items first).
 
@@ -289,4 +302,11 @@ To move an item between these groups: drag it in TSM, Groups.
 
 Until December 21, 2026 the normal and maximum price of `#Default` were TSM's defaults: `max(2*avg(crafting,dbmarket,dbregionmarketavg),12*vendorsell)` and `max(5*avg(…),30*vendorsell)`. For cheap green gear that meant 12 times the vendor price, about ten times the market value (Wolf Rider's Boots of the Beast: 6g 52s against a market of 59s). Now they match `Safe Sell` (later `Post at Market`, deleted on December 21, 2026): normal `max(250% vendorsell, 120% first(dbmarket, dbregionmarketavg))`, maximum `max(300% vendorsell, 200% first(dbmarket, dbregionmarketavg))`.
 
-When the profession groups were imported, items already in `Sell AH` stayed there ("move already grouped items" off); they are now in the `Sell` categories: 20 items such as Light, Medium, Heavy and Thick Leather, hides, Heavy Stone, Mithril Ore, Blindweed and Ghost Mushroom. Drag one to a profession group in TSM to mail it instead.
+Changed on December 22, 2026:
+
+| Field | Before | Now | Why |
+| :--- | :--- | :--- | :--- |
+| Minimum price | `max(110% vendorsell, 90% first(dbmarket, dbregionmarketavg))` | `first(110% vendorsell, 90% first(dbmarket, dbregionmarketavg))` | The 90% floor held back items that still sold above vendor price. The market part now only counts for items without a vendor price |
+| Post cap | 5 | 50000 | The cap counts units, not stacks: of 20 Thick Leather only 5 were posted |
+
+The same day 326 materials were imported into the `Prof` groups by item ID, with "move already grouped items" on; 168 of them came from existing groups. Gear that slipped in was taken out again.

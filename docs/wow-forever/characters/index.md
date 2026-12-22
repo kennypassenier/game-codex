@@ -40,7 +40,7 @@ Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake
 | Blacksmithing | Flip Kowlier | Planned |
 | Herbalism + Alchemy | Pray Romano | Planned |
 | Enchanting | Grim Burton | Planned |
-| Engineering | – | Not on any character yet |
+| Engineering | Spark Twain | Planned |
 | Fishing | Courteney Ox | 257 |
 | Cooking | Courteney Ox | 129 |
 | First Aid | – | Not recorded yet |

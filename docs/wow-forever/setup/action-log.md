@@ -184,6 +184,7 @@ Each character is checked in turn: UI and profiles, bars against the playbook, m
 | TSM `Post at Market` | Deleted: no group or item used it, `#Default` holds the same prices |
 | Naowh Plan for Other Characters | On (`statWeights.planAlts`): the BiS List, Stat Weights and the Market's Upgrades can weigh gear for another character, picked under "Plan Gear For". Each alt must log in once with Naowh on to be known; gear is as last logged out |
 | GearRouter (own addon) | Step 1 installed in `AddOns\GearRouter` (December 21, 2026): inventory of every character (equipped, bags, bank, mail, soulbound or not), window `/grt` and settings. Seen by the game after the next restart. See [GearRouter](gearrouter). Undo: delete the `AddOns\GearRouter` folder and `SavedVariables\GearRouter.lua` |
+| TradeSkillMaster | December 22, 2026: `Prof > Engineering` with `Send to Engineer` (Spark) added; 326 materials imported into `Prof`; `#Default` minimum price and post cap and the `Vendor When Cheap` rule changed. Undo: set the old values listed in [TSM setup](../gold/tsm-setup#default-posting-prices) back in the TSM operations; the old vendor rule was market value `first(dbmarket, dbregionmarketavg)`, maximum `120% vendorsell` |
 
 ### Still to do in game
 
