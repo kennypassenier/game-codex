@@ -12,8 +12,9 @@ Which character gets which profession, and which profession cooldown each one ru
 | Flip Kowlier | Skinning, Mining | Skinning, Blacksmithing | Blacksmithing |
 | Keira Quietly | Skinning | Open | Candidate for Mining or Alchemy |
 | Grim Burton (warlock) | – | Skinning, Enchanting (candidate) | Enchanting |
+| Spark Twain (shaman) | – | Engineering | Engineering (completes the six crafting professions for Legacy points) |
 | Henry Hoard (warrior) | – | – | Bank character at the auction house |
-| Other new alts | – | Skinning plus one crafting profession | Alchemy, Engineering, Mining still open |
+| Other new alts | – | Skinning plus one crafting profession | Alchemy, Mining still open |
 
 Status: <Badge type="warning" text="Proposal" />
 

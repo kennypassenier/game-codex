@@ -13,7 +13,7 @@ Legacy is Forever's account-wide progression. You earn points by reaching milest
 | Trees | Professions, Adventure, Resourcefulness (up to 25 points each) |
 | Earned | Account-wide |
 | Spent | Per character |
-| Respec | At your class trainer |
+| Respec | At your class trainer, for gold that rises each time (reported 10g, 20g, 40g) |
 | Hardcore | Points from Hardcore characters also work on normal characters, not the other way around |
 | Seasonal rewards | Innkeeper Wiley in Ratchet at 15, 25, 40 and 55 points |
 
@@ -31,7 +31,11 @@ Facts as of December 2, 2026 (patch 1.60.1).
 | Adventure | 2 | Adventure milestones |
 
 ::: info Class milestones
-Level 25 and level 60 are confirmed. The sources disagree on the middle milestone, so it stays open until it is confirmed.
+Level 25, 45 and 60 on each class (confirmed by Blizzard's announcement and Wowhead).
+:::
+
+::: tip Plan per character
+What to earn and spend on each of our characters is on the [Legacy points guide](./legacy-guide).
 :::
 
 ## Professions tree

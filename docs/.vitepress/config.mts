@@ -73,6 +73,7 @@ export default withMermaid({
                         { text: 'Fishing', link: '/wow-forever/fishing' },
                         { text: 'Camping', link: '/wow-forever/camping' },
                         { text: 'Legacy', link: '/wow-forever/legacy' },
+                        { text: 'Legacy points guide', link: '/wow-forever/legacy-guide' },
                         { text: 'PvP and honor', link: '/wow-forever/pvp' },
                         { text: 'Transmog', link: '/wow-forever/transmog' }
                     ]
