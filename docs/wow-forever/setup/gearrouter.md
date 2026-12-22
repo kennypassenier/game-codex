@@ -13,8 +13,8 @@ Naowh can't do this: its "Plan for Other Characters" only weighs gear the alt ca
 
 | Step | What | State |
 | :--- | :--- | :--- |
-| 1 | Inventory of every character: equipped, bags, bank, mail; soulbound or not; window and settings | built, to test in game |
-| 2 | Evaluator: is it an upgrade, per character and spec, with Naowh's stat weights, also for later levels | next |
+| 1 | Inventory of every character: equipped, bags, bank, mail; soulbound or not; window and settings | works in game (bank and mail seen on Courteney) |
+| 2 | Evaluator: is it an upgrade, per character and spec, with Naowh's stat weights; verdict in tooltips and an Items tab | built, to test in game |
 | 3 | Advisor: best recipient or "sell", with an "is it worth it" threshold and the TSM price | planned |
 | 4 | A button to mail the item to that character | later |
 
@@ -56,10 +56,35 @@ Name, realm, class, race, level, spec, last login, and per source a list of item
 
 If something goes wrong, the chat shows a line starting with `GearRouter: error in ...`: copy it for the fix.
 
-## Step 2 (design, not built yet)
+## Step 2: the evaluator
 
-- Uses Naowh's stat weights for the spec planned for each character; a character without a plan uses its current spec.
-- Compares the item against what the character wears in that slot (both rings and trinkets, two-handers against main hand plus off hand).
-- Checks whether the character can use it: armor type (also the one it reaches later), weapon skills, level.
-- "Can't assess" when the item has an effect without a stat value (an on-use or proc), or when a stat has no weight.
-- Items above a character's level count as "for level X": shown separately, not mixed with upgrades for now.
+For every item, GearRouter judges each character it could go to and gives one of four answers:
+
+| Answer | Meaning |
+| :--- | :--- |
+| **+x.x%** (green) | An upgrade: the character gets x.x% stronger by Naowh's stat weights, at least the "smallest gain" setting (default 0.5%) |
+| **+x.x%** (grey) | Better or worse, but below that minimum |
+| **can't assess** (orange) | GearRouter can't judge it reliably, with the reason |
+| red text | The character can't use it (armor type or weapon the class never gets) |
+
+How it decides:
+
+- Only gear that fits a slot. A soulbound item is judged only for the character holding it; other items for every character on the same realm and faction (the ones you can mail to).
+- The armor type counts when the class gets it later (mail, plate), and the item's level requirement is not a reason to skip a character: "needs level 34" is shown next to the gain.
+- It compares with the gear Naowh saved for that character at its last logout, with the stat weights of that character's spec.
+- **Can't assess** when: Naowh has no data for the character (log in once with it), the item has a use, equip or proc effect (stat weights don't count those), a stat the weights don't know, or it is a one-hand weapon while the character wears a two-hander (the gain depends on a second weapon). Resistances are ignored.
+
+Where you see it:
+
+- **Tooltip**: hover any green-or-better item (bags, loot, chat links, quest rewards): a GearRouter block lists the best characters. Not shown in combat.
+- **Items tab** in `/grt`: every gear item in your bags, with the best three characters per item.
+- **Characters tab**: the **Spec** button sets which spec a character is judged as. Without a choice, Naowh's guess is used, and that guess can be wrong (it picked Holy for Aura and Discipline for Pray), so set it once per character.
+- **Settings**: smallest gain that counts, tooltip on or off, lines per tooltip, lowest quality judged in tooltips.
+
+## Test step 2
+
+1. Type `/reload`.
+2. In `/grt`, **Characters** tab: select each character and press **Spec** until it shows the right one (Courteney Feral DPS, Shania Beast Mastery, Flip Protection, Laura Frost, Keira Subtlety, Spark Enhancement, Grim Affliction, Aura Retribution, Pray Shadow, Stephen and Henry as you like).
+3. Hover a green item in your bags: below the normal tooltip you see "GearRouter" and one or more characters.
+4. Open the **Items** tab: every gear item in your bags with its best characters.
+5. Settings: set "Smallest gain that counts" higher; upgrades below it turn grey.
