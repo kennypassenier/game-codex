@@ -45,7 +45,7 @@ Characters no longer in use: Aster Nzeyimana, Jelle Cleymans, Justin Timberquake
 | Cooking | Courteney Ox | 129 |
 | First Aid | – | Not recorded yet |
 
-Artisan (skill 200 to 300) needs character level 35; see [Professions](../professions#training-tiers). The gold side of this plan is on [Professions plan](../gold/professions-plan).
+Artisan (skill 200 to 300) needs character level 35; see [Professions](../professions#training-tiers). The gold side of this plan is on [Professions plan](../gold/professions-plan). What to buy for each alt while leveling is on [Alt gear plan](../gold/alt-gear-plan).
 
 ## Account macros
 

@@ -1,0 +1,183 @@
+# Alt gear plan
+
+What to buy for each alt, at which level, and what it costs. Courteney goes to 60 first and pays for it.
+
+Goal: a clear boost for little gold, not the best item in every slot. Prices are for my own auction house (EU, Normal, Horde).
+
+## In short
+
+| Part | All 8 alts together |
+| :--- | :--- |
+| Weapons and wands from the auction house | 96g at the lowest buyouts, 129g at the average listings |
+| Bags: four Mageweave Bags each | about 20g |
+| Two shared low-level weapons with Fiery Weapon | about 5g |
+| Green armor at 20, 30 and 40 | about 100g (**my estimate**, not measured) |
+| **Gear in total** | **about 220–255g** |
+| Riding at 40, six alts (Grim and Aura get it free) | 600g, or 540g at Honored |
+| **Gear and riding** | **about 820–855g** |
+
+Class training is separate and is the biggest cost: guides report about 206g per character for every rank from 1 to 60. The alts pay part of that themselves from quests and drops.
+
+::: warning Prices are a snapshot
+Read on December 23, 2026 from saved copies of the price pages. Most are recent, but Mageweave Bag, Lesser and Greater Magic Wand and Gryphonwing Long Bow date from November 29 to December 9. Always look at the Min Buyout in the TSM tooltip before buying.
+:::
+
+## Rules
+
+1. **Weapon first.** For melee and hunters it is by far the largest upgrade per gold. For priests and warlocks that is the wand.
+2. **Buy at the level you can equip it.** Prices swing a lot; if one is far above the table, wait a day or skip it.
+3. **A quest or dungeon reward that is close wins.** The tables name them, so nothing is bought twice.
+4. **Armor: cheap greens only.** Replace the worst slots at 20, 30 and 40, for a few silver to about 1g per piece. Strength and Stamina for Flip, Aura and Spark; Agility and Stamina for Keira and Shania; Intellect and Stamina for Laura, Grim and Pray.
+5. **Do not level a profession for leveling gear.** See [below](#professions-for-gear).
+
+## Before starting: free or shared
+
+- **Log every alt out in an inn or capital now.** While Courteney levels, they collect rested XP: 5% of a level per 8 hours, up to 150% of a level. See [Experience](../experience#rested-xp).
+- **One shared starter weapon.** A plain white weapon without "Binds when equipped" stays unbound after enchanting, so the alts can mail it to each other. Make one one-hander (Keira) and one two-handed axe or mace (Aura, Spark) with **Fiery Weapon**, about 40 fire damage per proc. Materials about 2g 54s each, plus a tip for the enchanter (skill 265). Two guides report no minimum level; test it with one weapon first.
+- **Four Mageweave Bags** (12 slots, 60s each) per alt.
+
+## Per character
+
+Weapon damage per second is "DPS". "Low" is the lowest buyout, "average" the average listing.
+
+### Shania Gooris: Hunter, 30
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 30 | Quilboar Blaster, quest in Razorfen Kraul | 18.6 | free | |
+| 37 | **The Silencer** (+14 attack power) | 22.3 | 5g 69s | 7g 56s |
+| 50 | **Gryphonwing Long Bow** | 28.3 | 4g 69s | 5g 28s |
+| | **Total** | | **10g 38s** | **12g 84s** |
+
+Skip Skystriker Bow (34, 20.7 DPS, 4g 29s): The Silencer follows three levels later. Skip Bow of Searing Arrows (31g) and Hurricane (45g).
+
+### Laura Tesoro: Mage, 15
+
+Frost lives from spells, so the wand matters less for her.
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 26 | **Lesser Mystic Wand** (+4 Intellect) | 25.4 | 36s | 36s |
+| 30 | Icefury Wand, mage class quest (up to +9 Frost damage) | 37.2 | free | |
+| 45 | **Wand of Allistarj** | 48.4 | 3g 20s | 5g 26s |
+| | **Total** | | **3g 56s** | **5g 62s** |
+
+Skip Staff of Jordan (35, +60 spell damage): 176g. It is a real boost, but it costs more than the weapons of all eight alts together.
+
+### Flip Kowlier: Warrior, 20
+
+Protection: one-hander and shield. Shields come from quests and dungeons, such as Arctic Buckler from Blackfathom Deeps.
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 20 | **Diamond Hammer** (+3 Strength, +4 Stamina) | 16.2 | 3g | 4g 36s |
+| 29 | **Zealot Blade** | 22.1 | 4g 99s | 10g 80s |
+| 37–40 | I'lalai Flayer, quest [A Tale Spun Around the Fire](#the-level-37-40-weapon-quest) | 28.6 | free | |
+| 49 | **Viking Warhammer** (+5 Strength, +11 Stamina) | 35.8 | 4g | 4g 17s |
+| | **Total** | | **11g 99s** | **19g 33s** |
+
+### Keira Quietly: Rogue, 8
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 8 | Shared one-hander with Fiery Weapon | | shared | |
+| 15 | **Ironpatch Blade** (+4 Strength, +2 Stamina) | 13.5 | 5g | 5g 94s |
+| 20 | **Diamond Hammer** | 16.2 | 3g | 4g 36s |
+| 29 | **Zealot Blade** | 22.1 | 4g 99s | 10g 80s |
+| 40 | Vanquisher's Sword, quest in Razorfen Downs | 30.0 | free | |
+| 49 | **Viking Warhammer** | 35.8 | 4g | 4g 17s |
+| | **Total** | | **16g 99s** | **25g 27s** |
+
+The old main hand moves to the off hand each time. Keep a cheap dagger for Backstab. Learn Maces at a weapon master before buying a hammer.
+
+### Grim Burton: Warlock, 1
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 5 | **Lesser Magic Wand** | 11.3 | 1s | 7s |
+| 13 | **Greater Magic Wand** | 17.5 | 2s | 3s |
+| 16 | **Skycaller** | 21.6 | 3g | 3g 58s |
+| 20+ | Staff of Soran'ruk, warlock quest (up to +34 Fire and Shadow damage) | | free | |
+| 26 | **Lesser Mystic Wand** | 25.4 | 36s | 36s |
+| 29 | **Starfaller** | 32.9 | 3g 10s | 3g 54s |
+| 45 | **Wand of Allistarj** | 48.4 | 3g 20s | 5g 26s |
+| | **Total** | | **9g 70s** | **12g 85s** |
+
+If he does Blackfathom Deeps, Gravestone Scepter (29.0 DPS, quest) makes Lesser Mystic Wand unnecessary. The mount at 40 is a free class quest.
+
+### Pray Romano: Priest, 1
+
+The wand is a main weapon for a leveling priest, so this is the best value of the whole plan.
+
+Same list and same total as Grim, without the staff: **9g 70s** low, **12g 85s** average.
+
+### Aura Dern: Paladin, 1
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Shared two-hander with Fiery Weapon | | shared | |
+| 9+ | Axe of Orgrimmar, quest Hidden Enemies | 16.1 | free | |
+| 20 | Wolfsbane, paladin class quest (group quest) | 25.6 | free | |
+| 21 | **Killmaim**, only if Wolfsbane does not work out | 21.7 | 1g 49s | 3g 42s |
+| 30 | **Viscous Hammer** (+34 attack power) | 30.2 | 7g 35s | 8g 30s |
+| 37–40 | Ceremonial Mallet, quest [A Tale Spun Around the Fire](#the-level-37-40-weapon-quest) | 37.2 | free | |
+| 45 | **Blanchard's Stout** (+20 Strength, +15 Stamina) | 43.4 | 7g 80s | 8g 19s |
+| | **Total** | | **16g 64s** | **19g 91s** |
+
+The mount at 40 is a free class quest. Skip Taran Icebreaker (47, 49.7 DPS): about 90g.
+
+### Spark Twain: Shaman, 1
+
+| Level | Get | DPS | Low | Average |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Shared two-hander with Fiery Weapon | | shared | |
+| 9+ | Axe of Orgrimmar, quest Hidden Enemies | 16.1 | free | |
+| 21 | **Killmaim** | 21.7 | 1g 49s | 3g 42s |
+| 30 | **Viscous Hammer** (+34 attack power) | 30.2 | 7g 35s | 8g 30s |
+| 37–40 | Ceremonial Mallet, quest [A Tale Spun Around the Fire](#the-level-37-40-weapon-quest) | 37.2 | free | |
+| 45 | **Blanchard's Stout** (+20 Strength, +15 Stamina) | 43.4 | 7g 80s | 8g 19s |
+| | **Total** | | **16g 64s** | **19g 91s** |
+
+Skip Dense Triangle Mace (23, 22.9 DPS, 7g): Killmaim has almost the same DPS for 1g 49s.
+
+## The level 37-40 weapon quest
+
+**A Tale Spun Around the Fire** (Horde, Stranglethorn Vale) gives a choice of Ceremonial Mallet, I'lalai Flayer or the caster weapon Sacrificial Sword. It can be taken from level 30, but the chain has level 37 to 40 steps and goes through the dungeon The Drowned City. So plan it around 37 to 40, with a group. Without a group, keep the level 30 weapon until 45.
+
+## Professions for gear
+
+Not worth it as a way to gear up. Buying all materials costs roughly this much:
+
+| Profession | 1–150 | 1–225 |
+| :--- | :--- | :--- |
+| Blacksmithing | 20g | 88g |
+| Tailoring | 20g | 88g |
+| Leatherworking | 14g | 59g |
+| Engineering | 10g | 26g |
+| Enchanting | 6g | 14g |
+| Alchemy | 5g | 10g |
+
+Flip's Blacksmithing to 225 costs about as much as the weapons of all eight alts, and he can buy better weapons for a few gold. Level professions for gold ([crafting profits](./crafting-profits)) and [Legacy points](../legacy-guide), with the materials Courteney gathers. What comes out on the way and fits an alt is a bonus.
+
+## When the gold is needed
+
+Per alt, without class training and with the armor estimate:
+
+| Moment | Buy | About |
+| :--- | :--- | :--- |
+| Start | Bags | 2g 50s |
+| 15–21 | First weapon or wand, greens | 5–12g |
+| 29–30 | Second weapon or wand, greens | 7–12g |
+| 40 | Riding, greens | 105g (5g for Grim and Aura) |
+| 45–50 | Last weapon before the level 50+ dungeons | 3–8g |
+
+## References
+
+- Prices: [wowauctionhouse.com](https://wowauctionhouse.com/forever/), for example [Viscous Hammer](https://wowauctionhouse.com/forever/item/13045-viscous-hammer/), [Blanchard's Stout](https://wowauctionhouse.com/forever/item/13046-blanchards-stout/) and [The Silencer](https://wowauctionhouse.com/forever/item/13138-the-silencer/). The required levels on that site are often wrong; the levels here come from Wowhead and the guides below.
+- Weapons by level: Almost Gaming for [paladin](https://www.almostgaming.com/forever/paladin-weapon-upgrades/), [shaman](https://www.almostgaming.com/forever/shaman-weapon-upgrades/), [warrior](https://www.almostgaming.com/forever/warrior-weapon-upgrades/) and [rogue](https://www.almostgaming.com/forever/rogue-weapon-upgrades/); Timesaver for [hunter](https://timesaver.gg/blog/wow-forever-hunter-leveling-weapons) and [rogue](https://timesaver.gg/blog/wow-forever-rogue-leveling-weapons)
+- Wands: [Conquest Capped](https://conquestcapped.com/guides/wow-forever/wand-progression/)
+- Class quest weapons: [BuyBoost](https://buyboost.com/news/wow-forever/forever-quest-weapons) (beta-era list)
+- Shared enchanted white weapon: [WoW Handbook](https://wowhandbook.com/news/wow-forever-alt-leveling-dragonslayer-white-heirlooms/), enchant costs from [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/enchants/leveling/)
+- Riding: [Method](https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options); class training: [Timesaver](https://timesaver.gg/blog/wow-forever-mount-cost-gold-to-save)
+- Profession costs: [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/professions/cost-to-level/), both regions, December 19, 2026
+- Quest: [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/A_Tale_Spun_Around_the_Fire)

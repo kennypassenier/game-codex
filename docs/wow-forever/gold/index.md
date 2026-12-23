@@ -37,5 +37,6 @@ Source: [Blizzard, WoW: Forever hotfixes](https://worldofwarcraft.blizzard.com/e
 | :--- | :--- |
 | [TSM setup](./tsm-setup) | Desktop app, groups, operations and price strings |
 | [Professions plan](./professions-plan) | Which character gets which profession and cooldown |
+| [Alt gear plan](./alt-gear-plan) | What to buy for each alt while leveling, at which level, and what it costs |
 | [Checked methods](./checked-methods) | Tips from others and a scan of every recipe, checked with Forever prices: no good AFK craft right now |
 | [Crafting profits](./crafting-profits) | Per crafter, from which skill each profession makes money on the auction house, and the next goal |

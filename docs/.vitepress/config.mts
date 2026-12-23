@@ -149,6 +149,7 @@ export default withMermaid({
                         { text: 'Overview', link: '/wow-forever/gold/' },
                         { text: 'TSM setup', link: '/wow-forever/gold/tsm-setup' },
                         { text: 'Professions plan', link: '/wow-forever/gold/professions-plan' },
+                        { text: 'Alt gear plan', link: '/wow-forever/gold/alt-gear-plan' },
                         { text: 'Checked methods', link: '/wow-forever/gold/checked-methods' },
                         { text: 'Crafting profits', link: '/wow-forever/gold/crafting-profits' }
                     ]
