@@ -10,7 +10,7 @@ My WoW Forever characters, their professions and their role in the setup. Each a
 | [Shania Gooris](./shania-gooris) | Hunter | 30 | Skinning, Leatherworking (low) | – | Leatherworking |
 | [Laura Tesoro](./laura-tesoro) | Mage | 15 | Skinning, Tailoring (both low) | – | Tailoring |
 | [Flip Kowlier](./flip-kowlier) | Warrior | 20 | Skinning, Mining (becomes Blacksmithing) | – | Blacksmithing |
-| [Keira Quietly](./keira-quietly) | Rogue | 8 | Skinning | – | Subtlety |
+| [Keira Quietly](./keira-quietly) | Rogue | 8 | Skinning | – | Combat (until at least 30) |
 
 Levels as of December 21, 2026; skills as of December 19, 2026. The goal is every class and every profession on the account.
 

@@ -1,13 +1,13 @@
 # Keira Quietly
 
-Rogue, level 8. Subtlety.
+Rogue, level 8. Combat.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Rogue |
-| Spec | Subtlety (chosen December 21, 2026) |
+| Spec | Combat until at least 30 (chosen December 26, 2026) |
 | Level | 8 (December 21, 2026) |
 | Primary professions | Skinning |
 | Keybinds | Account-wide |
@@ -16,19 +16,21 @@ Rogue, level 8. Subtlety.
 
 ## Playbook
 
-[Subtlety Rogue playbook](../playbooks/subtlety-rogue).
+[Combat Rogue playbook](../playbooks/combat-rogue): build, rotation, bars and macros. Weapons to buy: [Alt gear plan](../gold/alt-gear-plan#keira-quietly-rogue-8).
 
-Why Subtlety: Icy Veins has no full Forever build page for Keira's spec choice yet, but its WoW Forever DPS tier list (December 16, 2026, not final) puts all three rogue specs in S. Subtlety has the highest single-target damage and solos elite quests; Combat is the simplest and best at cleave; Assassination is the weakest of the three. No rogue has real AoE.
+Why Combat: my choice for the levels up to at least 30. It is the simplest rogue spec, and Subtlety only comes into its own with Hemorrhage at 30. From then on, [Subtlety](../playbooks/subtlety-rogue) is the alternative.
 
 ## Goals
 
 - [ ] Choose a second primary profession
-- [ ] Level 30: reset talents to the Subtlety build (Hemorrhage)
+- [ ] Level 10: follow the `Combat` build in Naowh
+- [ ] Level 14: make the Open Riposte macro on key 2
+- [ ] Level 30: stay Combat or reset to Subtlety (Hemorrhage)
 - [x] Mouse map, keybinds and macros (December 21, 2026)
 
 ## Macros
 
-The macros exactly as they are in the game (checked December 21, 2026), with their text, are on the [playbook](../playbooks/subtlety-rogue#macros). Where each one sits:
+The macros exactly as they are in the game (checked December 21, 2026), with their text, are on the [playbook](../playbooks/combat-rogue#macros). Where each one sits:
 
 | Macro | Button |
 | :--- | :--- |

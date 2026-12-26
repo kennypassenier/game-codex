@@ -2,6 +2,10 @@
 
 Keira Quietly. Damage over time on one target, built on Rupture, Garrote and the capstone Death Mark. Sources: [Icy Veins – Subtlety Rogue (WoW Forever)](https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-guide), [leveling](https://www.icy-veins.com/wow-forever/subtlety-rogue-leveling), [talents](https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-spec-builds-talents), [rotation](https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-rotation-cooldowns-abilities) and the [DPS tier list](https://www.icy-veins.com/wow-forever/pve-tier-list-dps-specs), read December 21, 2026.
 
+::: info Not in use now
+Keira levels as [Combat](./combat-rogue) until at least 30 (decided December 26, 2026). This page is the option for a talent reset from 30.
+:::
+
 ## Why Subtlety
 
 The WoW Forever DPS tier list (December 16, 2026, marked "not final") puts Subtlety, Assassination and Combat all in S.

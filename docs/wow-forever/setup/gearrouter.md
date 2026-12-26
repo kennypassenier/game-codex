@@ -84,7 +84,7 @@ Where you see it:
 ## Test step 2
 
 1. Type `/reload`.
-2. In `/grt`, **Characters** tab: select each character and press **Spec** until it shows the right one (Courteney Feral DPS, Shania Beast Mastery, Flip Protection, Laura Frost, Keira Subtlety, Spark Enhancement, Grim Affliction, Aura Retribution, Pray Shadow, Stephen and Henry as you like).
+2. In `/grt`, **Characters** tab: select each character and press **Spec** until it shows the right one (Courteney Feral DPS, Shania Beast Mastery, Flip Protection, Laura Frost, Keira Combat, Spark Enhancement, Grim Affliction, Aura Retribution, Pray Shadow, Stephen and Henry as you like).
 3. Hover a green item in your bags: below the normal tooltip you see "GearRouter" and one or more characters.
 4. Open the **Items** tab: every gear item in your bags with its best characters.
 5. Settings: set "Smallest gain that counts" higher; upgrades below it turn grey.

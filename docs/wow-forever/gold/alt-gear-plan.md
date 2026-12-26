@@ -8,18 +8,18 @@ Goal: a clear boost for little gold, not the best item in every slot. Prices are
 
 | Part | All 8 alts together |
 | :--- | :--- |
-| Weapons and wands from the auction house | 96g at the lowest buyouts, 129g at the average listings |
+| Weapons and wands from the auction house | 88g at the lowest buyouts, 109g at the average listings |
 | Bags: four Mageweave Bags each | about 20g |
 | Two shared low-level weapons with Fiery Weapon | about 5g |
 | Green armor at 20, 30 and 40 | about 100g (**my estimate**, not measured) |
-| **Gear in total** | **about 220–255g** |
+| **Gear in total** | **about 215–235g** |
 | Riding at 40, six alts (Grim and Aura get it free) | 600g, or 540g at Honored |
-| **Gear and riding** | **about 820–855g** |
+| **Gear and riding** | **about 815–835g** |
 
 Class training is separate and is the biggest cost: guides report about 206g per character for every rank from 1 to 60. The alts pay part of that themselves from quests and drops.
 
 ::: warning Prices are a snapshot
-Read on December 23, 2026 from saved copies of the price pages. Most are recent, but Mageweave Bag, Lesser and Greater Magic Wand and Gryphonwing Long Bow date from November 29 to December 9. Always look at the Min Buyout in the TSM tooltip before buying.
+Read on December 23, 2026 from saved copies of the price pages. Most are recent, but Mageweave Bag, Lesser and Greater Magic Wand and Gryphonwing Long Bow date from November 29 to December 9. Zealot Blade, Ironpatch Blade and Beazel's Basher were checked again on December 26. Always look at the Min Buyout in the TSM tooltip before buying.
 :::
 
 ## Rules
@@ -71,24 +71,32 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 | Level | Get | DPS | Low | Average |
 | :--- | :--- | :--- | :--- | :--- |
 | 20 | **Diamond Hammer** (+3 Strength, +4 Stamina) | 16.2 | 3g | 4g 36s |
-| 29 | **Zealot Blade** | 22.1 | 4g 99s | 10g 80s |
+| 29 | **Zealot Blade** | 22.1 | 3g 70s | 3g 78s |
 | 37–40 | I'lalai Flayer, quest [A Tale Spun Around the Fire](#the-level-37-40-weapon-quest) | 28.6 | free | |
 | 49 | **Viking Warhammer** (+5 Strength, +11 Stamina) | 35.8 | 4g | 4g 17s |
-| | **Total** | | **11g 99s** | **19g 33s** |
+| | **Total** | | **10g 70s** | **12g 31s** |
 
 ### Keira Quietly: Rogue, 8
 
-| Level | Get | DPS | Low | Average |
-| :--- | :--- | :--- | :--- | :--- |
-| 8 | Shared one-hander with Fiery Weapon | | shared | |
-| 15 | **Ironpatch Blade** (+4 Strength, +2 Stamina) | 13.5 | 5g | 5g 94s |
-| 20 | **Diamond Hammer** | 16.2 | 3g | 4g 36s |
-| 29 | **Zealot Blade** | 22.1 | 4g 99s | 10g 80s |
-| 40 | Vanquisher's Sword, quest in Razorfen Downs | 30.0 | free | |
-| 49 | **Viking Warhammer** | 35.8 | 4g | 4g 17s |
-| | **Total** | | **16g 99s** | **25g 27s** |
+[Combat](../playbooks/combat-rogue) until at least 30: a slow, hard-hitting main hand, and an off hand with good damage.
 
-The old main hand moves to the off hand each time. Keep a cheap dagger for Backstab. Learn Maces at a weapon master before buying a hammer.
+| Level | Main hand | Damage, speed | DPS | Off hand | Low | Average |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 8 | Shared one-hander with Fiery Weapon | | | From 10: Blade of Cunning (class quest) | shared | |
+| 9+ | Hammer of Orgrimmar, quest Hidden Enemies in Ragefire Chasm | 25–47, 2.90 | 12.4 | Shared one-hander | free | |
+| 20 | **Diamond Hammer** (+3 Strength, +4 Stamina) | 28–53, 2.50 | 16.2 | Shared one-hander | 3g | 4g 36s |
+| 29 | **Zealot Blade** | 43–81, 2.80 | 22.1 | Diamond Hammer | 3g 70s | 3g 78s |
+| 30–35 | Zealot Blade | | | Ruby-Adorned Blade, rogue class quest, solo (23.9 DPS) | free | |
+| 37–40 | Vanquisher's Sword, quest in Razorfen Downs (+22 attack power) | 46–86, 2.20 | 30.0 | Ruby-Adorned Blade | free | |
+| 49 | **Viking Warhammer** (+5 Strength, +11 Stamina) | | 35.8 | Vanquisher's Sword | 4g | 4g 17s |
+| | **Total** | | | | **10g 70s** | **12g 31s** |
+
+- **Shared one-hander:** take a slow axe if you can; rogues can use axes without training. It must not be "Main Hand" only, or it cannot move to the off hand.
+- **Ironpatch Blade (15) is off the list.** It now costs 7g and hits no harder than the free Hammer of Orgrimmar (24–46 against 25–47). Only buy it if you skip Ragefire Chasm.
+- **Optional at 24:** Beazel's Basher (18.4 DPS, main hand only), 3g 38s low, 6g 43s average. A small step, five levels before Zealot Blade.
+- **Ruby-Adorned Blade:** the quest The Eye of Bhossca starts with a letter in a capital at 30. First do The Horn of Xelthos (20), and bring 75 Lockpicking. One source lists the quest as level 35.
+- **Weapon skills:** learn Maces (Thunder Bluff) before the hammer, and Swords (Undercity) before Zealot Blade.
+- Keep one cheap dagger in the bags; see the [playbook](../playbooks/combat-rogue#weapons).
 
 ### Grim Burton: Warlock, 1
 
