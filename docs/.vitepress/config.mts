@@ -152,7 +152,8 @@ export default withMermaid({
                         { text: 'Professions plan', link: '/wow-forever/gold/professions-plan' },
                         { text: 'Alt gear plan', link: '/wow-forever/gold/alt-gear-plan' },
                         { text: 'Checked methods', link: '/wow-forever/gold/checked-methods' },
-                        { text: 'Crafting profits', link: '/wow-forever/gold/crafting-profits' }
+                        { text: 'Crafting profits', link: '/wow-forever/gold/crafting-profits' },
+                        { text: 'Profession costs', link: '/wow-forever/gold/profession-costs' }
                     ]
                 }
             ]

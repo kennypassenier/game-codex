@@ -15,6 +15,10 @@ Prices move, and a single odd auction can inflate a market value. Before craftin
 
 Skills on December 21, 2026 (from TSM's saved data): Laura Tailoring 128, Shania Leatherworking 93, Flip Blacksmithing 5 (Mining 18), Pray and Grim no profession trained yet, Courteney Cooking 129.
 
+::: tip Newer numbers
+These tables are from December 21, 2026. Leveling costs, cooldown profits and prices of December 28 are on [Profession costs](./profession-costs).
+:::
+
 ## Tailoring (Laura, 128)
 
 | Skill | Recipe | Source | Profit per craft | Sold per day |
@@ -40,7 +44,7 @@ Skills on December 21, 2026 (from TSM's saved data): Laura Tailoring 128, Shania
 | 300 | Felblood Soul Bag | Unknown | 5g 22s | 11 |
 | 300 | Demonheart Spaulders / Pauldrons of Conviction | Vendor | 145g / 108g (check) | 6 / 2 |
 
-**Next goal for Laura: 230 for Mooncloth.** In older WoW versions Mooncloth has a cooldown (one craft every few days); whether WoW Forever keeps that is not confirmed yet. Until then: Bright Yellow Shirt (one or two at a time), then Crimson Silk Robe and Shadoweave pieces, which sell 10+ a day.
+**Next goal for Laura: 230 for Mooncloth.** Mooncloth has a 95-hour cooldown in WoW Forever and can only be made at a moonwell. Until then: Bright Yellow Shirt (one or two at a time), then Crimson Silk Robe and Shadoweave pieces, which sell 10+ a day.
 
 ## Leatherworking (Shania, 93)
 
@@ -103,7 +107,7 @@ Potions and elixirs do not show a profit at the moment; only the high end does.
 | 275 | Transmute: Essence of Water / Earth | Drop, vendor | 1g 03s–3g 31s | 211–485 |
 | 300 | Flasks of Natural Accuracy, Aggression, Precision, Swiftness | Unknown | 2g 81s–4g 78s | 5–21 |
 
-Transmutes usually have a daily cooldown; on WoW Forever that is not confirmed yet. This is the "profession cooldowns on alts" line of the [gold strategy](./): Pray's real value only starts at 275.
+Arcanite and Legionite have a 47-hour cooldown and share one timer with the essence transmutes. This is the "profession cooldowns on alts" line of the [gold strategy](./): Pray's real value only starts at 275.
 
 ## Enchanting (Grim, not started)
 

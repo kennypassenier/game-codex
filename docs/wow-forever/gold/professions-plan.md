@@ -28,7 +28,7 @@ The crafter per profession is confirmed by the mailing targets in TradeSkillMast
 | Transmute: Arcanite | Alchemy 275 | 47 hours |
 | Transmute: Legionite | Alchemy 275 | 47 hours |
 
-Source: [Kami Labs, from the Forever tooltips](https://kami-labs.fr/en/wow-forever/temps-de-recharge-metiers-wow-forever/). Profit per craft is checked against current EU prices before an alt is built for it.
+Source: [Kami Labs, from the Forever tooltips](https://kami-labs.fr/en/wow-forever/temps-de-recharge-metiers-wow-forever/). Profit per craft, investment and payback at current prices: [Profession costs](./profession-costs).
 
 ## Gaps
 
