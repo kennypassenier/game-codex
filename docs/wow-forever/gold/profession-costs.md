@@ -78,6 +78,19 @@ Rank levels: 10 for skill 150, 20 for 225, 35 for 300. Today Laura is 15, Shania
 
 The time starts once the skill is reached. Money back from selling the crafted items is not counted, so it can go faster.
 
+### The same cooldown on more characters
+
+A cooldown runs per character, so every extra character with the same profession is an extra craft. One Forever player reports 9 Mooncloth, 6 transmutes and 1 Refined Deeprock Salt on characters of level 35 and up, for about 106g a day (figures that player shared, not measured by me). My prices of December 28, 2026, 22:35 UTC give the same: 8g 70s, 4g and 3g 50s per day per character, together about 106g.
+
+| Extra character | Cost from skill 1 | Per day | Earned back in |
+| :--- | ---: | ---: | :--- |
+| Tailoring 230 (Mooncloth) | about 76g with the pattern | about 8g 70s | 9 days |
+| Alchemy 275 (Arcanite) | about 25g with the recipe and the Philosopher's Stone | about 4g | 6–7 days |
+
+- Every one of them needs level 35, and the days only count from the moment the skill is reached.
+- The profession takes one of the two primary slots.
+- Prices are falling, and more sellers push them down further: my auction house had only 31 Mooncloth listed. Add characters one at a time and check the price first.
+
 ### Crafts without a cooldown
 
 Few recipes make a profit at today's prices. Only the ones that sell at least four a day and that I can realistically get:
