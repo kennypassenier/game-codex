@@ -9,7 +9,7 @@ Rogue, level 8. Combat.
 | Class | Rogue |
 | Spec | Combat until at least 30 (chosen December 26, 2026) |
 | Level | 8 (December 21, 2026) |
-| Primary professions | Skinning |
+| Primary professions | Skinning 66, Mining 2 |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 | Macros | SS, Pull, Gouge Sap, Evade, Sprint Mount |
@@ -22,7 +22,7 @@ Why Combat: my choice for the levels up to at least 30. It is the simplest rogue
 
 ## Goals
 
-- [ ] Choose a second primary profession
+- [x] Choose a second primary profession: Mining
 - [ ] Level 10: follow the `Combat` build in Naowh
 - [ ] Level 14: make the Open Riposte macro on key 2
 - [ ] Level 30: stay Combat or reset to Subtlety (Hemorrhage)

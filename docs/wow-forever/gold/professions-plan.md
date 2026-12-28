@@ -6,17 +6,18 @@ Which character gets which profession, and which profession cooldown each one ru
 
 | Character | Professions now | Plan | Role |
 | :--- | :--- | :--- | :--- |
-| Courteney Ox | Skinning 300, Herbalism 73 | Keep both; Herbalism to 300 | Gathers herbs, leather and scarce materials; sells fast |
-| Shania Gooris | Skinning, Leatherworking | Keep | Leatherworking 250: Refined Deeprock Salt cooldown |
-| Laura Tesoro | Skinning, Tailoring | Keep Tailoring; Skinning may make room later | Tailoring 230: Mooncloth cooldown |
-| Flip Kowlier | Skinning, Mining | Skinning, Blacksmithing | Blacksmithing |
-| Keira Quietly | Skinning | Open | Candidate for Mining or Alchemy |
-| Grim Burton (warlock) | – | Skinning, Enchanting (candidate) | Enchanting |
+| Courteney Ox | Skinning 300, Herbalism 85 | Keep both; Herbalism to 300 | Gathers herbs, leather and scarce materials; sells fast |
+| Shania Gooris | Skinning 218, Leatherworking 93 | Keep | Leatherworking 250: Refined Deeprock Salt cooldown |
+| Laura Tesoro | Skinning 96, Tailoring 128 | Keep Tailoring; Skinning may make room later | Tailoring 230: Mooncloth cooldown |
+| Flip Kowlier | Mining 18, Blacksmithing 5 | Keep both | Blacksmithing |
+| Keira Quietly | Skinning 66, Mining 2 | Keep | Gathers |
+| Grim Burton (warlock) | – | Enchanting | Enchanting |
 | Spark Twain (shaman) | – | Engineering | Engineering (completes the six crafting professions for Legacy points) |
 | Henry Hoard (warrior) | – | – | Bank character at the auction house |
-| Other new alts | – | Skinning plus one crafting profession | Alchemy, Mining still open |
+| Pray Romano (priest) | – | Herbalism, Alchemy | Alchemy 275: Arcanite and Legionite transmutes |
+| Aura Dern (paladin) | – | Open | – |
 
-Status: <Badge type="warning" text="Proposal" />
+The crafter per profession is confirmed by the mailing targets in TradeSkillMaster, and the skills were read from its data, on December 28, 2026. A "–" means the character has not learned a profession yet.
 
 ## Profession cooldowns
 
@@ -31,6 +32,5 @@ Source: [Kami Labs, from the Forever tooltips](https://kami-labs.fr/en/wow-forev
 
 ## Gaps
 
-- No character has Alchemy yet. Alchemy turns Courteney's herbs into consumables and has the two transmute cooldowns.
-- Mining leaves with Flip; Blacksmithing then buys ore or gets it from another character.
+- Pray, Grim and Spark still have to learn their profession (crafting from level 5, skill 150 from level 10). Alchemy turns Courteney's herbs into consumables and has the two transmute cooldowns.
 - Artisan (skill 200 to 300) needs character level 35, so Shania and Laura need level 35 for their cooldowns.

@@ -25,7 +25,7 @@ Spark still had the default UI. Done with the [first-login checklist](../setup/a
 ## Goals
 
 - [ ] Pick a RestedXP guide (the guide picker is still open)
-- [ ] Choose professions
+- [ ] Learn Engineering (from level 5)
 - [ ] Level 25: add `/cast Stormstrike` to the Strike macro
 
 ## Macros

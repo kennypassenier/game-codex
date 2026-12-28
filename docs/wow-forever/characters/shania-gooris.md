@@ -8,7 +8,7 @@ Hunter, level 30. Leatherworker.
 | :--- | :--- |
 | Class | Hunter |
 | Level | 30 (December 19, 2026) |
-| Primary professions | Skinning, Leatherworking (low) |
+| Primary professions | Skinning 218, Leatherworking 93 |
 | Keybinds | Character-specific (own `bindings-cache.wtf`) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 

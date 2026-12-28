@@ -2,7 +2,7 @@
 
 A step-by-step plan to earn Legacy points on the account and spend them on every character. The rules themselves are on [Legacy](./legacy). This page says **what to do, in which order, and on which character**.
 
-Facts checked on December 22, 2026 against Wowhead, Icy Veins, Warcraft Tavern, Blizzard's announcement and the Blizzard forums. Reddit could not be read from the research tools, so the community view comes from the Blizzard forums.
+Perks, challenges and point totals were read in the game on December 28, 2026; skill levels come from TradeSkillMaster. The rest was checked in December 2026 against Wowhead, Icy Veins, Warcraft Tavern, Blizzard's announcement and the Blizzard forums. Reddit could not be read from the research tools, so the community view comes from the Blizzard forums.
 
 ## The rules that shape the plan
 
@@ -13,7 +13,7 @@ Facts checked on December 22, 2026 against Wowhead, Icy Veins, Warcraft Tavern, 
 | Spending is **per character** and costs the others nothing | Every character gets its own build |
 | Each perk rank costs 1 point (every planner counts it that way; no source says it in so many words) | The point counts below assume this |
 | A perk deeper in a tree needs points spent higher in that tree first | The buy order below respects this |
-| Respec at your **class trainer**, for gold that rises each time | Players report about 10g, then 20g, then 40g, dropping back slowly. Plan each build once |
+| Respec at your **class trainer**, for gold that rises each time | Players report 10g for the first one, and some 20g and 40g after that; Blizzard has not published it. Plan each build once |
 | Unlearning a profession **keeps** the points it earned | Profession points are never lost |
 
 ::: warning Unconfirmed reports
@@ -22,19 +22,50 @@ Facts checked on December 22, 2026 against Wowhead, Icy Veins, Warcraft Tavern, 
 - **Reagent Economy** on a rogue makes poisons free, and free poisons give no Poison Making skill-ups. Only take it on a rogue once Poison Making is maxed.
 :::
 
+## Where the account stands
+
+**4 points** on December 28, 2026, read in the Legacy window: Druid 25, 45 and 60 (Courteney) and Hunter 25 (Shania). None are spent on Courteney.
+
+| Close to a point | Now | Goal |
+|---|---|---|
+| Laura, Tailoring | 128 | 150 |
+| Shania, Leatherworking | 93 | 150 |
+| Flip, level | 20 | 25 |
+| Courteney, Novice Spelunker | 3 of 6 dungeons | Shadowfang Keep, Ruins of Lordaeron and The Deadmines left |
+| Courteney, Experienced Spelunker | 1 of 10 (Krol'dok Stronghold) | See the [dungeon lists](./legacy#dungeon-lists) |
+| Courteney, Master Spelunker | 3 of 17 (Zul'Farrak, Maraudon, Atal'Hakkar) | See the [dungeon lists](./legacy#dungeon-lists) |
+
+## What to spend now, with 4 points
+
+Each step is the start of that character's final build, so nothing is lost when more points arrive.
+
+| Character | Spend | What you get today |
+|---|---|---|
+| Courteney | Bountiful Harvest 4 | 80% more likely to find Scarce materials |
+| Laura | The Quick and the Dead 2, Gourmand 2 | Little: this is the road to Reagent Economy at 11 points |
+| Shania, Flip, Keira, Spark, Grim, Aura, Pray | Thrill of Adventure 4 | 4% health and mana back per killing blow, outside dungeons |
+
+::: info Untested on hunters and warlocks
+The tooltip of Thrill of Adventure says "each time you deliver the killing blow". Whether a killing blow by a pet counts is not in the sources. Test: let the pet finish an enemy and look for the regeneration.
+:::
+
 ## Phase 1: get the account to 16 points
 
 This is the only number that matters for the perks. Everything above 16 only unlocks the cosmetic rewards at 15, 25, 40 and 55 points (Innkeeper Wiley, Ratchet).
 
-The cheapest points for this account, in order:
+The shortest route, counted from the 4 points of today. Skill 150 needs character level 10 and skill 225 needs level 20 ([training tiers](./professions#training-tiers)), so professions are quicker than levels.
 
-1. **Every alt to level 25.** 1 point per class, 9 classes. Courteney (54) and Shania (30) already have theirs.
-2. **Every crafting profession to 150.** 1 point each, 6 professions. Tailoring (Laura), Leatherworking (Shania), Blacksmithing (Flip), Alchemy (Pray), Enchanting (Grim), Engineering (Spark).
-3. **Courteney to 60.** Level 45 is already done; 60 is 1 more point.
-4. **One final boss per dungeon band**: 15–25, 26–45 and 46–60. Courteney can do all three.
-5. **Explore the whole world map** on one character (Courteney), and the **Lord Valthalak** questline.
-6. **Raids**: Onyxia, all Hyjal Summit bosses, all Barrow Deeps bosses.
-7. Later, for the rewards only: profession 225 and 300, every class to 45 and 60, PvP.
+| Step | Points | Account total |
+|---|---|---|
+| 1. Six crafting professions to 150: Tailoring (Laura), Leatherworking (Shania), Blacksmithing (Flip), Alchemy (Pray), Enchanting (Grim), Engineering (Spark). Pray, Grim and Spark first need level 10 | 6 | 10 |
+| 2. Flip to level 25 | 1 | 11: Laura can take Reagent Economy |
+| 3. Laura to level 25 | 1 | 12 |
+| 4. Courteney: the last three dungeons of Novice Spelunker | 1 | 13 |
+| 5. Tailoring, Leatherworking and Blacksmithing to 225 | 3 | 16 |
+
+Alternatives when a step is too expensive: every other class to level 25 (Keira, Spark, Grim, Aura, Pray; 1 point each), or Onyxia with a raid. What the professions cost is worked out separately; check that before step 5.
+
+Later, for the rewards only: the other two dungeon lists, Explore Azeroth, Lord Valthalak, the raids, profession 300, every class to 45 and 60, PvP.
 
 **Check progress:** press `Y`. The window shows the account's points and each challenge with a tick.
 
@@ -68,7 +99,7 @@ At level 60, respec once to build C or D (see the warning on Talented above).
 | 5 | Luremaster | 2 | 15 | 50% chance at an extra fish with a lure |
 | 6 | Performance Bonus | 1 | 16 | Chance at double Merchant's Favor on supply crate turn-ins |
 
-Sources disagree on Performance Bonus (3 ranks on Icy Veins, 5 on Wowhead); only 1 rank is used here.
+Performance Bonus has 3 ranks in the game (Wowhead's 5 is wrong).
 
 ### Build C: Endgame with reagents
 
@@ -97,12 +128,12 @@ For a character at 60 whose class spells use reagents bought from a vendor. Also
 
 ## Per character
 
-### Courteney Ox: Druid, 54, main
+### Courteney Ox: Druid, 60, main
 
 | Item | Value |
 |---|---|
-| Professions | Skinning 300, Herbalism 81, Fishing 263, Cooking 129, First Aid 58 |
-| Challenges he can earn | Level 60; all three dungeon bands; the three raids; world exploration; Lord Valthalak; PvP |
+| Professions | Skinning 300, Herbalism 85, Fishing 263, Cooking 129, First Aid 58 |
+| Challenges he can earn | The three dungeon lists; the three raids; Explore Azeroth; Lord Valthalak; PvP. Druid 25, 45 and 60 are done |
 | Build | **B: Gatherer** |
 
 Steps:
@@ -110,7 +141,7 @@ Steps:
 1. Press `Y`, open the Professions tree.
 2. Spend points in the build B order as far as the account's points allow.
 3. Every time the account earns a point, log in on Courteney and spend the next step.
-4. Earn his own challenges along the way: finish level 60, kill one final boss in each dungeon band (15–25, 26–45, 46–60), explore every zone, and run Onyxia with a raid.
+4. Earn his own challenges along the way: Shadowfang Keep, Ruins of Lordaeron and The Deadmines first (they finish Novice Spelunker), then Onyxia with a raid.
 
 Alternative: if Courteney becomes your raider and gold comes from the alts, use build C instead (Rebirth and other druid reagents).
 
@@ -120,7 +151,7 @@ Alternative: if Courteney becomes your raider and gold comes from the alts, use 
 
 | Item | Value |
 |---|---|
-| Profession challenges | Tailoring 150, 225, 300 |
+| Profession challenges | Tailoring 150, 225, 300 (now 128) |
 | Build | **C**, from the start (no leveling build, so no respec needed) |
 | Goal | Free teleports from level 20 (Orgrimmar, Undercity) and 30 (Thunder Bluff), free portals from 40 and 50 |
 
@@ -137,7 +168,7 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | Leatherworking 150, 225, 300 |
+| Profession challenges | Leatherworking 150, 225, 300 (now 93) |
 | Build | **A** while leveling (crafter variant if Leatherworking gets the focus), **D** at 60 |
 
 Steps:
@@ -150,7 +181,7 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | Blacksmithing 150, 225, 300 (Mining does not count) |
+| Profession challenges | Blacksmithing 150, 225, 300 (now 5); Mining (18) does not count |
 | Build | **A** while leveling, **D** at 60 |
 
 Steps:
@@ -163,7 +194,7 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | None yet (no crafting profession) |
+| Profession challenges | None (Skinning 66 and Mining 2 do not count) |
 | Build | **A** while leveling, **D** at 60 |
 
 Reagent Economy only once Poison Making is maxed (see the warning above).
@@ -178,7 +209,7 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | Engineering 150, 225, 300 |
+| Profession challenges | Engineering 150, 225, 300 (not learned yet) |
 | Build | **A** while leveling, **C** or **D** at 60 (check the reagent question in game) |
 
 If you take Reagent Economy: the death bug hits shamans hardest, because Reincarnation happens while you are dead. Log out and in after a death.
@@ -193,7 +224,7 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | Enchanting 150, 225, 300 |
+| Profession challenges | Enchanting 150, 225, 300 (not learned yet) |
 | Build | **A** while leveling, **C** or **D** at 60 (check the reagent question in game) |
 
 Steps: as Spark, with Enchanting.
@@ -209,7 +240,7 @@ Steps: as Spark, with Enchanting.
 
 | Item | Value |
 |---|---|
-| Profession challenges | Alchemy 150, 225, 300 (Herbalism does not count) |
+| Profession challenges | Alchemy 150, 225, 300 (not learned yet; Herbalism does not count) |
 | Build | **A** while leveling (crafter variant if Alchemy gets the focus), **C** or **D** at 60 |
 
 ### Henry Hoard and Stephen Coldbert
@@ -219,9 +250,11 @@ Bank character and unused character: nothing to spend. Their level 25 still give
 ## Checklist
 
 - [ ] Account at 16 points (`Y`)
-- [ ] Every alt at level 25
+- [x] Courteney at 60 (December 27, 2026)
 - [ ] All six crafting professions at 150
-- [ ] Courteney: 60, three dungeon bands, exploration, Valthalak
+- [ ] Flip and Laura at level 25
+- [ ] Courteney: Shadowfang Keep, Ruins of Lordaeron, The Deadmines
+- [ ] Tailoring, Leatherworking and Blacksmithing at 225
 - [ ] Every character's build filled in the order above
 - [ ] Laura: Reagent Economy, teleports tested without runes
 

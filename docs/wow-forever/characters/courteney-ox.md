@@ -1,15 +1,15 @@
 # Courteney Ox
 
-Druid, level 53. Main character and the account's main gatherer: Travel Form lets a druid pick herbs and skin without dismounting.
+Druid, level 60. Main character and the account's main gatherer: Travel Form lets a druid pick herbs and skin without dismounting.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Druid |
-| Level | 53 (December 21, 2026) |
-| Primary professions | Skinning 300, Herbalism 73 |
-| Secondary professions | Fishing 257, Cooking 129 |
+| Level | 60 (December 27, 2026) |
+| Primary professions | Skinning 300, Herbalism 85 |
+| Secondary professions | Fishing 263, Cooking 129, First Aid 58 |
 | Keybinds | Account-wide (no character-specific bindings file) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 
@@ -37,7 +37,7 @@ Updated December 21, 2026 after Zul'Farrak, compared with Naowh's stat weights (
 
 ## Goals
 
-- [ ] Level 60
+- [x] Level 60
 - [ ] Herbalism to 300
 - [x] Mouse map, keybinds and macros (December 21, 2026)
 - [ ] Set the `Buff` macro icon to Mark of the Wild (still a question mark in the macro window)

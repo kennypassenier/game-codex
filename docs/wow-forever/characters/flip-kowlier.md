@@ -1,6 +1,6 @@
 # Flip Kowlier
 
-Warrior, level 20. Future blacksmith.
+Warrior, level 20. The account's blacksmith.
 
 ## Overview
 
@@ -8,7 +8,7 @@ Warrior, level 20. Future blacksmith.
 | :--- | :--- |
 | Class | Warrior |
 | Level | 20 (December 21, 2026) |
-| Primary professions | Skinning, Mining (to be replaced by Blacksmithing) |
+| Primary professions | Mining 18, Blacksmithing 5 |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 

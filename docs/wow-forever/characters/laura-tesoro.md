@@ -8,7 +8,7 @@ Mage, level 15. Tailor.
 | :--- | :--- |
 | Class | Mage |
 | Level | 15 (December 19, 2026) |
-| Primary professions | Skinning, Tailoring (both low) |
+| Primary professions | Skinning 96, Tailoring 128 |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 | Macros | Bolt, Poly, Curse Mount, plus the shared `Wand` |
