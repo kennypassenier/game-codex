@@ -55,15 +55,18 @@ This is the only number that matters for the perks. Everything above 16 only unl
 
 The shortest route, counted from the 4 points of today. Skill 150 needs character level 10 and skill 225 needs level 20 ([training tiers](./professions#training-tiers)), so professions are quicker than levels.
 
-| Step | Points | Account total |
-|---|---|---|
-| 1. Six crafting professions to 150: Tailoring (Laura), Leatherworking (Shania), Blacksmithing (Flip), Alchemy (Pray), Enchanting (Grim), Engineering (Spark). Pray, Grim and Spark first need level 10 | 6 | 10 |
-| 2. Flip to level 25 | 1 | 11: Laura can take Reagent Economy |
-| 3. Laura to level 25 | 1 | 12 |
-| 4. Courteney: the last three dungeons of Novice Spelunker | 1 | 13 |
-| 5. Tailoring, Leatherworking and Blacksmithing to 225 | 3 | 16 |
+| Step | Points | Account total | Gold |
+|---|---|---|---|
+| 1. Six crafting professions to 150: Tailoring (Laura), Leatherworking (Shania), Blacksmithing (Flip), Alchemy (Pray), Enchanting (Grim), Engineering (Spark). Pray, Grim and Spark first need level 10 | 6 | 10 | about 35g |
+| 2. Flip to level 25 | 1 | 11: Laura can take Reagent Economy | – |
+| 3. Laura to level 25 | 1 | 12 | – |
+| 4. Courteney: the last three dungeons of Novice Spelunker | 1 | 13 | – |
+| 5. Alchemy (Pray) to 225, once Pray is level 20 | 1 | 14 | about 4g |
+| 6. Leatherworking and Tailoring to 225 | 2 | 16 | about 33g and 51g |
 
-Alternatives when a step is too expensive: every other class to level 25 (Keira, Spark, Grim, Aura, Pray; 1 point each), or Onyxia with a raid. What the professions cost is worked out separately; check that before step 5.
+Step 6 is not wasted gold: it is on the way to the Mooncloth and Refined Deeprock Salt cooldowns. Cheaper points instead of step 6: Enchanting and Engineering to 225 (about 8g and 12g, at level 20), every other class to level 25 (Keira, Spark, Grim, Aura, Pray; 1 point each, no gold), or Onyxia with a raid. Leave Blacksmithing at 150 for now: 225 costs another 50g and it has no cooldown that earns it back.
+
+Prices of December 28, 2026, from [Profession costs](./gold/profession-costs). Each amount covers only that step.
 
 Later, for the rewards only: the other two dungeon lists, Explore Azeroth, Lord Valthalak, the raids, profession 300, every class to 45 and 60, PvP.
 
@@ -254,7 +257,7 @@ Bank character and unused character: nothing to spend. Their level 25 still give
 - [ ] All six crafting professions at 150
 - [ ] Flip and Laura at level 25
 - [ ] Courteney: Shadowfang Keep, Ruins of Lordaeron, The Deadmines
-- [ ] Tailoring, Leatherworking and Blacksmithing at 225
+- [ ] Alchemy, Leatherworking and Tailoring at 225
 - [ ] Every character's build filled in the order above
 - [ ] Laura: Reagent Economy, teleports tested without runes
 
