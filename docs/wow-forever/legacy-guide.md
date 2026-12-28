@@ -24,12 +24,12 @@ Perks, challenges and point totals were read in the game on December 28, 2026; s
 
 ## Where the account stands
 
-**4 points** on December 28, 2026, read in the Legacy window: Druid 25, 45 and 60 (Courteney) and Hunter 25 (Shania). None are spent on Courteney.
+**7 points** on the evening of December 28, 2026. Read in the Legacy window earlier that day: Druid 25, 45 and 60 (Courteney) and Hunter 25 (Shania). Added since, one point each for skill 150: Tailoring (Laura), Leatherworking (Shania) and Blacksmithing (Flip). None are spent on Courteney.
 
 | Close to a point | Now | Goal |
 |---|---|---|
-| Laura, Tailoring | 128 | 150 |
-| Shania, Leatherworking | 93 | 150 |
+| Shania, Leatherworking | 150 | 225 (level is high enough) |
+| Flip, Blacksmithing | 150 | 225 (level is high enough, but expensive) |
 | Flip, level | 20 | 25 |
 | Courteney, Novice Spelunker | 3 of 6 dungeons | Shadowfang Keep, Ruins of Lordaeron and The Deadmines left |
 | Courteney, Experienced Spelunker | 1 of 10 (Krol'dok Stronghold) | See the [dungeon lists](./legacy#dungeon-lists) |
@@ -53,7 +53,7 @@ The tooltip of Thrill of Adventure says "each time you deliver the killing blow"
 
 This is the only number that matters for the perks. Everything above 16 only unlocks the cosmetic rewards at 15, 25, 40 and 55 points (Innkeeper Wiley, Ratchet).
 
-The shortest route, counted from the 4 points of today. Skill 150 needs character level 10 and skill 225 needs level 20 ([training tiers](./professions#training-tiers)), so professions are quicker than levels.
+The shortest route, counted from 4 points (step 1 is half done: Laura, Shania and Flip are at 150). Skill 150 needs character level 10 and skill 225 needs level 20 ([training tiers](./professions#training-tiers)), so professions are quicker than levels.
 
 | Step | Points | Account total | Gold |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Alternative: if Courteney becomes your raider and gold comes from the alts, use 
 
 | Item | Value |
 |---|---|
-| Profession challenges | Tailoring 150, 225, 300 (now 128) |
+| Profession challenges | Tailoring 150 (done), 225, 300 (now 150) |
 | Build | **C**, from the start (no leveling build, so no respec needed) |
 | Goal | Free teleports from level 20 (Orgrimmar, Undercity) and 30 (Thunder Bluff), free portals from 40 and 50 |
 
@@ -163,7 +163,7 @@ Steps:
 1. Press `Y`, open the Resourcefulness tree.
 2. Spend points in the build C order. Reagent Economy needs 11 points on the account.
 3. At level 20, learn Teleport: Orgrimmar and Undercity at the mage trainer.
-4. Level Tailoring to 150 for its Legacy point.
+4. At level 20, level Tailoring to 225 for the next Legacy point.
 
 **Test:** with Reagent Economy learned and no Rune of Teleportation in the bags, cast Teleport: Orgrimmar. It should cast. If it asks for a rune after a death, log out and in (known bug).
 
@@ -171,26 +171,26 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | Leatherworking 150, 225, 300 (now 93) |
+| Profession challenges | Leatherworking 150 (done), 225, 300 (now 150) |
 | Build | **A** while leveling (crafter variant if Leatherworking gets the focus), **D** at 60 |
 
 Steps:
 
 1. Press `Y`, open the Adventure tree, spend in the build A order.
-2. Level 45 gives the next class point; Leatherworking 150 gives a profession point.
+2. Level 45 gives the next class point; Leatherworking 225 gives the next profession point.
 3. At 60: respec at the hunter trainer to build D.
 
 ### Flip Kowlier: Warrior, 20, Mining and Blacksmithing
 
 | Item | Value |
 |---|---|
-| Profession challenges | Blacksmithing 150, 225, 300 (now 5); Mining (18) does not count |
+| Profession challenges | Blacksmithing 150 (done), 225, 300 (now 150); Mining (18) does not count |
 | Build | **A** while leveling, **D** at 60 |
 
 Steps:
 
 1. Spend in the build A order.
-2. Level 25 gives a class point; Blacksmithing 150 gives a profession point.
+2. Level 25 gives a class point.
 3. At 60: respec at the warrior trainer to build D.
 
 ### Keira Quietly: Rogue, 8
