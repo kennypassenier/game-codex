@@ -53,7 +53,7 @@ Each weapon type has its own skill. You have to learn a weapon type before you c
 | Edit Mode | Move and resize UI elements without addons |
 | Mouseover casting | Cast on the unit under your cursor |
 | Library books | Collect and turn in books for quests and rewards |
-| Chronoboon Displacer | World buff item; works in the open world and dungeons, world buffs are removed inside raids |
+| Chronoboon Displacer | Stores world buffs; reported as not sold by anyone yet (December 2026). World buffs work in the open world and dungeons and are removed inside raids; see [World buffs for alts](./gold/alt-gear-plan#world-buffs-for-alts) |
 
 ## References
 

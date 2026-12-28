@@ -13,6 +13,7 @@ Goal: a clear boost for little gold, not the best item in every slot. Prices are
 | Two shared low-level weapons with Fiery Weapon | about 5g |
 | Green armor at 20, 30 and 40 | about 100g (**my estimate**, not measured) |
 | **Gear in total** | **about 215–235g** |
+| Optional: one shared [caster staff with +65 spell power](#shared-caster-staff-65-spell-power) | about 120–140g, plus the enchanter's fee |
 | Riding at 40, six alts (Grim and Aura get it free) | 600g, or 540g at Honored |
 | **Gear and riding** | **about 815–835g** |
 
@@ -32,9 +33,62 @@ Read on December 23, 2026 from saved copies of the price pages. Most are recent,
 
 ## Before starting: free or shared
 
-- **Log every alt out in an inn or capital now.** While Courteney levels, they collect rested XP: 5% of a level per 8 hours, up to 150% of a level. See [Experience](../experience#rested-xp).
+- **Log every alt out in a capital now**, such as Orgrimmar. While Courteney levels, they collect rested XP: 5% of a level per 8 hours, up to 150% of a level (see [Experience](../experience#rested-xp)). They are also ready for [world buffs](#world-buffs-for-alts).
 - **One shared starter weapon.** A plain white weapon without "Binds when equipped" stays unbound after enchanting, so the alts can mail it to each other. Make one one-hander (Keira) and one two-handed axe or mace (Aura, Spark) with **Fiery Weapon**, about 40 fire damage per proc. Materials about 2g 54s each, plus a tip for the enchanter (skill 265). Two guides report no minimum level; test it with one weapon first.
 - **Four Mageweave Bags** (12 slots, 60s each) per alt.
+
+### Shared caster staff: +65 spell power
+
+**Optional, and the best large purchase for Laura, Grim and Pray.** Enchant 2H Weapon - Spellblasting gives +65 spell power and fits on a plain white staff that needs level 1. Low-level gear has almost no spell power, so every spell hits much harder. One guide saw a level 10 warlock hit for 85–90 with rank 1 Shadow Bolt. Its author expects it to last until about level 40.
+
+| Material | Amount | Low | Average |
+| :--- | :--- | :--- | :--- |
+| Nexus Crystal | 3 | 110g 67s | 122g 79s |
+| Illusion Dust | 24 | 4g 17s | 14g 48s |
+| Purple Lotus | 6 | 21s | 53s |
+| Blood of Heroes | 1 | in the fee | in the fee |
+| **Total** | | **115g 5s** | **137g 80s** |
+
+My auction house, December 28, 2026. Blood of Heroes binds on pickup, so the enchanter must bring their own; expect to pay for that on top.
+
+How to do it:
+
+1. **Test the trick cheaply first**, with the Fiery Weapon one-hander above: enchant it, mail it, and check that a low-level alt can equip it.
+2. Get a **Short Staff, Bent Staff, Crooked Staff or Acolyte Staff**. The tooltip must not say "Binds when equipped" or "Soulbound". A starting Quarterstaff binds, so it does not work.
+3. Find an enchanter with Spellblasting. Put the staff in the trade window slot **"Will not be traded"**, so it stays yours and unbound.
+4. Mail it to the caster I play. When that one outgrows it, mail it to the next.
+
+Worth knowing:
+
+- **It pays off when at least two of the three use it**, one after the other. For one character it is a lot of gold.
+- **It does nothing for the wand.** Wand damage does not grow with spell power, so the wands below stay on the list.
+- **Keep spell ranks up to date.** Ranks far below the character's level get less from spell power.
+- **Paladins cannot use staves.** Aura and Spark fight with weapon damage, so Fiery Weapon stays the better buy for them.
+
+**Crusader is not worth it for the melee alts.** Materials cost about 23–28g on my auction house. My estimate: about one proc per minute (100 Strength for 15 seconds) averages under 4 extra damage per second plus a small heal. Fiery Weapon does the job for about 2g 54s.
+
+## World buffs for alts
+
+Free, frequent on my server, and at low level stronger than any weapon in this plan. They work in the open world and in dungeons, not in raids. Since December 9 the two city buffs land in **every capital**, no longer in Durotar or The Barrens. No source mentions a minimum level.
+
+| Buff | Gives | Lasts |
+| :--- | :--- | :--- |
+| **Rallying Cry of the Dragonslayer** (Onyxia's head) | +140 attack power, +80 spell power, +10% crit | 2 hours |
+| **Warchief's Blessing** (Rend's head) | +300 health, +15% attack and casting speed, 10 mana per 5 seconds | 1 hour |
+| Songflower Serenade (Felwood) | +5% crit, +15 to all stats | 1 hour |
+| Sayge's Dark Fortune of Damage (Darkmoon Faire; answer 1, then 1) | +10% damage | 2 hours |
+
+In numbers: 140 attack power is about 10 extra weapon damage per second, close to the whole Hammer of Orgrimmar (12.4). For a caster the buff plus the staff is +145 spell power.
+
+How to use them:
+
+1. Park every alt in a capital.
+2. When a head is about to be turned in, log in on the alt I want to play, take the buff, then play or log out.
+3. **Level right away with it, and do not die.** Warchief's Blessing is always lost on death, and one guide says the same of Rallying Cry.
+4. The timer should stand still while logged out (one guide from before launch says so). Test: note the time left, log out for ten minutes, and look again.
+5. Fly or take the zeppelin to the leveling area. Since November 23, changing areas no longer removes the buffs.
+
+Chronoboon Displacer, which stores world buffs, is in the game files, but according to Foreverbase nobody sells it yet. The addon [Forever Alt Assist](https://www.curseforge.com/wow/addons/forever-alt-assist) shows which alt has which buff and warns when one lands; it is new and small (149 downloads), and I have not tried it.
 
 ## Per character
 
@@ -62,7 +116,7 @@ Frost lives from spells, so the wand matters less for her.
 | 45 | **Wand of Allistarj** | 48.4 | 3g 20s | 5g 26s |
 | | **Total** | | **3g 56s** | **5g 62s** |
 
-Skip Staff of Jordan (35, +60 spell damage): 176g. It is a real boost, but it costs more than the weapons of all eight alts together.
+Skip Staff of Jordan (35, +60 spell damage): 176g. The [shared caster staff](#shared-caster-staff-65-spell-power) gives +65 from level 1, costs less and can be passed on.
 
 ### Flip Kowlier: Warrior, 20
 
@@ -181,6 +235,8 @@ Per alt, without class training and with the armor estimate:
 
 ## References
 
+- Caster staff: [Half-Baked Warcraft](https://halfbakedwarcraft.com/news/wow-forever-spellblasting-white-staff-heirloom/), [Destructoid](https://www.destructoid.com/how-to-get-the-spellblasting-enchant-in-wow-forever-and-is-it-worth-200-gold/), [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/enchants/2h-weapon-spellblasting/); spell power and wands: [WoF Forever](https://wofwforever.com/en/guides/wow-forever-spell-power-scaling/); Crusader: [Destructoid](https://www.destructoid.com/how-to-get-the-crusader-enchant-in-wow-forever-and-is-it-worth-it-for-400g/)
+- World buffs: [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/buffs/world-buffs/), [Foreverbase](https://foreverbase.org/en/raids/world-buffs/), [Wowhead](https://www.wowhead.com/forever/news/rallying-cry-of-the-dragonslayer-world-buff-is-fantastic-for-leveling-in-forever-384221), [Blizzard hotfixes](https://worldofwarcraft.blizzard.com/en-us/news/24315281/); timer while logged out: [Worst Guides Ever](https://worstguidesever.com/wow-forever-rallying-cry-dragonslayer/) (September 17)
 - Prices: [wowauctionhouse.com](https://wowauctionhouse.com/forever/), for example [Viscous Hammer](https://wowauctionhouse.com/forever/item/13045-viscous-hammer/), [Blanchard's Stout](https://wowauctionhouse.com/forever/item/13046-blanchards-stout/) and [The Silencer](https://wowauctionhouse.com/forever/item/13138-the-silencer/). The required levels on that site are often wrong; the levels here come from Wowhead and the guides below.
 - Weapons by level: Almost Gaming for [paladin](https://www.almostgaming.com/forever/paladin-weapon-upgrades/), [shaman](https://www.almostgaming.com/forever/shaman-weapon-upgrades/), [warrior](https://www.almostgaming.com/forever/warrior-weapon-upgrades/) and [rogue](https://www.almostgaming.com/forever/rogue-weapon-upgrades/); Timesaver for [hunter](https://timesaver.gg/blog/wow-forever-hunter-leveling-weapons) and [rogue](https://timesaver.gg/blog/wow-forever-rogue-leveling-weapons)
 - Wands: [Conquest Capped](https://conquestcapped.com/guides/wow-forever/wand-progression/)
