@@ -137,6 +137,7 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 | Level | Main hand | Damage, speed | DPS | Off hand | Low | Average |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 8 | Shared one-hander with Fiery Weapon | | | From 10: Blade of Cunning (class quest) | shared | |
+| 9 | Enamelled Broadsword (bought December 29, 2026) | 12–23, 2.40 | 7.3 | – | 69s | |
 | 9+ | Hammer of Orgrimmar, quest Hidden Enemies in Ragefire Chasm | 25–47, 2.90 | 12.4 | Shared one-hander | free | |
 | 20 | **Diamond Hammer** (+3 Strength, +4 Stamina) | 28–53, 2.50 | 16.2 | Shared one-hander | 3g | 4g 36s |
 | 29 | **Zealot Blade** | 43–81, 2.80 | 22.1 | Diamond Hammer | 3g 70s | 3g 78s |
@@ -145,6 +146,7 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 | 49 | **Viking Warhammer** (+5 Strength, +11 Stamina) | | 35.8 | Vanquisher's Sword | 4g | 4g 17s |
 | | **Total** | | | | **10g 70s** | **12g 31s** |
 
+- **Bought for level 9–10 (December 29, 2026, 1g 96s with the sword):** Pioneer Tunic of the Wolf, Grizzly Pants of the Falcon, Light Leather Bracers, and from 10 Lupine Cord of Power, Ceremonial Leather Gloves, Embossed Leather Boots and Mystic's Cape.
 - **Shared one-hander:** take a slow axe if you can; rogues can use axes without training. It must not be "Main Hand" only, or it cannot move to the off hand.
 - **Ironpatch Blade (15) is off the list.** It now costs 7g and hits no harder than the free Hammer of Orgrimmar (24–46 against 25–47). Only buy it if you skip Ragefire Chasm.
 - **Optional at 24:** Beazel's Basher (18.4 DPS, main hand only), 3g 38s low, 6g 43s average. A small step, five levels before Zealot Blade.
