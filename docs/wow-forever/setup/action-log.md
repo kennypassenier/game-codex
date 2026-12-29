@@ -220,3 +220,7 @@ The Edit Mode layout only sticks when picked in the Edit Mode window's dropdown:
 ### Undo
 
 Close WoW and copy the backup's `WTF` folder back over `_forever_\WTF`.
+
+## December 29, 2026
+
+Keira (in game): bars, keys and macros compared with the [Combat Rogue](../playbooks/combat-rogue) page, nothing on the bars had to change. Added the character macro Open Riposte, not on a bar yet. Undo: delete it in the macro window.

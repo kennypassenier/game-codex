@@ -47,7 +47,7 @@ Stats, per Icy Veins: weapon damage first, then hit and expertise, Agility, crit
 
 ## Bars
 
-Nothing has to change before Garrote (14) or your first non-dagger main hand. The later changes are **suggestions**; they are not in the game yet.
+Nothing has to change before Garrote (14) or your first non-dagger main hand. The bars in the game were checked against this page on December 29, 2026 (level 8) and match. The later changes are **suggestions**; they are not on the bars yet.
 
 ### Bar 1 (keys 1–6, 7–9 clicked) – the same in and out of Stealth
 
@@ -104,7 +104,7 @@ Combat keeps working after 30: Blade Flurry is the only real cleave a rogue has.
 
 ## Macros
 
-These five are in the game (December 21, 2026) and work for Combat unchanged.
+These five are in the game (checked again December 29, 2026) and work for Combat unchanged.
 
 ```lua
 -- SS (key 1, also in Stealth)
@@ -167,7 +167,7 @@ These five are in the game (December 21, 2026) and work for Combat unchanged.
 
 ### New macro: Open Riposte
 
-**Suggestion, not in the game yet and not tested.** For key 2, on the normal bar and the Stealth bar, once Garrote is trained (14).
+**In Keira's macro list since December 29, 2026, not on a bar yet and not tested.** Drag it to key 2, on the normal bar and the Stealth bar, once Garrote is trained (14). Until then key 2 stays Backstab.
 
 ```lua
 -- Open Riposte (key 2)
