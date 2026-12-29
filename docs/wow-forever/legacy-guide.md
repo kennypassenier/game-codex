@@ -36,13 +36,12 @@ Perks, challenges and point totals were read in the game on December 28, 2026; s
 
 ## What to spend now, with 8 points
 
-Every pick is part of that character's build below, so nothing has to be reset when more points arrive.
+Every pick is part of that character's build below, so nothing has to be reset when more points arrive. Each alt resets once, when it stops leveling.
 
 | Character | Spend | Why | Why not the rest |
 |---|---|---|---|
 | Courteney | Bountiful Harvest 5, Bartering 2, Luremaster 1 | The shortest road to Dedicated Study at 11 points, using only perks that keep their value at 300 | Working Overtime does nothing once a skill is 300, and until then it saves only 3 to 7 gold on Cooking and First Aid. Adventure is mostly for leveling. Resourcefulness suits a raider |
-| Laura | The Quick and the Dead 2, Gourmand 3, Reinforce 3 | The road to Reagent Economy: Reinforce 5 at 10 points, then the perk at 11. It works for as long as Laura exists | Up to Tailoring 230 (Mooncloth) Working Overtime saves about 5 gold, less than a reset. For Tailoring 300 it does pay: see Laura's chapter |
-| Shania, Spark, Grim, Aura, Pray | Thrill of Adventure 5, Well Rested 3 | They use mana, so they gain twice from Thrill: 5% health and mana per killing blow | Working Overtime saves less than the reset costs: a craft to 150 is only 2 to 6 gold |
+| Laura, Shania, Spark, Grim, Aura, Pray | Thrill of Adventure 5, Well Rested 3 | They use mana, so they gain twice from Thrill: 5% health and mana per killing blow | Working Overtime saves less than the reset costs: a craft to 150 is only 2 to 6 gold |
 | Flip, Keira | Well Rested 5, Talented 3 | No mana, so Thrill only does half its work. Three extra talent points help in every fight | As above. If Thrill already has points: finish Thrill 5, then Well Rested. The build ends the same at 15 points |
 
 Thrill first or Talented first is my own judgement; [Method](https://www.method.gg/wow-forever/the-best-way-to-spend-your-legacy-points-in-wow-forever-best-legacy-talent-builds) calls the two hard to compare.
@@ -61,7 +60,7 @@ The shortest route from 8 points. Skill 150 needs character level 10 and skill 2
 |---|---|---|---|
 | 1. Flip to level 25 | 1 | 9 | – |
 | 2. Laura to level 25 | 1 | 10 | – |
-| 3. Courteney: the last three dungeons of Novice Spelunker | 1 | 11: Laura can take Reagent Economy | – |
+| 3. Courteney: the last three dungeons of Novice Spelunker | 1 | 11: enough for Reagent Economy | – |
 | 4. Alchemy (Pray), Enchanting (Grim) and Engineering (Spark) to 150, from level 10 | 3 | 14 | about 2g, 4g and 6g |
 | 5. Alchemy (Pray) to 225, from level 20 | 1 | 15 | about 4g |
 | 6. Tailoring (Laura) to 225, from level 20 | 1 | 16 | about 51g |
@@ -132,7 +131,7 @@ What 5 ranks save on materials, calculated with the routes and prices of [Profes
 
 ### Build C: Endgame with reagents
 
-For a character at 60 whose class spells use reagents bought from a vendor. Also Laura's build from the start, for the portals.
+For a character at 60 whose class spells use reagents bought from a vendor. Also Laura's build as soon as leveling stops, from level 35 at the earliest, for the portals.
 
 | Step | Perk | Ranks | Total | Why |
 |---|---|---|---|---|
@@ -181,17 +180,19 @@ Alternative: if Courteney becomes your raider and gold comes from the alts, use 
 | Item | Value |
 |---|---|
 | Profession challenges | Tailoring 150 (done), 225, 300 (now 150) |
-| Build | **C**, from the start (no leveling build, so no respec needed) |
-| Goal | Free teleports from level 20 (Orgrimmar, Undercity) and 30 (Thunder Bluff), free portals from 40 and 50 |
+| Build | **A** until level 35 to 40, then **C** |
+| Goal | Level 35 for Mooncloth (Tailoring 230). Then free teleports from level 20 (Orgrimmar, Undercity) and 30 (Thunder Bluff), free portals from 40 and 50 |
 
 Steps:
 
-1. Press `Y`, open the Resourcefulness tree.
-2. Spend points in the build C order. Reagent Economy needs 11 points on the account.
-3. At level 20, learn Teleport: Orgrimmar and Undercity at the mage trainer.
-4. At level 20, level Tailoring to 225 for the next Legacy point.
+1. Press `Y`, open the Adventure tree, spend in the build A order.
+2. At level 20, learn Teleport: Orgrimmar and Undercity at the mage trainer, and level Tailoring to 225 for the next Legacy point. Until the reset, a teleport costs a rune of about 10 silver.
+3. At level 35, learn Artisan Tailoring and go to 230 for Mooncloth.
+4. When Laura stops leveling: reset at the mage trainer to build C.
 
-**Long term:** Laura keeps build C. Reagent Economy (11 points) and Dedicated Study (11 points) do not fit together in 16. Dedicated Study would first need Tailoring 300, about 390 gold beyond 225, while Mooncloth already starts at 230.
+**Why not build C from the start:** it only pays off at 11 points and adds nothing to leveling. The reset it would save costs about 10 gold, little more than one day of Mooncloth (8.7 gold). Points already spent in build C can stay there: an extra reset is not worth it.
+
+**Long term:** Laura ends in build C. Reagent Economy (11 points) and Dedicated Study (11 points) do not fit together in 16. Dedicated Study would first need Tailoring 300, about 390 gold beyond 225, while Mooncloth already starts at 230.
 
 **If Tailoring goes to 300 anyway** (from level 35): buy all materials first, reset to Working Overtime 5, craft everything in one go, and reset back to build C. Two resets cost about 20 to 30 gold; the perk saves about 47 to 124 gold.
 
