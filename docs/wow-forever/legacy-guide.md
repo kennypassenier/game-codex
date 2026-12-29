@@ -40,8 +40,8 @@ Every pick is part of that character's build below, so nothing has to be reset w
 
 | Character | Spend | Why | Why not the rest |
 |---|---|---|---|
-| Courteney | Bountiful Harvest 5, Working Overtime 3 | Twice the chance of Scarce materials, and faster Herbalism, Cooking and First Aid. All of them must reach 300 for the daily essences of Dedicated Study | Adventure is mostly for leveling. Resourcefulness suits a raider, not a gatherer |
-| Laura | The Quick and the Dead 2, Gourmand 3, Reinforce 3 | The road to Reagent Economy: Reinforce 5 at 10 points, then the perk at 11 | Leveling perks first would cost a reset of about 10 gold later |
+| Courteney | Bountiful Harvest 5, Bartering 2, Luremaster 1 | The shortest road to Dedicated Study at 11 points, using only perks that keep their value at 300 | Working Overtime does nothing once a skill is 300, and until then it saves only 3 to 7 gold on Cooking and First Aid. Adventure is mostly for leveling. Resourcefulness suits a raider |
+| Laura | The Quick and the Dead 2, Gourmand 3, Reinforce 3 | The road to Reagent Economy: Reinforce 5 at 10 points, then the perk at 11. It works for as long as Laura exists | Up to Tailoring 230 (Mooncloth) Working Overtime saves about 5 gold, less than a reset. For Tailoring 300 it does pay: see Laura's chapter |
 | Shania, Spark, Grim, Aura, Pray | Thrill of Adventure 5, Well Rested 3 | They use mana, so they gain twice from Thrill: 5% health and mana per killing blow | Working Overtime saves less than the reset costs: a craft to 150 is only 2 to 6 gold |
 | Flip, Keira | Well Rested 5, Talented 3 | No mana, so Thrill only does half its work. Three extra talent points help in every fight | As above. If Thrill already has points: finish Thrill 5, then Well Rested. The build ends the same at 15 points |
 
@@ -93,20 +93,42 @@ For a class without mana (Flip, Keira), buy steps 2 and 3 before step 1.
 
 At level 60, respec once to build C or D (see the warning on Talented above).
 
-**Crafter variant:** if this character levels its profession hard before 60, swap Talented for **Working Overtime 5** (+20% skill-up chance, fewer wasted materials).
 
-### Build B: Gatherer (Courteney)
+### Build B: Gatherer and daily essences (Courteney, later Keira and Pray)
 
 | Step | Perk | Ranks | Total | Why |
 |---|---|---|---|---|
-| 1 | Bountiful Harvest | 5 | 5 | Double Scarce materials from Skinning and Herbalism: direct gold |
-| 2 | Working Overtime | 5 | 10 | Faster Herbalism, Cooking, First Aid and Fishing |
-| 3 | Bartering | 2 | 12 | 10% cheaper vendor purchases |
-| 4 | Dedicated Study | 1 | 13 | Daily +1 to the lowest tradeskill; once two primaries and all three secondaries are at 300, it gives 2–4 Elemental Essences a day |
-| 5 | Luremaster | 2 | 15 | 50% chance at an extra fish with a lure |
-| 6 | Performance Bonus | 1 | 16 | Chance at double Merchant's Favor on supply crate turn-ins |
+| 1 | Bountiful Harvest | 5 | 5 | Double chance of Scarce materials. Opens the rest of the tree |
+| 2 | Bartering | 2 | 7 | 10% cheaper vendor purchases. Needed for Dedicated Study |
+| 3 | Luremaster | 2 | 9 | 50% chance of an extra fish with a lure |
+| 4 | Master Chef | 1 | 10 | 10% chance of an extra dish |
+| 5 | Dedicated Study | 1 | 11 | Daily +1 to the lowest tradeskill; with all five skills at 300, 2 to 4 of a random Elemental Essence a day |
+| 6 | Master Chef | 4 | 15 | 50% chance of an extra dish: free extra food from fish and meat I gather myself |
+| 7 | Performance Bonus | 1 | 16 | Chance at double Merchant's Favor on supply crate turn-ins |
 
-Performance Bonus has 3 ranks in the game (Wowhead's 5 is wrong).
+**What the perks are worth** (prices of December 29, 2026, after the auction house cut):
+
+| Perk | Value |
+|---|---|
+| Dedicated Study | About 3.4 to 4.8 gold a day, 100 to 145 gold a month. The range is there because no source confirms which essences can come out: only Water, Earth, Air and Fire, or also Living Essence and Undeath |
+| Bountiful Harvest | Only worth something on scaled beasts from level 45 (scorpids, turtles, dragonkin). [About 2% of them](https://metabot.gg/en/wow-forever/items/pristine-scale) give a Pristine Scale of 1.5 gold; doubled, that is about 3 silver extra per skin. Pristine Leather and Hide sell for 2 to 3 silver |
+| Working Overtime | Only while a skill is below 300, see the table below |
+
+Dedicated Study needs both primaries **and** Cooking, Fishing and First Aid at 300, so it fits characters whose two professions are cheap to finish: Courteney (Skinning, Herbalism), Keira (Skinning, Mining) and Pray (Herbalism, Alchemy, about 25 gold). The others would first need hundreds of gold for their craft.
+
+### When Working Overtime pays
+
+What 5 ranks save on materials, calculated with the routes and prices of [Profession costs](./gold/profession-costs). The tooltip does not say whether 20% is added to the chance or multiplies it, so there are two numbers. A reset costs about 10 gold.
+
+| Craft | Saved | Worth a reset? |
+|---|---|---|
+| Tailoring 150–225 | 4–5g | No |
+| Tailoring 225–300 | 47–124g | **Yes** |
+| Blacksmithing 225–300 | 15–27g | Hardly |
+| Leatherworking 225–300 | 9–13g | No |
+| Enchanting 150–300 | 6–15g | No |
+| Engineering 150–300 | 5–10g | No |
+| Alchemy 1–300 | 1–3g | No |
 
 ### Build C: Endgame with reagents
 
@@ -169,6 +191,10 @@ Steps:
 3. At level 20, learn Teleport: Orgrimmar and Undercity at the mage trainer.
 4. At level 20, level Tailoring to 225 for the next Legacy point.
 
+**Long term:** Laura keeps build C. Reagent Economy (11 points) and Dedicated Study (11 points) do not fit together in 16. Dedicated Study would first need Tailoring 300, about 390 gold beyond 225, while Mooncloth already starts at 230.
+
+**If Tailoring goes to 300 anyway** (from level 35): buy all materials first, reset to Working Overtime 5, craft everything in one go, and reset back to build C. Two resets cost about 20 to 30 gold; the perk saves about 47 to 124 gold.
+
 **Test:** with Reagent Economy learned and no Rune of Teleportation in the bags, cast Teleport: Orgrimmar. It should cast. If it asks for a rune after a death, log out and in (known bug).
 
 ### Shania Gooris: Hunter, 30, Leatherworking
@@ -176,7 +202,7 @@ Steps:
 | Item | Value |
 |---|---|
 | Profession challenges | Leatherworking 150 (done), 225, 300 (now 222 or higher) |
-| Build | **A** while leveling (crafter variant if Leatherworking gets the focus), **D** at 60 |
+| Build | **A** while leveling, **D** at 60 |
 
 Steps:
 
@@ -202,7 +228,7 @@ Steps:
 | Item | Value |
 |---|---|
 | Profession challenges | None (Skinning 66 and Mining 2 do not count) |
-| Build | **A** while leveling, **D** at 60 |
+| Build | **A** while leveling, **B** at 60 for the daily essences (Skinning and Mining are both cheap to 300) |
 
 Reagent Economy only once Poison Making is maxed (see the warning above).
 
@@ -210,7 +236,8 @@ Steps:
 
 1. Spend in the build A order.
 2. Level 25 gives a class point.
-3. At 60: respec at the rogue trainer to build D.
+3. Level Skinning, Mining, Cooking, Fishing and First Aid to 300 (possible from level 35).
+4. At 60: respec at the rogue trainer to build B.
 
 ### Spark Twain: Shaman, 1, Engineering
 
@@ -248,7 +275,7 @@ Steps: as Spark, with Enchanting.
 | Item | Value |
 |---|---|
 | Profession challenges | Alchemy 150, 225, 300 (not learned yet; Herbalism does not count) |
-| Build | **A** while leveling (crafter variant if Alchemy gets the focus), **C** or **D** at 60 |
+| Build | **A** while leveling, **B** at 60 for the daily essences (Herbalism and Alchemy together about 25 to 30 gold to 300) |
 
 ### Henry Hoard and Stephen Coldbert
 
