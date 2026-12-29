@@ -18,13 +18,14 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | Talk to NPCs, flight masters, innkeepers, bank | Used (gossip, flight path, bind and bank automation) | – | – | Leatrix Plus: off | RestedXP |
 | Quest mobs on nameplates | – | Off | Available (Discovery: nameplate icons) | Threat Plates: used | Threat Plates |
 | Quest item buttons | Available (active item frame) | Available (tracker buttons) | Available (QoL: Quest Items, Leftover Quests) | – | Naowh Forever |
+| Order of turning in finished quests | – | – | – | [TurnInRoute](../own-addons#turninroute) (own addon) | TurnInRoute |
 | Quest progress in party chat | – | Available (announce to party) | Off (QoL: Quest Progress) | – | Naowh Forever, if wanted |
 | Quest links in chat | – | Available (Quest Links) | Available (QoL: Quest Links) | – | Naowh Forever |
 | Quest dialog window | – | – | – | DialogueUI | DialogueUI |
-| What to buy at the class trainer | Used on some profiles (trainer automation) | – | Available (Training Planner; QoL: Trainer) | What's Training? | RestedXP |
+| What to buy at the class trainer | Used on some profiles (trainer automation) | – | Available (Training Planner; QoL: Trainer) | – | RestedXP |
 | Talent advice | Available (talents) | – | Used (Training Planner: my builds are saved there) | – | Naowh Forever |
 | XP rate and leveling report | Used | – | Available (QoL: XP) | – | RestedXP |
-| Gear upgrades while leveling | Used (item upgrades) | – | – | GearQuest Forever | See the gear area |
+| Gear upgrades while leveling | Used (item upgrades) | – | – | GearRouter for the other characters | See the [gear area](./gear) |
 | Rares, library books, sleeping bag | – | – | Available (Discovery) | RareScanner | See the maps area |
 | Targeting macro for guide mobs | Used (target automation, `RXPTargeting` macro) | – | – | – | RestedXP |
 
@@ -54,11 +55,15 @@ The Questie tracker listed 26 quests across five zones in a screenshot from Dece
 | Fade Tracker, Fade Min/Max Buttons | Faint until the mouse is over it |
 | Tracker Height Ratio, Tracker Width Ratio | Caps its size |
 
+## Quest areas on the minimap
+
+The game itself draws the area of a quest, but only for quests **the game** tracks, at most 25 (the log holds 40). Questie's tracker has its own list and does not draw areas. New quests are not tracked by the game while all 25 places are taken.
+
 ## Overlap to resolve
 
 1. **Quest automation:** RestedXP does it; Leatrix Plus is already off. Naowh's Quest Automation and Questie's Auto module stay off, so only one addon clicks through quest windows.
 2. **Map pins:** Naowh Discovery owns quest pins; Questie's map icons go off. See [Maps and navigation](./maps).
-3. **Trainer and talents:** RestedXP, Naowh's Training Planner, Naowh's QoL Trainer and What's Training? overlap; one is enough.
+3. **Trainer and talents:** RestedXP, Naowh's Training Planner, Naowh's QoL Trainer and What's Training? overlapped; What's Training? was removed on December 20, 2026.
 4. **Quest item buttons:** RestedXP, Questie and Naowh each offer one; one is enough.
 
 ## Decisions

@@ -42,7 +42,7 @@ The color of a quest in your log tells you how it compares to your level.
 Quests that are more than 5 levels below you lose 10 to 20% of their XP for every additional level.
 
 ::: tip Gray quests still give reputation
-Quests always give their full reputation reward, even when they are gray. See [Character basics](./character-basics#reputation).
+Quests always give their full reputation reward, even when they are gray. See [Game rules](./game-rules#abilities-and-reputation).
 :::
 
 ## Grouping

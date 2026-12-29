@@ -10,7 +10,7 @@ Read from each addon's own code and settings on December 19, 2026.
 | :--- | :--- | :--- |
 | TradeSkillMaster | Price data from the TSM desktop app, groups and operations, post and cancel scans with minimum and maximum prices, mailing rules, vendoring rules, accounting | Interface takes getting used to |
 | Auctionator | Clean selling tab with a bag view, favourites and custom groups, hidden items, keyboard and mouse shortcuts, undercut scan | Posts at the lowest current price minus an undercut; it has no minimum or maximum price of its own |
-| Naowh Forever: The Market | Post with keys, undercut settings, sniper with watch list and vendor flips, shopping, restock, resale, ledger, crates and writs | Its prices come from Naowh QoL: Auction Prices, which can also read TSM or Auctionator prices ("TSM Prices" and "Auctionator Prices" options, both off today) |
+| Naowh Forever: The Market | Post with keys, undercut settings, sniper with watch list and vendor flips, shopping, restock, resale, ledger, crates and writs | Its prices come from Naowh QoL: Auction Prices, which can also read TSM or Auctionator prices ("TSM Prices" and "Auctionator Prices" options; TSM Prices is on) |
 
 ### What links them
 
@@ -26,8 +26,8 @@ Read from each addon's own code and settings on December 19, 2026.
 | Item | Value |
 | :--- | :--- |
 | TSM desktop app data | Arrives: region data for Forever-EU and realm data for Normal-Horde, last download December 19, 2026 |
-| TSM profiles | `Personal` exists, but only Courteney uses it; every other character is on `Default` |
-| TSM groups | None yet; only the default operations exist |
+| TSM profiles | Every character on `Personal` |
+| TSM groups | `Prof`, `Sell` and `Keep (Never Sell)`, see [TSM setup](../../gold/tsm-setup#in-use-since-december-21-2026) |
 | TSM vendoring ignore list | Empty |
 | Auctionator | Only the Favourites group; hidden items list exists |
 | Junk to vendor | RestedXP sells junk automatically (`autoSellJunk` on) |
@@ -41,12 +41,14 @@ Read from each addon's own code and settings on December 19, 2026.
 | Sell a selection in one run | Post scan over groups, one press per auction | Selling tab: post shortcut plus "automatically select the next item" | Post with keys | TSM for trade goods; Auctionator for one-off items |
 | Price floor and ceiling | Minimum and maximum price per operation | None (warns on low or below-vendor prices) | Undercut and "ask before a bad post" | TSM |
 | Never sell (blacklist) | Group without an auctioning operation, vendoring "Enable selling" off | Hide item | Ignore list, protected items | TSM, mirrored with Auctionator's Hide |
-| Always sell (whitelist) | Groups with an auctioning or vendoring operation | Favourites and custom groups | Sell list | TSM; same items in an Auctionator custom group |
+| Always sell (whitelist) | Groups with an auctioning or vendoring operation | Favourites and custom groups | Sell list | TSM |
+| Mail gear to the character it suits | – | – | – | [GearRouter](../gearrouter#mailing-gear) (own addon) |
 | Mail items to another character | Mailing operations (for example all cloth to Laura) | – | Mail groups | TSM |
 | Cancel undercut auctions | Cancel scan | Undercut scan, cancel shortcut | Cancel next undercut auction | TSM |
 | Sniper and deals | Sniper with price strings | – | Sniper, watch list, vendor flips | TSM |
 | Accounting and gold log | Yes, already recording | Posting history | Ledger, record gold | TSM |
 | Junk to vendor | Vendoring: Sell Trash, Sell Groups | – | Restock: sell junk | RestedXP (decided) |
+| Buy materials for crafting | Searches the list | – | – | [Professional Help](../own-addons#professional-help) (own addon) makes the list |
 | Craft costs and profit | Crafting with price strings | Reagent costs and profit in the crafting window | Craft costs, best way to sell | TSM; Auctionator's crafting lines as a backup |
 
 ## Exception to the overlap rule
@@ -69,18 +71,6 @@ The game needs one button press per auction posted, bought or cancelled; no addo
 | TSM scroll-wheel macro | Scroll the mouse wheel instead of pressing "Post" | Macro Setup creates the macro and binds it |
 | Auctionator selling tab | Open a custom group, press the post shortcut per item | Fills in the price from the last scan and jumps to the next item |
 
-## Blacklist and whitelist design
-
-| List | TSM group | TSM operations | Auctionator | Example items |
-| :--- | :--- | :--- | :--- | :--- |
-| Never sell: keep | `Keep` | None for auctioning; vendoring with "Enable selling" off | Hidden | Gear sets, quest items for later, Courteney's resto, bear and cat gear |
-| Never sell: mail to Laura | `Mail/Cloth to Laura` | Mailing to Laura Tesoro | Hidden | Every cloth |
-| Never sell: mail to other alts | `Mail/<item> to <alt>` | Mailing to that alt | Hidden | Leather to Shania, ore and bars to Flip |
-| Always sell: auction house | `Sell/AH/<category>` | Auctioning | Custom group `Sell` | Herbs, leather surplus, Mystery Meat (if it sells above vendor) |
-| Always sell: vendor | `Sell/Vendor` | Vendoring with "Enable selling" on | – | Items that sell better at a vendor |
-
-TSM keeps an item in one group at a time, so an item is either kept, mailed or sold, never two of those at once.
-
 ## Decisions
 
 | Decision | Status |
@@ -88,5 +78,5 @@ TSM keeps an item in one group at a time, so an item is either kept, mailed or s
 | Junk goes to the vendor through RestedXP: it sells grey items except those on its own exceptions list, plus items I mark as junk with a right-click (per character) | Decided |
 | Naowh Restock "sell junk" goes off | Decided |
 | TSM brain, Auctionator window, Naowh Market off | Decided |
-| Courteney posts on the auction house | Decided for now |
-| Every character on the TSM profile `Personal` | Follows the naming rule |
+| Every character posts its own auctions | Since December 21, 2026 |
+| Every character on the TSM profile `Personal` | Done December 20, 2026 |

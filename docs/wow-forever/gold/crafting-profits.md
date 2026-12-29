@@ -13,13 +13,11 @@ Which recipes make money on the auction house, per crafter, sorted by skill. Use
 Prices move, and a single odd auction can inflate a market value. Before crafting a batch: check the product's tooltip (Min Buyout and Region Sale Avg) and craft one or two first. Results that look far too good are marked "check".
 :::
 
-Skills on December 21, 2026 (from TSM's saved data): Laura Tailoring 128, Shania Leatherworking 93, Flip Blacksmithing 5 (Mining 18), Pray and Grim no profession trained yet, Courteney Cooking 129.
-
 ::: tip Newer numbers
 These tables are from December 21, 2026. Leveling costs, cooldown profits and prices of December 28 are on [Profession costs](./profession-costs).
 :::
 
-## Tailoring (Laura, 128)
+## Tailoring (Laura)
 
 | Skill | Recipe | Source | Profit per craft | Sold per day |
 | :--- | :--- | :--- | :--- | :--- |
@@ -46,7 +44,7 @@ These tables are from December 21, 2026. Leveling costs, cooldown profits and pr
 
 **Next goal for Laura: 230 for Mooncloth.** Mooncloth has a 95-hour cooldown in WoW Forever and can only be made at a moonwell. Until then: Bright Yellow Shirt (one or two at a time), then Crimson Silk Robe and Shadoweave pieces, which sell 10+ a day.
 
-## Leatherworking (Shania, 93)
+## Leatherworking (Shania)
 
 | Skill | Recipe | Source | Profit per craft | Sold per day |
 | :--- | :--- | :--- | :--- | :--- |
@@ -70,9 +68,9 @@ These tables are from December 21, 2026. Leveling costs, cooldown profits and pr
 
 Azure Gustwoven Hood (175) showed 172 gold profit: an outlier in the market data, ignored.
 
-**Next goal for Shania: 110 for Herbalist's Gloves** (42 a day), then Barbaric Bracers at 130.
+**Next goal for Shania: 250 for Refined Deeprock Salt**, if its price holds; see [Profession costs](./profession-costs).
 
-## Blacksmithing (Flip, 5)
+## Blacksmithing (Flip)
 
 | Skill | Recipe | Source | Profit per craft | Sold per day |
 | :--- | :--- | :--- | :--- | :--- |
@@ -95,7 +93,7 @@ Azure Gustwoven Hood (175) showed 172 gold profit: an outlier in the market data
 
 **Next goal for Flip: 155 for Moonsteel Broadsword** (40 a day). The long-term earner is Elemental Sharpening Stone at 300: almost 300 sold a day.
 
-## Alchemy (Pray, not started)
+## Alchemy (Pray)
 
 Potions and elixirs do not show a profit at the moment; only the high end does.
 
@@ -109,7 +107,7 @@ Potions and elixirs do not show a profit at the moment; only the high end does.
 
 Arcanite and Legionite have a 47-hour cooldown and share one timer with the essence transmutes. This is the "profession cooldowns on alts" line of the [gold strategy](./): Pray's real value only starts at 275.
 
-## Enchanting (Grim, not started)
+## Enchanting (Grim)
 
 Enchanting makes few items, so this list is short: Dreambough Wand (215, 52s, 9 a day), Lesser Eternal Wand (245, 29s), Greater Eternal Wand (275, 1g 99s). Idol of Swiftness and Torch of Light (300) showed about 90 gold each: check before trusting. Enchanting's money is mostly in disenchanting and in enchanting other players' gear, which this scan does not measure.
 

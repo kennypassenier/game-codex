@@ -48,8 +48,7 @@ export default withMermaid({
         },
 
         nav: [
-            { text: 'WoW Forever', link: '/wow-forever/', activeMatch: '/wow-forever/' },
-            { text: 'Roadmap', link: '/roadmap' }
+            { text: 'WoW Forever', link: '/wow-forever/', activeMatch: '/wow-forever/' }
         ],
 
         sidebar: {
@@ -57,25 +56,20 @@ export default withMermaid({
                 {
                     text: 'WoW Forever',
                     items: [
-                        { text: 'Overview', link: '/wow-forever/' },
-                        { text: 'Glossary', link: '/wow-forever/glossary' }
+                        { text: 'Overview', link: '/wow-forever/' }
                     ]
                 },
                 {
                     text: 'Game mechanics',
                     items: [
-                        { text: 'Character basics', link: '/wow-forever/character-basics' },
+                        { text: 'Game rules', link: '/wow-forever/game-rules' },
                         { text: 'Experience and leveling', link: '/wow-forever/experience' },
-                        { text: 'Travel and mounts', link: '/wow-forever/travel-and-mounts' },
-                        { text: 'Groups and dungeons', link: '/wow-forever/groups-and-dungeons' },
-                        { text: 'Bags and bank', link: '/wow-forever/bags-and-bank' },
                         { text: 'Professions', link: '/wow-forever/professions' },
                         { text: 'Fishing', link: '/wow-forever/fishing' },
                         { text: 'Camping', link: '/wow-forever/camping' },
                         { text: 'Legacy', link: '/wow-forever/legacy' },
                         { text: 'Legacy points guide', link: '/wow-forever/legacy-guide' },
-                        { text: 'PvP and honor', link: '/wow-forever/pvp' },
-                        { text: 'Transmog', link: '/wow-forever/transmog' }
+                        { text: 'PvP and honor', link: '/wow-forever/pvp' }
                     ]
                 },
                 {
@@ -83,9 +77,10 @@ export default withMermaid({
                     collapsed: false,
                     items: [
                         { text: 'Overview', link: '/wow-forever/setup/' },
+                        { text: 'Own addons', link: '/wow-forever/setup/own-addons' },
+                        { text: 'GearRouter', link: '/wow-forever/setup/gearrouter' },
                         { text: 'Backup and restore', link: '/wow-forever/setup/backup-and-restore' },
                         { text: 'Addon inventory', link: '/wow-forever/setup/addon-inventory' },
-                        { text: 'Addon categories', link: '/wow-forever/setup/addon-categories' },
                         { text: 'Addon features', link: '/wow-forever/setup/features/' },
                         { text: 'Features: combat', link: '/wow-forever/setup/features/combat' },
                         { text: 'Features: questing', link: '/wow-forever/setup/features/questing' },
@@ -98,8 +93,6 @@ export default withMermaid({
                         { text: 'Features: dungeons and raids', link: '/wow-forever/setup/features/dungeons' },
                         { text: 'Features: interface', link: '/wow-forever/setup/features/interface' },
                         { text: 'Action log', link: '/wow-forever/setup/action-log' },
-                        { text: 'GearRouter (own addon)', link: '/wow-forever/setup/gearrouter' },
-                        { text: 'Game settings', link: '/wow-forever/setup/game-settings' },
                         { text: 'UI layout', link: '/wow-forever/setup/ui-layout' }
                     ]
                 },

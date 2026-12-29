@@ -1,0 +1,45 @@
+{
+  "history": ["wow-forever/setup/action-log.md"],
+  "topics": {
+    "characters": {
+      "when": "A level, name, spec, role or profession of a character changes",
+      "facts": ["wow-forever/characters/index.md"],
+      "pages": ["wow-forever/characters/*.md", "wow-forever/gold/professions-plan.md", "wow-forever/gold/alt-gear-plan.md", "wow-forever/legacy-guide.md", "wow-forever/playbooks/index.md"]
+    },
+    "professions": {
+      "when": "A profession is learned, dropped or passes 150, 225 or 300, a cooldown or price changes, or a profession addon changes",
+      "facts": ["wow-forever/gold/professions-plan.md", "wow-forever/gold/profession-costs.md"],
+      "pages": ["wow-forever/professions.md", "wow-forever/fishing.md", "wow-forever/camping.md", "wow-forever/legacy-guide.md", "wow-forever/characters/index.md", "wow-forever/gold/crafting-profits.md", "wow-forever/gold/index.md", "wow-forever/setup/features/professions.md"]
+    },
+    "addons": {
+      "when": "An addon is installed, removed or replaced, or one of our own addons gets a feature that takes over a job",
+      "facts": ["wow-forever/setup/addon-inventory.md", "wow-forever/setup/own-addons.md"],
+      "pages": ["wow-forever/setup/*.md", "wow-forever/setup/features/*.md"]
+    },
+    "specs": {
+      "when": "A character changes spec, or a playbook, macro or key changes",
+      "facts": ["wow-forever/controls/keybind-scheme.md"],
+      "pages": ["wow-forever/playbooks/*.md", "wow-forever/controls/*.md", "wow-forever/setup/gearrouter.md"]
+    },
+    "gear": {
+      "when": "How gear is chosen, shared or bought for characters changes",
+      "facts": ["wow-forever/setup/features/gear.md", "wow-forever/setup/gearrouter.md"],
+      "pages": ["wow-forever/gold/alt-gear-plan.md", "wow-forever/characters/courteney-ox.md", "wow-forever/setup/own-addons.md"]
+    },
+    "gold": {
+      "when": "A TSM group, operation or the mail, auction house and vendor routine changes",
+      "facts": ["wow-forever/gold/tsm-setup.md"],
+      "pages": ["wow-forever/gold/index.md", "wow-forever/gold/checked-methods.md", "wow-forever/setup/features/auction.md", "wow-forever/setup/features/bags.md"]
+    },
+    "legacy": {
+      "when": "Legacy points are earned or spent, or a perk value turns out different in the game",
+      "facts": ["wow-forever/legacy.md"],
+      "pages": ["wow-forever/legacy-guide.md", "wow-forever/camping.md", "wow-forever/experience.md", "wow-forever/professions.md", "wow-forever/gold/profession-costs.md"]
+    },
+    "game-rules": {
+      "when": "A patch or hotfix changes a rule, cost or world buff",
+      "facts": ["wow-forever/game-rules.md"],
+      "pages": ["wow-forever/experience.md", "wow-forever/pvp.md", "wow-forever/index.md", "index.md"]
+    }
+  }
+}

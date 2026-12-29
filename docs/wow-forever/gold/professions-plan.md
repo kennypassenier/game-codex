@@ -1,23 +1,23 @@
 # Professions plan
 
-Which character gets which profession, and which profession cooldown each one runs. The main gathers; the alts process and run cooldowns. Direction: Skinning on every character, plus one other profession. Current professions are on [Characters](../characters/).
+Which character gets which profession, and which profession cooldown each one runs. The main gathers; the alts process and run cooldowns. Direction: Skinning on every character, plus one other profession. Current levels and skills are on [Characters](../characters/).
 
 ## Plan
 
-| Character | Professions now | Plan | Role |
-| :--- | :--- | :--- | :--- |
-| Courteney Ox | Skinning 300, Herbalism 85 | Keep both; Herbalism to 300 | Gathers herbs, leather and scarce materials; sells fast |
-| Shania Gooris | Skinning 218, Leatherworking 93 | Keep | Leatherworking 250: Refined Deeprock Salt cooldown |
-| Laura Tesoro | Skinning 96, Tailoring 128 | Keep Tailoring; Skinning may make room later | Tailoring 230: Mooncloth cooldown |
-| Flip Kowlier | Mining 18, Blacksmithing 5 | Keep both | Blacksmithing |
-| Keira Quietly | Skinning 66, Mining 2 | Keep | Gathers |
-| Grim Burton (warlock) | – | Enchanting | Enchanting |
-| Spark Twain (shaman) | – | Engineering | Engineering (completes the six crafting professions for Legacy points) |
-| Henry Hoard (warrior) | – | – | Bank character at the auction house |
-| Pray Romano (priest) | – | Herbalism, Alchemy | Alchemy 275: Arcanite and Legionite transmutes |
-| Aura Dern (paladin) | – | Open | – |
+| Character | Plan | Role |
+| :--- | :--- | :--- |
+| Courteney Ox | Keep both; Herbalism to 300 | Gathers herbs, leather and scarce materials; sells fast |
+| Shania Gooris | Keep | Leatherworking 250: Refined Deeprock Salt cooldown |
+| Laura Tesoro | Keep Tailoring; Skinning may make room later | Tailoring 230: Mooncloth cooldown |
+| Flip Kowlier | Keep both | Blacksmithing |
+| Keira Quietly | Keep | Gathers |
+| Grim Burton (warlock) | Enchanting | Enchanting |
+| Spark Twain (shaman) | Engineering | Engineering (completes the six crafting professions for Legacy points) |
+| Henry Hoard (warrior) | – | Bank character at the auction house |
+| Pray Romano (priest) | Herbalism, Alchemy | Alchemy 275: Arcanite and Legionite transmutes |
+| Aura Dern (paladin) | Open | – |
 
-The crafter per profession is confirmed by the mailing targets in TradeSkillMaster, and the skills were read from its data, on December 28, 2026. A "–" means the character has not learned a profession yet.
+The crafter per profession is confirmed by the mailing targets in TradeSkillMaster, and the skills were read from its data, on December 28, 2026.
 
 ## Profession cooldowns
 

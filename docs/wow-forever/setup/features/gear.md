@@ -13,7 +13,7 @@ Read from each addon's own code and CurseForge page on December 20, 2026.
 | Addon | Source of its lists | Installed |
 | :--- | :--- | :--- |
 | Naowh Forever: BiS List | A mix: pre-raid lists' agreed picks, MythicSim, wowsrc.com, ForeverChanges and other level-60 lists | Yes |
-| GearQuest Forever | Wowhead Forever guides (generated November 13, 2026); made for leveling upgrades | Yes |
+| GearQuest Forever | Wowhead Forever guides (generated November 13, 2026); made for leveling upgrades | Removed December 20, 2026 |
 | GearMatic | Says "the Icy Veins best in slot list is built in for every spec", but its page does not say this holds for WoW Forever | No |
 | EasyBIS | ForeverDB.net | No |
 | Forever Wow BiS | ForeverWoW.gg | No |
@@ -53,7 +53,11 @@ Forever is new (raids opened December 9, 2026), so lists still move.
 | Character Panel | Stars on BiS items, upgrades and missing enchants |
 | Stat Weights | What each stat is worth to my spec; can import a Pawn scale |
 
-GearQuest Forever goes: it uses a different source (Wowhead) and would show other picks again. GearMatic is not added: its Forever source is not confirmed, and it would bring a third set of picks and scores.
+GearQuest Forever is gone: it used a different source (Wowhead) and showed other picks. GearMatic is not added: its Forever source is not confirmed, and it would bring a third set of picks and scores.
+
+## Gear for other characters
+
+Naowh's BiS List looks at the character I play. For everyone else, our own [GearRouter](../gearrouter) decides: it compares a green or better drop with the gear of every character, says who gains most or that it can be sold, and mails it there. It uses the same Naowh stat weights, so procs and use effects show as "can't assess" and need a look by hand.
 
 ## Need reminder
 

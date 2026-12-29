@@ -58,7 +58,7 @@ From skill 20 most professions give you a camp object with a group buff. See [Ca
 
 ## Bags for gatherers and crafters
 
-Forever has a dedicated reagent bag slot. See [Bags and bank](./bags-and-bank).
+Forever has a dedicated reagent bag slot. See [Game rules](./game-rules#bags-and-bank).
 
 ## References
 

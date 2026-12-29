@@ -9,9 +9,6 @@ hero:
     - theme: brand
       text: WoW Forever
       link: /wow-forever/
-    - theme: alt
-      text: Roadmap
-      link: /roadmap
 
 features:
   - title: WoW Forever

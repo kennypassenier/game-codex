@@ -1,24 +1,23 @@
 # Flip Kowlier
 
-Warrior, level 20. The account's blacksmith.
+Warrior. The account's blacksmith.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Warrior |
-| Level | 20 (December 21, 2026) |
-| Primary professions | Mining 18, Blacksmithing 5 |
+| Level and skills | On the [roster](./#roster) |
+| Primary professions | Mining, Blacksmithing |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 
 ## Playbook
 
-[Protection Warrior playbook](../playbooks/protection-warrior). Professions: Mining + Blacksmithing (Skinning goes).
+[Protection Warrior playbook](../playbooks/protection-warrior). Professions: Mining + Blacksmithing.
 
 ## Goals
 
-- [ ] Replace Mining with Blacksmithing
 - [x] Sunder typo fixed, mouse map on the scheme, stance bars (December 21, 2026)
 - [ ] Bags: one free slot on December 21; Mail/plate for later was sorted by hand
 

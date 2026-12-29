@@ -1,0 +1,25 @@
+{
+  "wow-forever/camping.md": {
+    "wow-forever/gold/profession-costs.md": "0666718fb6cf",
+    "wow-forever/gold/professions-plan.md": "b31194db9cae",
+    "wow-forever/legacy.md": "ac9fad29f33b"
+  },
+  "wow-forever/fishing.md": {
+    "wow-forever/gold/profession-costs.md": "0666718fb6cf",
+    "wow-forever/gold/professions-plan.md": "b31194db9cae"
+  },
+  "wow-forever/gold/checked-methods.md": {
+    "wow-forever/gold/tsm-setup.md": "df55b39a51a6"
+  },
+  "wow-forever/playbooks/index.md": {
+    "wow-forever/characters/index.md": "f1429a80e1ba",
+    "wow-forever/controls/keybind-scheme.md": "edeb70c21cf7"
+  },
+  "wow-forever/pvp.md": {
+    "wow-forever/game-rules.md": "931a26edc305"
+  },
+  "wow-forever/setup/backup-and-restore.md": {
+    "wow-forever/setup/addon-inventory.md": "3d4a1dc92a67",
+    "wow-forever/setup/own-addons.md": "69948614e62d"
+  }
+}

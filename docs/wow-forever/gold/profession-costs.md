@@ -133,6 +133,8 @@ Arcane Crystals are the expensive half of an Arcanite Bar, so a miner at Thorium
 
 ## Routes
 
+The starting skills are those of December 28, 2026. Compare them with the [roster](../characters/) and skip the rows that are already done; the shopping lists count every row. For an up-to-date list, use `/phelp` ([Professional Help](../setup/own-addons#professional-help)).
+
 The cheapest route per profession at today's prices. "Times" is the expected number of crafts; skill-ups are partly luck, so buy about 10% extra. Buy per bracket, not everything at once, because prices move. Bolts, powders and bars that are cheaper to make are made, and the shopping list counts their raw materials.
 
 ### Alchemy (Pray, from 0)

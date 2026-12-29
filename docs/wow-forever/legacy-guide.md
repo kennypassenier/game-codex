@@ -156,11 +156,11 @@ For a character at 60 whose class spells use reagents bought from a vendor. Also
 
 ## Per character
 
-### Courteney Ox: Druid, 60, main
+### Courteney Ox: Druid, main
 
 | Item | Value |
 |---|---|
-| Professions | Skinning 300, Herbalism 85, Fishing 263, Cooking 129, First Aid 58 |
+| Professions | Skinning, Herbalism, Fishing, Cooking, First Aid; levels and skills are in the [roster](./characters/) |
 | Challenges he can earn | The three dungeon lists; the three raids; Explore Azeroth; Lord Valthalak; PvP. Druid 25, 45 and 60 are done |
 | Build | **B: Gatherer** |
 
@@ -175,7 +175,7 @@ Alternative: if Courteney becomes your raider and gold comes from the alts, use 
 
 **Test:** after each step, hover over the perk in the `Y` window: the rank shows the new value. For Bountiful Harvest, skin a few beasts and compare the Scarce materials with before.
 
-### Laura Tesoro: Mage, 15, Tailoring
+### Laura Tesoro: Mage, Tailoring
 
 | Item | Value |
 |---|---|
@@ -198,7 +198,7 @@ Steps:
 
 **Test:** with Reagent Economy learned and no Rune of Teleportation in the bags, cast Teleport: Orgrimmar. It should cast. If it asks for a rune after a death, log out and in (known bug).
 
-### Shania Gooris: Hunter, 30, Leatherworking
+### Shania Gooris: Hunter, Leatherworking
 
 | Item | Value |
 |---|---|
@@ -211,7 +211,7 @@ Steps:
 2. Level 45 gives the next class point; Leatherworking 225 gives the next profession point.
 3. At 60: respec at the hunter trainer to build D.
 
-### Flip Kowlier: Warrior, 20, Mining and Blacksmithing
+### Flip Kowlier: Warrior, Mining and Blacksmithing
 
 | Item | Value |
 |---|---|
@@ -224,7 +224,7 @@ Steps:
 2. Level 25 gives a class point.
 3. At 60: respec at the warrior trainer to build D.
 
-### Keira Quietly: Rogue, 8
+### Keira Quietly: Rogue
 
 | Item | Value |
 |---|---|
@@ -240,7 +240,7 @@ Steps:
 3. Level Skinning, Mining, Cooking, Fishing and First Aid to 300 (possible from level 35).
 4. At 60: respec at the rogue trainer to build B.
 
-### Spark Twain: Shaman, 1, Engineering
+### Spark Twain: Shaman, Engineering
 
 | Item | Value |
 |---|---|
@@ -255,7 +255,7 @@ Steps:
 2. Spend in the build A order.
 3. Level 25 gives a class point; Engineering 150 gives a profession point. With Spark, all six crafting professions are covered: 18 points.
 
-### Grim Burton: Warlock, 1, Enchanting
+### Grim Burton: Warlock, Enchanting
 
 | Item | Value |
 |---|---|
@@ -264,14 +264,14 @@ Steps:
 
 Steps: as Spark, with Enchanting.
 
-### Aura Dern: Paladin, 1
+### Aura Dern: Paladin
 
 | Item | Value |
 |---|---|
 | Profession challenges | None planned yet |
 | Build | **A** while leveling, **C** or **D** at 60 (check the reagent question in game) |
 
-### Pray Romano: Priest, 1, Herbalism and Alchemy
+### Pray Romano: Priest, Herbalism and Alchemy
 
 | Item | Value |
 |---|---|

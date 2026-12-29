@@ -1,6 +1,6 @@
 # Aura Dern
 
-Paladin, level 1. Undead.
+Paladin. Undead.
 
 ## Overview
 
@@ -9,7 +9,7 @@ Paladin, level 1. Undead.
 | Class | Paladin |
 | Race | Undead (starts in Tirisfal Glades) |
 | Spec | Retribution (chosen December 21, 2026: A tier on the Icy Veins Forever DPS tier list, "a very solid specialization for leveling") |
-| Level | 1 (December 21, 2026) |
+| Level and skills | On the [roster](./#roster) |
 | Primary professions | Not chosen |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |

@@ -1,39 +1,29 @@
 # Courteney Ox
 
-Druid, level 60. Main character and the account's main gatherer: Travel Form lets a druid pick herbs and skin without dismounting.
+Druid. Main character and the account's main gatherer: Travel Form lets a druid pick herbs and skin without dismounting.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Druid |
-| Level | 60 (December 27, 2026) |
-| Primary professions | Skinning 300, Herbalism 85 |
-| Secondary professions | Fishing 263, Cooking 129, First Aid 58 |
+| Level and skills | On the [roster](./#roster) |
+| Primary professions | Skinning, Herbalism |
+| Secondary professions | Fishing, Cooking, First Aid |
 | Keybinds | Account-wide (no character-specific bindings file) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 
 ## Playbook
 
-Feral build, bars, macros and level guide: [Feral Druid playbook](../playbooks/feral-druid). Restoration follows when Icy Veins publishes its Forever guide.
+Feral build, bars, macros and level guide: [Feral Druid playbook](../playbooks/feral-druid). A Restoration playbook is still to come.
 
 ## Gear sets
 
-Three Naowh gear sets (December 20, 2026), one click each on the bar bottom left; Shift+click saves what you wear into the set.
+Three gear sets in the game's Equipment Manager: **Cat**, **Bear** and **Resto**, one click each on the bar bottom left. Shift+click saves what you wear into the set. The items change after almost every dungeon, so they are not listed here: the game holds the current sets.
 
-| Set | Differs from Cat |
-| :--- | :--- |
-| Cat | The Chief's Enforcer, Masons Fraternity Ring |
-| Bear | The Chief's Enforcer, Embrace of the Lycan, Jangdor's Handcrafted Tunic, Freebooter's Armband, Heraldic Belt, Masons Fraternity Ring |
-| Resto | Conk Hammer of the Hierophant, Chieftain's Cloak of Spirit, Jinxed Hoodoo Kilt, Crystal-flecked Cord, Stonewalker's Slippers, Owlbeast Hide Gloves, Rugwood Mantle, War Handler's Gaze, Ring of Subtlety, Earth Warder's Vest |
-
-Updated December 21, 2026 after Zul'Farrak, compared with Naowh's stat weights (Feral DPS and Restoration):
-
-- Masons Fraternity Ring (+14 Agility, +5 Stamina) replaces Hematite Link of the Tiger in Cat and Bear (+0.9% for Cat).
-- Embrace of the Lycan (+16 Stamina, +32 Attack Power) replaces Undercity Reservist's Cap in Bear only; for Cat the cap stays better.
-- Resto: nothing in the bags beat the set.
-- Second check after a dungeon run (same evening): Earth Warder's Vest (+13 Intellect, 6 mana per 5 sec.) replaces Grimtotem Naturalist's Tunic in Resto (+6.5%). Nothing new for Cat or Bear; Greater Maul of Frost Protection (+13 Stamina) loses to The Chief's Enforcer.
-- The Chief's Enforcer (43.5 DPS and a 323-damage stun proc) replaces Bludgeon of the Grinning Dog in Cat and Bear (+3.0% for Cat), with my OK.
+- Every check compares all items in the bags with all three sets, using Naowh's stat weights.
+- The Resto-only pieces are kept in the bank. A Resto check needs the bank open.
+- Procs and use effects are not in the weights and are judged by hand.
 
 ## Goals
 

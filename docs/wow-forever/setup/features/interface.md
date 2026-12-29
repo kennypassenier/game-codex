@@ -56,13 +56,13 @@ Naowh's Action Bars sets can load by themselves when I enter a dungeon or raid, 
 | BlizzMove stays: Naowh's Move Windows moves only about 12 windows | Decided on December 20, 2026 |
 | MinimapButtonButton and LayerSwap go; Naowh QoL takes over | Proposed; check in game first |
 | Maximum camera zoom stays (see below) | Decided |
-| Leatrix Plus stays for three switches Naowh does not have: keep audio synced (the game follows Windows when I switch between surround and headset), faster looting (with the game's own auto loot on), maximum camera zoom; its ready check timer goes off | Decided on December 20, 2026 |
+| Leatrix Plus stays for three switches Naowh does not have: keep audio synced (the game follows Windows when I switch between surround and headset), faster looting (with the game's own auto loot on), maximum camera zoom; its ready check timer is off | Decided on December 20, 2026 |
 | Plumber goes, unless pet happiness or lockpicking has no Naowh equivalent | Proposed |
 | BugGrabber, BugSack, DialogueUI, Hunter Ammo Forever and ForeverCore stay | Proposed |
 
 ## Errors and pop-ups
 
-BugSack's "auto pop-up" setting is on: that is why its window opens at every error. With it off, BugSack only flashes its minimap icon and keeps the error for reading.
+BugSack's "auto pop-up" is off since December 20, 2026: it only flashes its minimap icon and keeps the error for reading.
 
 Errors saved on December 20, 2026 (26 in total), the ones that matter:
 

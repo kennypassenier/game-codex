@@ -12,16 +12,17 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | Objectives of every quest in the log, also untracked | Discovery: Quest Objectives, with Tracked Quests Only off | Questie | Naowh Forever |
 | Quests on the minimap | Discovery: Quests on Minimap | Questie | Naowh Forever |
 | Quest area tint | QoL: Quest Area Tint | – | Naowh Forever |
-| Reveal unexplored areas | QoL: Unexplored | Leatrix Maps: Reveal Map (used) | Naowh Forever |
-| Zone levels, fishing levels | QoL: Zone Levels, fishing data | Leatrix Maps (used) | Naowh Forever |
-| Zone exits and crossings | QoL: Zone Exits | Leatrix Maps: zone crossings (used) | Naowh Forever |
-| Flight points, boats, zeppelins, portals on the map | QoL: Flight, Flight Point, Transport | Leatrix Maps (used); OpenMap: boats (used) | Naowh Forever |
+| Reveal unexplored areas | QoL: Unexplored | Leatrix Maps: Reveal Map (removed) | Naowh Forever |
+| Zone levels, fishing levels | QoL: Zone Levels, fishing data | Leatrix Maps (removed) | Naowh Forever |
+| Zone exits and crossings | QoL: Zone Exits | Leatrix Maps: zone crossings (removed) | Naowh Forever |
+| Flight points, boats, zeppelins, portals on the map | QoL: Flight, Flight Point, Transport | Leatrix Maps (removed); OpenMap: boats (used) | Naowh Forever |
 | Transport departure times | QoL: Transport schedule, times, rides | Shortest Path Forever (live departure times) | Naowh Forever |
+| Best order of quest turn-ins | – | [TurnInRoute](../own-addons#turninroute) (own addon), with travel times from Shortest Path Forever | TurnInRoute |
 | Route planning across the world | – | Shortest Path Forever: walking paths, flights, boats, lifts, tram, portals, minimap trail | Shortest Path Forever |
-| Dungeon entrances, maps and bosses | – | Leatrix Maps (used); OpenMap (used); Forever Dungeon Routes | See the dungeons area |
-| Town map: mailboxes, spirit healers, travel | QoL: Town Map, Town Mailboxes, Town Spirit Healers, Town Travel | Leatrix Maps: spirit healers (used) | Naowh Forever |
+| Dungeon entrances, maps and bosses | – | Leatrix Maps (removed); OpenMap (used); Forever Dungeon Routes | See the dungeons area |
+| Town map: mailboxes, spirit healers, travel | QoL: Town Map, Town Mailboxes, Town Spirit Healers, Town Travel | Leatrix Maps: spirit healers (removed) | Naowh Forever |
 | One stitched world map | – | OpenMap | OpenMap |
-| Map size and fade | QoL: Map Size | Leatrix Maps: no map fade (used) | Naowh Forever |
+| Map size and fade | QoL: Map Size | Leatrix Maps: no map fade (removed) | Naowh Forever |
 | Waypoints | QoL: Waypoints | OpenMap (TomTom-style waypoints on) | Open |
 | Gathering nodes (herbs, ore, fish) | – | GatherMate2 | GatherMate2 |
 | Rares | Discovery: Rare Pins, Rare Alert | RareScanner: rares, treasures, events, sound and miniature alert | Open |
@@ -46,7 +47,7 @@ From Shortest Path Forever's code (December 20, 2026): each row in the "Nearby s
 2. Shift-click its flight point pin (Shortest Path's planning key works on its own icons); the route starts.
 3. Or type that flight master's name in the list's search box.
 
-To check in game: that the flight point pins show on other zones' maps, also for points I have not found yet (grey); if Leatrix Maps' flight points cover them, they show once Leatrix Maps is gone.
+To check in game: that the flight point pins show on other zones' maps, also for points I have not found yet (grey).
 
 ### Exploring and Legacy points
 
@@ -58,13 +59,13 @@ Sources: [Icy Veins, Legacy System](https://www.icy-veins.com/wow-forever/legacy
 
 | Addon | Result if the rule holds | Note |
 | :--- | :--- | :--- |
-| Leatrix Maps | Can go: every feature in use has a Naowh equivalent | Check Naowh's map overlays in game first |
+| Leatrix Maps | Removed December 20, 2026 | – |
 | LayerSwap | Can go: Naowh QoL has Layer Swap | – |
 | MinimapButtonButton | Can go: Naowh QoL has Minimap Buttons | – |
 | BlizzMove | Stays: Naowh's Move Windows covers only about 12 windows | – |
 | Questie | Stays for the tracker only; map and minimap icons off | Naowh owns the pins |
 | OpenMap | Stays for the stitched world map; its quest layer shows Naowh's pins or goes off (agreed) | To check: which source "auto" picks |
-| Shortest Path Forever | Stays for route planning; its transport times overlap Naowh | – |
+| Shortest Path Forever | Stays: route planning, and TurnInRoute needs it | Its transport times overlap Naowh |
 | GatherMate2 | Stays; the three retail storage modules go | – |
 | RareScanner | Liked: marks the rare instantly, shows an icon above its head when selected, and plays a horn sound. Naowh Discovery has rare pins and an alert | To test side by side |
 
@@ -72,8 +73,6 @@ Sources: [Icy Veins, Legacy System](https://www.icy-veins.com/wow-forever/legacy
 
 | Addon | Setting | Value |
 | :--- | :--- | :--- |
-| Leatrix Maps | On | Reveal map (with tint), zone levels, fishing levels, zone crossings, flight points, boats, zeppelins and tram, portals, spirit healers, dungeon entrances, icons, maps, bosses and rares, discovery areas, points of interest, no map fade, hide town and city |
-| Leatrix Maps | Off | Coordinates, map scale, unlock map, opposing faction points |
 | OpenMap | Quests | All quests on, quest source `auto`, dungeon quests on |
 | OpenMap | Other | Player arrow, boats, gap fills, waypoints, dungeon bosses and maps, full width |
 

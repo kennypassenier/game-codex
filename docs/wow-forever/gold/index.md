@@ -6,7 +6,7 @@ How I make gold in WoW Forever (EU, Normal ruleset, Horde), with as little effor
 
 | Method | Effort | Risk | Status |
 | :--- | :--- | :--- | :--- |
-| Sell own materials fast (herbs, leather, scarce materials) | Low | Low | <Badge type="warning" text="Planned" /> |
+| Sell own materials fast (herbs, leather, scarce materials) | Low | Low | <Badge type="tip" text="In use" /> |
 | Buy auctions below vendor price and vendor them | Low | Near zero | <Badge type="warning" text="Planned" /> |
 | Profession cooldowns on alts | Very low once set up | Low | <Badge type="warning" text="Planned" /> |
 | Crafting for profit with TSM | Medium | Low to medium | <Badge type="warning" text="Planned" /> |

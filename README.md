@@ -20,6 +20,10 @@ npm run docs:dev
 
 The site runs at <http://localhost:5173/game-codex/>. `npm run docs:build` makes the production build.
 
+## Keeping pages in step
+
+`codex/topics.json` says which pages belong together. `npm run topics -- impact professions` lists the pages to check after a change, `npm run topics -- stale` lists pages whose facts changed since they were last edited or checked. Every deploy shows that list in its summary. The full routine is in [CLAUDE.md](CLAUDE.md).
+
 ## Setup
 
 - Every game has its own folder under `docs/`, its own nav entry and its own sidebar.

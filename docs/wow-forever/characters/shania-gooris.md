@@ -1,14 +1,14 @@
 # Shania Gooris
 
-Hunter, level 30. Leatherworker.
+Hunter. Leatherworker.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Hunter |
-| Level | 30 (December 19, 2026) |
-| Primary professions | Skinning 218, Leatherworking 93 |
+| Level and skills | On the [roster](./#roster) |
+| Primary professions | Skinning, Leatherworking |
 | Keybinds | Character-specific (own `bindings-cache.wtf`) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 

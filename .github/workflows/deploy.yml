@@ -29,6 +29,10 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Check that every page has a topic
+        run: npm run topics -- check
+      - name: List pages to check
+        run: npm run --silent topics -- stale >> "$GITHUB_STEP_SUMMARY"
       - name: Build with VitePress
         run: npm run docs:build
       - name: Upload artifact

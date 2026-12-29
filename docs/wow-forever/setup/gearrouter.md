@@ -1,22 +1,29 @@
-# GearRouter (own addon)
+# GearRouter
 
 GearRouter is an addon we write ourselves. Goal: when any character gets a green, blue or purple drop, show which character (and spec) it is best for, including items for a level that character has not reached yet. If no one gains enough, it says **sell**. When it cannot judge an item reliably it says **can't assess**: it never guesses.
 
 Naowh can't do this: its "Plan for Other Characters" only weighs gear the alt can wear now, one alt at a time.
 
-- Source code: `~/Projects/GearRouter` (WSL, own git repo, no remote yet).
+- Source code: `~/Projects/GearRouter` (WSL), with a private GitHub repo. Other [own addons](./own-addons) work the same way.
 - Installed in: `_forever_\Interface\AddOns\GearRouter` (copied by `deploy.sh`).
-- Needs: NaowhForever (for its stat weights in step 2).
+- Needs: NaowhForever (for its stat weights). GearRouter stores each character's gear and stats itself, a few seconds after login, so **every character must log in once with it**.
 - Saved data: `WTF\Account\<account>\SavedVariables\GearRouter.lua` (account-wide, all characters).
 
 ## Steps
 
 | Step | What | State |
 | :--- | :--- | :--- |
-| 1 | Inventory of every character: equipped, bags, bank, mail; soulbound or not; window and settings | works in game (bank and mail seen on Courteney) |
-| 2 | Evaluator: is it an upgrade, per character and spec, with Naowh's stat weights; verdict in tooltips and an Items tab | built, to test in game |
-| 3 | Advisor: best recipient or "sell", with an "is it worth it" threshold and the TSM price | planned |
-| 4 | A button to mail the item to that character | later |
+| 1 | Inventory of every character: equipped, bags, bank, mail; soulbound or not; window and settings | works in game |
+| 2 | Evaluator: is it an upgrade, per character and spec, with Naowh's stat weights; verdict in tooltips and an Items tab | in use |
+| 3 | Advisor: the BoE items list, with the tabs To decide, Sell and one per receiving character | in the game since 0.4.5, not confirmed yet |
+| 4 | Mail panel: every receiver with their items and a Send button | mailing works since 0.4.4 |
+
+## Mailing gear
+
+1. In `/grt`, open the BoE items and choose who gets each item. It moves to that character's tab, which also shows what is already in the mail.
+2. Open a mailbox. The panel is attached to the TSM or classic mail window and closes with it.
+3. With TSM, stay on its **Inbox** tab: its Send tab takes over attached items.
+4. Click **Send** per character.
 
 ## How it is built
 
@@ -71,8 +78,8 @@ How it decides:
 
 - Only gear that fits a slot. A soulbound item is judged only for the character holding it; other items for every character on the same realm and faction (the ones you can mail to).
 - The armor type counts when the class gets it later (mail, plate), and the item's level requirement is not a reason to skip a character: "needs level 34" is shown next to the gain.
-- It compares with the gear Naowh saved for that character at its last logout, with the stat weights of that character's spec.
-- **Can't assess** when: Naowh has no data for the character (log in once with it), the item has a use, equip or proc effect (stat weights don't count those), a stat the weights don't know, or it is a one-hand weapon while the character wears a two-hander (the gain depends on a second weapon). Resistances are ignored.
+- It compares with the gear GearRouter saved for that character, with the stat weights of that character's spec.
+- **Can't assess** when: GearRouter has no gear or stats for the character yet (log in once with it; `/grt setup` shows a Stats column), the item has a use, equip or proc effect (stat weights don't count those), a stat the weights don't know, or it is a one-hand weapon while the character wears a two-hander (the gain depends on a second weapon). Resistances are ignored.
 
 Where you see it:
 

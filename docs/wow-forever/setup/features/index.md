@@ -29,14 +29,14 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | Area | Addons involved | Status |
 | :--- | :--- | :--- |
 | [Combat](./combat) | IceHUD, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
-| [Chat and social](./chat) | Chattynator (to install), Naowh Forever: Chat Zones, Trade Filter, Who Zones; Leatrix Plus | <Badge type="warning" text="Draft" /> |
-| [Questing and leveling](./questing) | Questie, RestedXP Guides, What's Training?, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
-| [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, Leatrix Maps, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
+| [Chat and social](./chat) | Chattynator, Naowh Forever: Chat Zones, Trade Filter, Who Zones; Leatrix Plus | <Badge type="warning" text="Draft" /> |
+| [Questing and leveling](./questing) | Questie, RestedXP Guides, TurnInRoute, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
+| [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
 | [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
 | [Auction house and gold](./auction) | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="warning" text="Draft" /> |
-| [Professions](./professions) | Naowh Forever: Professions and QoL, RestedXP Professions, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
-| [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearQuest Forever (to remove) | <Badge type="warning" text="Draft" /> |
-| [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Journal, Forever Dungeon Routes, Attune | <Badge type="warning" text="Draft" /> |
+| [Professions](./professions) | Naowh Forever: Professions and QoL, Professional Help, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
+| [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearRouter for the other characters | <Badge type="warning" text="Draft" /> |
+| [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Routes, Attune | <Badge type="warning" text="Draft" /> |
 | [Interface and quality of life](./interface) | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, LayerSwap, BugSack, DialogueUI, Hunter Ammo Forever | <Badge type="warning" text="Draft" /> |
 
 ## All addons at a glance
@@ -45,7 +45,8 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 
 | Addon | Outcome | Area |
 | :--- | :--- | :--- |
-| Naowh Forever (with its modules) | Stays; The Market goes off; Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana go off | All |
+| [GearRouter, TurnInRoute, Professional Help](../own-addons) | Our own addons | Gear, questing, professions |
+| Naowh Forever (with its modules) | Stays; The Market, Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana are off | All |
 | IceHUD | Stays | Combat |
 | Threat Plates | Stays | Combat |
 | ForeverBuffed | Stays | Combat |
@@ -53,26 +54,26 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 | RestedXP Guides | Stays | Questing |
 | Questie, QuestieDB | Stay (tracker; map icons off) | Questing |
 | DialogueUI | Stays | Questing |
-| What's Training? (and Recipe Sources) | Goes | Questing |
-| RestedXP Professions | Goes | Professions |
+| What's Training? (and Recipe Sources) | Removed December 20, 2026 | Questing |
+| RestedXP Professions | Removed December 20, 2026 | Professions |
 | Forever Fishing | Test against Naowh One-Key Fishing | Professions |
 | Baganator, Syndicator | Stay | Bags |
 | TradeSkillMaster, App Helper | Stay | Auction house |
 | Auctionator | Stays | Auction house |
-| Chattynator | To install | Chat |
-| Shortest Path Forever, ForeverCore | Stay | Maps |
+| Chattynator | Stays | Chat |
+| Shortest Path Forever, ForeverCore | Stay; TurnInRoute needs Shortest Path Forever | Maps |
 | OpenMap | Stays (its quest layer off or on Naowh's pins) | Maps |
 | GatherMate2 | Stays; its Dragonflight, The War Within and Midnight storage modules go | Maps |
 | RareScanner | Test against Naowh Discovery | Maps |
-| Leatrix Maps | Goes | Maps |
+| Leatrix Maps | Removed December 20, 2026 | Maps |
 | LayerSwap, MinimapButtonButton | Go once Naowh is checked | Maps, interface |
 | BlizzMove | Stays (Naowh moves far fewer windows); its Debug plugin goes | Interface |
 | Leatrix Plus | Stays for audio sync, faster looting and camera zoom | Interface |
 | Plumber | Goes unless pet happiness or lockpicking is missing in Naowh | Interface |
 | BugGrabber, BugSack | Stay | Interface |
 | Hunter Ammo Forever | Stays | Interface |
-| GearQuest Forever (and class modules) | Goes | Gear |
-| Forever Dungeon Journal | Goes | Dungeons |
+| GearQuest Forever (and class modules) | Removed December 20, 2026 | Gear |
+| Forever Dungeon Journal | Removed December 20, 2026 | Dungeons |
 | Forever Dungeon Routes, Attune | Stay | Dungeons |
 
 ## Role switch
@@ -102,7 +103,7 @@ A layout or profile named `test` is renamed to `Personal`; this applies to the E
 | Kind | Addons | What it means |
 | :--- | :--- | :--- |
 | Profiles | IceHUD, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Every character uses `Personal`; variants follow the naming rule below |
-| Account-wide only | Leatrix Plus, Leatrix Maps, BlizzMove, BugSack, BugGrabber, DialogueUI, LayerSwap, MinimapButtonButton, Hunter Ammo Forever, Syndicator, TSM App Helper | One setting for every character automatically |
-| Account-wide plus character data | ForeverBuffed, GlowingBars, GearQuest Forever, Plumber, Forever Dungeon Journal, Forever Dungeon Routes, Attune, Auctionator, What's Training?, RestedXP Professions | Settings shared; per character only progress or small choices |
+| Account-wide only | Leatrix Plus, BlizzMove, BugSack, BugGrabber, DialogueUI, LayerSwap, MinimapButtonButton, Hunter Ammo Forever, Syndicator, TSM App Helper | One setting for every character automatically |
+| Account-wide plus character data | GearRouter, TurnInRoute, Professional Help, ForeverBuffed, GlowingBars, Plumber, Forever Dungeon Routes, Attune, Auctionator | Settings shared; per character only progress or small choices |
 
 Read from each addon's code and `.toc` file on December 19, 2026; the exact profile options per addon are checked when it is set up.

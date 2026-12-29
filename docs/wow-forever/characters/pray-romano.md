@@ -1,6 +1,6 @@
 # Pray Romano
 
-Priest, level 1. The account's alchemist.
+Priest. The account's alchemist.
 
 ## Overview
 
@@ -8,7 +8,7 @@ Priest, level 1. The account's alchemist.
 | :--- | :--- |
 | Class | Priest |
 | Spec | Shadow, by Icy Veins' recommended route: Naowh build `Shadow (Meditation to 40)` to level 40, then a respec (1 gold) to `Shadow (Respec at 40)` |
-| Level | 1 (December 21, 2026) |
+| Level and skills | On the [roster](./#roster) |
 | Primary professions | Herbalism + Alchemy (planned) |
 | Role | Alchemist: the TSM mailing operation `Send to Alchemist` sends herbs here |
 | Keybinds | Account-wide |

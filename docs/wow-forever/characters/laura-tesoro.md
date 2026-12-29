@@ -1,21 +1,21 @@
 # Laura Tesoro
 
-Mage, level 15. Tailor.
+Mage. Tailor.
 
 ## Overview
 
 | Topic | Value |
 | :--- | :--- |
 | Class | Mage |
-| Level | 15 (December 19, 2026) |
-| Primary professions | Skinning 96, Tailoring 128 |
+| Level and skills | On the [roster](./#roster) |
+| Primary professions | Skinning, Tailoring |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 | Macros | Bolt, Poly, Curse Mount, plus the shared `Wand` |
 
 ## Playbook
 
-[Frost Mage playbook](../playbooks/frost-mage). Tailoring plan: Naowh Recipe Window → Skill-up Plan to 300 (on since December 21, 2026). She receives the TSM group `Prof > Tailoring` (mailing `Send to Tailor`); Linen, Wool and Coarse Thread no longer go to her (skill 128+).
+[Frost Mage playbook](../playbooks/frost-mage). Tailoring steps come from [Professional Help](../setup/own-addons#professional-help) (`/phelp`). She receives the TSM group `Prof > Tailoring` (mailing `Send to Tailor`); Linen, Wool and Coarse Thread no longer go to her.
 
 ## Goals
 

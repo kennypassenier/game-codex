@@ -1,6 +1,6 @@
 # UI layout
 
-Where every element sits on screen, per situation, so no two elements overlap. Built in phase 4, after each category has one owner addon.
+Where every element sits on screen, per situation, so no two elements overlap.
 
 ## Situations
 

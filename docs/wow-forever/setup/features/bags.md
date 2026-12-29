@@ -10,7 +10,7 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | :--- | :--- | :--- | :--- | :--- |
 | Bag window | Bags: bags, reagent bag and keyring in one window, with a takeover option | Baganator: used (category view) | – | Baganator (exception) |
 | Bank and guild bank window | Bags: bank window, guild bank | Baganator | – | Same as the bag window |
-| Custom bag sections | Bags: categories | Baganator: used (Resto, Bear, Cat, Alts, Crafting, Equipment, Keyring) | – | Same as the bag window |
+| Custom bag sections | Bags: categories | Baganator: automatic categories per gear set, plus `Tools` (Skinning Knife, fishing poles) | – | Same as the bag window |
 | Sorting | Bags: sorter | Baganator: sort by type, sort on open | – | Same as the bag window |
 | Items of all characters | Bags: alts; Loot: alt dashboard, characters window | Syndicator (data), Baganator (search and tooltips) | – | Syndicator and Baganator |
 | Bag space bar with items and vendor prices | Loot: Bag Space (used: "36/90 free") | – | – | Naowh Forever |
@@ -18,7 +18,7 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | Sell junk | Loot: Restock (sell junk), Scrap List | – | RestedXP: used (grey items except its exceptions list, plus items marked as junk); Leatrix Plus: off | RestedXP (exception) |
 | Repair, destroy cheapest junk | Loot: Restock (auto repair), Destroy Cheapest | – | RestedXP: "Delete Cheapest Junk Item" key | Naowh Forever |
 | Durability | Loot: Durability | – | ForeverBuffed: repair | Open |
-| Mail | Loot: Mail, Mail Groups | – | – | Naowh Forever |
+| Mail | Loot: Mail, Mail Groups | – | TSM: profession materials; [GearRouter](../gearrouter#mailing-gear): gear for other characters | TSM and GearRouter |
 | Bank tools | Loot: Bank Groups, Bank Marker, Bank Move | – | – | Naowh Forever |
 | Loot feed and loot alerts | Loot: Loot Feed, Loot Alert, Loot Card, Loot Session, Loot Zones | – | – | Naowh Forever |
 | Group loot rolls | Loot: Loot Rolls, Roll Bars | – | – | Naowh Forever |
@@ -34,12 +34,12 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | Setting | Value |
 | :--- | :--- |
 | Bag and bank view | Category view on at least one profile; single view on another |
-| Custom sections | Resto, Bear, Cat, Alts (Courteney's gear sets), plus Crafting, Equipment, Keyring |
+| Custom sections | `Tools` (Skinning Knife, fishing poles); gear sets get their own category by themselves |
 | Sorting | By type; sort on open on one profile |
 | Icons | Junk greyed out, unusable items marked, quality colors, equipment set border; icon size 37 |
 
 ## Decisions
 
-1. **Baganator stays the bag window.** It holds Courteney's custom sections (Resto, Bear, Cat, Alts); Syndicator stays as its data source. Naowh Bags goes off.
+1. **Baganator stays the bag window.** It shows each gear set as its own category; Syndicator stays as its data source. Naowh Bags goes off.
 2. **RestedXP sells junk.** Naowh Restock "sell junk" goes off, so two addons never sell at the same merchant.
 3. **Restock reminder stays,** but its place on screen is decided in the final layout design.

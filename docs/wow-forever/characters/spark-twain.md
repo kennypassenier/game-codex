@@ -1,6 +1,6 @@
 # Spark Twain
 
-Shaman, level 1. Enhancement.
+Shaman. Enhancement.
 
 ## Overview
 
@@ -8,7 +8,7 @@ Shaman, level 1. Enhancement.
 | :--- | :--- |
 | Class | Shaman |
 | Spec | Enhancement (chosen December 21, 2026, from the Icy Veins tier list) |
-| Level | 1 (December 21, 2026) |
+| Level and skills | On the [roster](./#roster) |
 | Primary professions | Engineering (planned) |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |

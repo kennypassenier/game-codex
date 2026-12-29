@@ -21,7 +21,7 @@ WoW Forever uses the addon restrictions of the modern client: during combat, add
 | Combo points | Available (Combo Points Bar) | Used (on the target's nameplate) | – | Blizzard target frame | Threat Plates |
 | Threat color per enemy | – | Used (core feature) | – | – | Threat Plates |
 | Threat on current target | Used (Threat bar) | Available (Threat widget) | – | – | IceHUD |
-| Threat list of the group | – | – | Used (Threat Meter, seen in game) | – | None: switch off |
+| Threat list of the group | – | – | Off since December 20, 2026 (Threat Meter) | – | None |
 | Swing timer | Available (Swing Timer) | – | Available (Swing Timer) | Blizzard Swing Timer (Advanced Options) | IceHUD, or Blizzard |
 | Debuffs on the target | Available (Target Info) | Available (Auras widget) | Available (Raid Debuffs: Sunder Armor, Faerie Fire, Demoralizing Roar and more) | – | Open |
 | Quest mobs marked | – | Used (Quest widget) | – | Questie | Threat Plates |
@@ -92,7 +92,7 @@ Each power type has its own color under IceHUD's Colors page (`PlayerHealth`, `P
 | Keeping a debuff up (Faerie Fire) | Threat Plates expiring highlight first; IceHUD Custom Bar or the Cooldown Manager as an extra | To test in game, given the combat restrictions |
 | Raids only | Naowh Raid Debuffs | Raid profile only |
 
-Naowh Aura Buffs and Naowh Druid Mana switch off: ForeverBuffed and IceHUD already do this.
+Naowh Aura Buffs and Naowh Druid Mana are off: ForeverBuffed and IceHUD already do this.
 
 ## Nameplates compared
 
@@ -114,7 +114,7 @@ Sources: [Threat Plates](https://www.curseforge.com/wow/addons/tidy-plates-threa
 
 ## Player and target portraits, and the tank as focus
 
-Today the game's own player and target frames sit under IceHUD and repeat it. As DPS I set the tank as focus: the focus frame keeps his portrait on screen, and under it the frame of his target, which I click to take his target.
+The game's own player and target frames are hidden, because IceHUD shows the same. As DPS I set the tank as focus: the focus frame keeps his portrait on screen, and under it the frame of his target, which I click to take his target.
 
 | Need | Proposal |
 | :--- | :--- |
@@ -125,7 +125,7 @@ Today the game's own player and target frames sit under IceHUD and repeat it. As
 
 ## Healing setup (proposed)
 
-Courteney will heal at level 52+ with little healing experience, so the healer layout must do as much of the work as possible. WoW Forever hides some information from addons in combat (exact health, sorting by lowest health, overhealing), so no addon can pick targets for me.
+I have little healing experience on Courteney, so the healer layout must do as much of the work as possible. WoW Forever hides some information from addons in combat (exact health, sorting by lowest health, overhealing), so no addon can pick targets for me.
 
 | Need | Candidate | Why |
 | :--- | :--- | :--- |

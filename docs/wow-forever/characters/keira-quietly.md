@@ -1,6 +1,6 @@
 # Keira Quietly
 
-Rogue, level 8. Combat.
+Rogue. Combat.
 
 ## Overview
 
@@ -8,8 +8,8 @@ Rogue, level 8. Combat.
 | :--- | :--- |
 | Class | Rogue |
 | Spec | Combat until at least 30 (chosen December 26, 2026) |
-| Level | 8 (December 21, 2026) |
-| Primary professions | Skinning 66, Mining 2 |
+| Level and skills | On the [roster](./#roster) |
+| Primary professions | Skinning, Mining |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
 | Macros | SS, Pull, Gouge Sap, Evade, Sprint Mount |
