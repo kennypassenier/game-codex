@@ -47,31 +47,50 @@ Stats, per Icy Veins: weapon damage first, then hit and expertise, Agility, crit
 
 ## Bars
 
-Nothing has to change before Garrote (14) or your first non-dagger main hand. The bars in the game were checked against this page on December 29, 2026 (level 8) and match. The later changes are **suggestions**; they are not on the bars yet.
+New layout, designed December 29, 2026. **Keira's bars in the game still have the old layout**: Gouge on key 5, and a Stealth bar that is a copy of the normal bar.
 
-### Bar 1 (keys 1–6, 7–9 clicked) – the same in and out of Stealth
+### Why it looks like this
+
+- **The mouse keeps the shared roles**: pull, interrupt, crowd control, emergency, escape and mount are where they are on every character. These are the buttons you press in a panic, so they should not differ per class. The rogue needs nothing else on Shift+F12, so moving the mount would win nothing.
+- **Bar 1 is made for the rogue.** The game swaps Bar 1 by itself in Stealth, like Cat and Bear on the druid. The old layout wasted that by showing the same spells twice. Now key 1 is always "start or go on": the opener in Stealth, Sinister Strike in the fight, with the same finger.
+- **Every spell once.** Gouge is only on F9, where the macro also does mouseover and Sap. Bar 1 keeps keys 5 and 6 free for spells of the rotation.
+- **The more often you press it, the closer it is.** Shank (every 10 seconds) gets key 5; Blade Flurry, a long cooldown, gets key 6, the furthest one.
+- **Shift is for the bigger version of the same button**: Kick and Kidney Shot both stop a cast, Gouge and Blind both take one enemy out.
+
+### Bar 1 in a fight (keys 1–6, 7–9 clicked)
 
 | Key | Now (level 8) | Later |
 | :--- | :--- | :--- |
 | 1 | SS: Sinister Strike, finds a target (macro) | – |
-| 2 `é` | Backstab (behind, dagger only) | [Open Riposte](#new-macro-open-riposte) macro from 14: opener in Stealth, Riposte in a fight |
+| 2 `é` | Backstab (behind, dagger only) | Riposte (20–22, talent) |
 | 3 | Eviscerate | – |
-| 4 | Slice and Dice (10) | – |
-| 5 | Gouge | Blade Flurry (30+); Gouge stays on F9 |
-| 6 | – | Shank (24) |
-| 7 (click) | – | Adrenaline Rush (40+) |
+| 4 | – | Slice and Dice (10) |
+| 5 | – | Shank (24) |
+| 6 | – | Blade Flurry (30–32, talent) |
+| 7 (click) | – | Expose Armor (14), for bosses |
+| 8 (click) | – | Feint (16), for groups |
 | 9 (click) | Attack | – |
 
-The Stealth bar is a separate copy: put every change on it too.
+### Bar 1 in Stealth (a separate bar)
+
+| Key | Now (level 8) | Later |
+| :--- | :--- | :--- |
+| 1 | Backstab (behind, dagger only) | Garrote (14) |
+| 2 `é` | SS: opener without a dagger | Cheap Shot (26), for a mob that hits hard |
+| 3 | Eviscerate | – |
+| 4 | – | Slice and Dice (10) |
+| 6 | – | Distract (22) |
+
+Go into Stealth to see this bar, then drag the spells onto it.
 
 ### Mouse
 
 | Button | Key | Macro | From level |
 | :--- | :--- | :--- | :--- |
-| Sniper | F6 | Pick Pocket (gold) | 4 |
+| Sniper | F6 | Pick Pocket (gold); from 40 the [Pocket Rush](#pocket-rush-f6-from-40) macro: Adrenaline Rush in a fight | 4 / 40 |
 | Thumb front | F7 | Pull: Throw or bow | 1 |
-| Thumb back | F8 | Kick (interrupt) | 12 |
-| Left front | F9 | Gouge Sap: Sap in Stealth, Gouge otherwise (mouseover) | 6 / 10 |
+| Thumb back | F8 | [Kick](#kick-f8-from-12); Shift: Kidney Shot | 12 / 30 |
+| Left front | F9 | Gouge Sap: Sap in Stealth, Gouge otherwise (mouseover); [Shift: Blind](#gouge-sap-with-blind-f9-from-34) | 6 / 10 / 34 |
 | Left back | F10 | Evade: Evasion; Shift: Vanish | 8 / 22 |
 | Scroll left | F11 | Stealth | 1 |
 | Scroll right | F12 | Sprint Mount: Sprint; Shift: mount | 10 |
@@ -80,7 +99,7 @@ The Stealth bar is a separate copy: put every change on it too.
 
 | Level | New | One mob | Several mobs |
 | :--- | :--- | :--- | :--- |
-| 8–9 | Evasion | Stealth (F11), Backstab from behind while you hold a dagger, Sinister Strike, Eviscerate at 4–5 points | One at a time; Evasion (F10) if two hit you |
+| 8–9 | Evasion | Stealth (F11), Backstab from behind (key 1 in Stealth) while you hold a dagger, Sinister Strike, Eviscerate at 4–5 points | One at a time; Evasion (F10) if two hit you |
 | 10–13 | Combat talents, Dual Wield, Slice and Dice, Sprint, Sap; Kick and Parry (12); class quest for Blade of Cunning | Sinister Strike; Slice and Dice at 1–2 points if the mob lives long enough; Eviscerate at 4–5 | Sap (F9) one, or Gouge the second; Sprint away |
 | 14–19 | Garrote and Expose Armor (14), Lockpicking quest (15) | Garrote from Stealth, then the same | Same; Evasion for two mobs |
 | 20–23 | Riposte (20–22), poisons (20), Vanish (22) | Garrote, Sinister Strike, **Riposte after every parry**, Eviscerate at 4–5 | Evasion, Slice and Dice, kill one by one; Vanish (Shift+F10) to escape |
@@ -91,7 +110,7 @@ The Stealth bar is a separate copy: put every change on it too.
 
 1. Kick a dangerous cast (F8).
 2. Riposte when it lights up.
-3. Shank when it is ready and you are **below 60 Energy**. It costs 5 and gives 15 back, cannot miss, 10-second cooldown.
+3. Shank (key 5) when it is ready and you are **below 60 Energy**. It costs 5 and gives 15 back, cannot miss, 10-second cooldown.
 4. Slice and Dice at 1–2 combo points if it is not running and the fight lasts. Skip it on a mob that is nearly dead.
 5. Eviscerate at 4–5 combo points, or earlier if it kills the mob.
 6. Otherwise Sinister Strike.
@@ -107,7 +126,7 @@ Combat keeps working after 30: Blade Flurry is the only real cleave a rogue has.
 These five are in the game (checked again December 29, 2026) and work for Combat unchanged.
 
 ```lua
--- SS (key 1, also in Stealth)
+-- SS (key 1; key 2 in Stealth until 26)
 #showtooltip Sinister Strike
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -165,21 +184,47 @@ These five are in the game (checked again December 29, 2026) and work for Combat
 
 **Test:** F12: the Sprint buff and you run faster. Shift+F12 outside: a mount; again: dismount.
 
-### New macro: Open Riposte
+### Macros for later
 
-**In Keira's macro list since December 29, 2026, not on a bar yet and not tested.** Drag it to key 2, on the normal bar and the Stealth bar, once Garrote is trained (14). Until then key 2 stays Backstab.
+**Suggestions, not in the game yet and not tested.** Make each one when you reach its level.
+
+#### Kick (F8, from 12)
 
 ```lua
--- Open Riposte (key 2)
+-- Kick (F8)
 #showtooltip
-/cast [stealth] Garrote; Riposte
+/cast [mod:shift] Kidney Shot; [@mouseover,harm,nodead][] Kick
 ```
 
-**What it does, exactly:** In Stealth, Garrote on your target. Out of Stealth, Riposte, which only works right after you parry. Until you have the Riposte talent, it does nothing out of Stealth.
+**What it does, exactly:** Kick on the enemy under the mouse, else on your target. With Shift, Kidney Shot on your target (from 30; before that Shift does nothing).
 
-**Test:** In Stealth behind a mob, press 2: Garrote (a bleed on the mob). In a fight, when Riposte lights up after a parry, press 2: Riposte hits.
+**Test:** F8 on a mob that is casting: the cast stops. From 30, with combo points, Shift+F8: the mob is stunned.
 
-From 26, change `Garrote` to `Cheap Shot` (a stun). Test: in Stealth, press 2, and the mob is stunned.
+#### Gouge Sap with Blind (F9, from 34)
+
+Replaces the text of the Gouge Sap macro.
+
+```lua
+-- Gouge Sap (F9)
+#showtooltip
+/cast [mod:shift,@mouseover,harm,nodead][mod:shift] Blind; [stealth,@mouseover,harm,nodead][stealth] Sap; [@mouseover,harm,nodead][] Gouge
+```
+
+**What it does, exactly:** With Shift, Blind on the enemy under the mouse, else on your target. Without Shift it works as before: Sap in Stealth, Gouge otherwise.
+
+**Test:** With two mobs on you, mouse on the second, Shift+F9: it wanders around blinded.
+
+#### Pocket Rush (F6, from 40)
+
+```lua
+-- Pocket Rush (F6)
+#showtooltip
+/cast [stealth,@mouseover,harm,nodead][stealth] Pick Pocket; Adrenaline Rush
+```
+
+**What it does, exactly:** In Stealth, Pick Pocket on the enemy under the mouse, else on your target. Out of Stealth, Adrenaline Rush.
+
+**Test:** In Stealth behind a humanoid, F6: the loot appears. In a fight, F6: the Adrenaline Rush buff.
 
 ## References
 
@@ -187,6 +232,7 @@ From 26, change `Garrote` to `Cheap Shot` (a stun). Test: in Stealth, press 2, a
 - Ability levels: [Conquest Capped](https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-abilities/) and [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/Rogue_abilities_(Forever)); [Shank](https://warcraft.wiki.gg/wiki/Shank)
 - Talent effects: [Conquest Capped](https://conquestcapped.com/guides/wow-forever/wow-forever-rogue-talents/)
 - Weapon skills, trainers and dual spec: [Warcraft Tavern](https://www.warcrafttavern.com/forever/guides/rogue-leveling/)
+- Rogue layouts compared for the bars: [RogueKit](https://github.com/derekross/roguekit) (Stealth bar with openers), [Warcraft Maps](https://warcraftmaps.com/guides/keybinds)
 - Weapon speed: [Timesaver](https://timesaver.gg/blog/wow-forever-rogue-leveling-weapons)
 
 ## Related

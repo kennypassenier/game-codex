@@ -12,7 +12,7 @@ Rogue. Combat.
 | Primary professions | Skinning, Mining |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
-| Macros | SS, Pull, Gouge Sap, Evade, Sprint Mount; Open Riposte ready for 14 |
+| Macros | SS, Pull, Gouge Sap, Evade, Sprint Mount |
 
 ## Playbook
 
@@ -24,9 +24,13 @@ Why Combat: my choice for the levels up to at least 30. It is the simplest rogue
 
 - [x] Choose a second primary profession: Mining
 - [ ] Level 10: follow the `Combat` build in Naowh
-- [ ] Level 10: Slice and Dice on key 4 (normal and Stealth bar)
-- [ ] Level 12: Kick on F8
-- [ ] Level 14: drag the Open Riposte macro (already made) to key 2 (normal and Stealth bar)
+- [ ] Now: new [bar layout](../playbooks/combat-rogue#bars) in the game (Gouge off key 5, openers on the Stealth bar, delete the Open Riposte macro)
+- [ ] Level 10: Slice and Dice on key 4 (both bars)
+- [ ] Level 12: Kick macro on F8
+- [ ] Level 14: Garrote on key 1 of the Stealth bar
+- [ ] Level 20–22: Riposte on key 2
+- [ ] Level 24: Shank on key 5
+- [ ] Level 26: Cheap Shot on key 2 of the Stealth bar
 - [ ] Level 30: stay Combat or reset to Subtlety (Hemorrhage)
 - [x] Mouse map, keybinds and macros (December 21, 2026)
 
@@ -41,4 +45,4 @@ The macros exactly as they are in the game (checked December 29, 2026), with the
 | Gouge Sap | F9 |
 | Evade | F10 |
 | Sprint Mount | F12 (Shift: mount) |
-| Open Riposte | Not on a bar yet; key 2 from level 14 |
+| Open Riposte | On no bar; not needed any more, can be deleted |

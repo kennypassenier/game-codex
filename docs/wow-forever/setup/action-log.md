@@ -224,3 +224,5 @@ Close WoW and copy the backup's `WTF` folder back over `_forever_\WTF`.
 ## December 29, 2026
 
 Keira (in game): bars, keys and macros compared with the [Combat Rogue](../playbooks/combat-rogue) page, nothing on the bars had to change. Added the character macro Open Riposte, not on a bar yet. Undo: delete it in the macro window.
+
+Later that day: a new bar layout for Keira was designed on the [Combat Rogue](../playbooks/combat-rogue#bars) page (openers on the Stealth bar, Gouge only on F9). Only the page changed, not the game. It makes the Open Riposte macro unnecessary.

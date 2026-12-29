@@ -39,6 +39,10 @@ Final build per Icy Veins: 12/8/31 (Assassination/Combat/Subtlety); its text als
 
 ## Bars
 
+::: tip Layout since December 29, 2026
+The [Combat Rogue bars](./combat-rogue#bars) now use the Stealth bar for openers only and keep Gouge on F9 alone. If Keira goes Subtlety, do the same here: Ambush or Garrote on key 1 of the Stealth bar, Rupture on key 5, and no Opener macro. The table below is the older idea.
+:::
+
 ### Bar 1 (keys 1–6, 7–9 clicked) – the same in and out of Stealth
 
 | Key | Spell | Later |
