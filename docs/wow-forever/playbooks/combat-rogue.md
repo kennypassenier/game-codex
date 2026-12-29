@@ -47,7 +47,7 @@ Stats, per Icy Veins: weapon damage first, then hit and expertise, Agility, crit
 
 ## Bars
 
-New layout, designed December 29, 2026. **Keira's bars in the game still have the old layout**: Gouge on key 5, and a Stealth bar that is a copy of the normal bar.
+New layout, designed December 29, 2026, and **in the game since level 10** (read back the same day).
 
 ### Why it looks like this
 
@@ -59,12 +59,12 @@ New layout, designed December 29, 2026. **Keira's bars in the game still have th
 
 ### Bar 1 in a fight (keys 1–6, 7–9 clicked)
 
-| Key | Now (level 8) | Later |
+| Key | Now (level 10) | Later |
 | :--- | :--- | :--- |
 | 1 | SS: Sinister Strike, finds a target (macro) | – |
 | 2 `é` | Backstab (behind, dagger only) | Riposte (20–22, talent) |
 | 3 | Eviscerate | – |
-| 4 | – | Slice and Dice (10) |
+| 4 | Slice and Dice | – |
 | 5 | – | Shank (24) |
 | 6 | – | Blade Flurry (30–32, talent) |
 | 7 (click) | – | Expose Armor (14), for bosses |
@@ -73,13 +73,16 @@ New layout, designed December 29, 2026. **Keira's bars in the game still have th
 
 ### Bar 1 in Stealth (a separate bar)
 
-| Key | Now (level 8) | Later |
+| Key | Now (level 10) | Later |
 | :--- | :--- | :--- |
-| 1 | Backstab (behind, dagger only) | Garrote (14) |
-| 2 `é` | SS: opener without a dagger | Cheap Shot (26), for a mob that hits hard |
+| 1 | SS | Garrote (14) |
+| 2 `é` | Backstab (behind, dagger only) | Cheap Shot (26), for a mob that hits hard |
 | 3 | Eviscerate | – |
-| 4 | – | Slice and Dice (10) |
+| 4 | Slice and Dice | – |
 | 6 | – | Distract (22) |
+| 9 (click) | Attack | – |
+
+Sinister Strike stays on key 1 until Garrote, because Backstab does nothing with the sword Keira wears.
 
 Go into Stealth to see this bar, then drag the spells onto it.
 
@@ -99,7 +102,7 @@ Go into Stealth to see this bar, then drag the spells onto it.
 
 | Level | New | One mob | Several mobs |
 | :--- | :--- | :--- | :--- |
-| 8–9 | Evasion | Stealth (F11), Backstab from behind (key 1 in Stealth) while you hold a dagger, Sinister Strike, Eviscerate at 4–5 points | One at a time; Evasion (F10) if two hit you |
+| 8–9 | Evasion | Stealth (F11), Backstab from behind (key 2) while you hold a dagger, Sinister Strike, Eviscerate at 4–5 points | One at a time; Evasion (F10) if two hit you |
 | 10–13 | Combat talents, Dual Wield, Slice and Dice, Sprint, Sap; Kick and Parry (12); class quest for Blade of Cunning | Sinister Strike; Slice and Dice at 1–2 points if the mob lives long enough; Eviscerate at 4–5 | Sap (F9) one, or Gouge the second; Sprint away |
 | 14–19 | Garrote and Expose Armor (14), Lockpicking quest (15) | Garrote from Stealth, then the same | Same; Evasion for two mobs |
 | 20–23 | Riposte (20–22), poisons (20), Vanish (22) | Garrote, Sinister Strike, **Riposte after every parry**, Eviscerate at 4–5 | Evasion, Slice and Dice, kill one by one; Vanish (Shift+F10) to escape |
@@ -123,10 +126,10 @@ Combat keeps working after 30: Blade Flurry is the only real cleave a rogue has.
 
 ## Macros
 
-These five are in the game (checked again December 29, 2026) and work for Combat unchanged.
+These five are in the game (checked again December 29, 2026) and work for Combat unchanged. Kick is there too, see [below](#kick-f8-from-12).
 
 ```lua
--- SS (key 1; key 2 in Stealth until 26)
+-- SS (key 1; also in Stealth until Garrote at 14)
 #showtooltip Sinister Strike
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -186,9 +189,11 @@ These five are in the game (checked again December 29, 2026) and work for Combat
 
 ### Macros for later
 
-**Suggestions, not in the game yet and not tested.** Make each one when you reach its level.
+**Suggestions, not tested.** Only Kick is in the game already; make the others when you reach their level.
 
 #### Kick (F8, from 12)
+
+In the game and on F8 since level 10; the button does nothing until Kick is learned at 12.
 
 ```lua
 -- Kick (F8)

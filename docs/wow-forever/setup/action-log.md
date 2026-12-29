@@ -226,3 +226,5 @@ Close WoW and copy the backup's `WTF` folder back over `_forever_\WTF`.
 Keira (in game): bars, keys and macros compared with the [Combat Rogue](../playbooks/combat-rogue) page, nothing on the bars had to change. Added the character macro Open Riposte, not on a bar yet. Undo: delete it in the macro window.
 
 Later that day: a new bar layout for Keira was designed on the [Combat Rogue](../playbooks/combat-rogue#bars) page (openers on the Stealth bar, Gouge only on F9). Only the page changed, not the game. It makes the Open Riposte macro unnecessary.
+
+At level 10 the layout went into the game: Slice and Dice on key 4 of both bars, a new Kick macro on F8. Sinister Strike stays on key 1 in Stealth until Garrote (14). Equipped Gladius in the off hand and Balanced Throwing Dagger. Undo: drag the two buttons off, delete the Kick macro.

@@ -10,7 +10,7 @@ My WoW Forever characters, their professions and their role in the setup. Each a
 | [Shania Gooris](./shania-gooris) | Hunter | 30 | Skinning 218, Leatherworking 222 | First Aid 72, Fishing 8 | Leatherworking |
 | [Laura Tesoro](./laura-tesoro) | Mage | 15 | Skinning 96, Tailoring 150 | First Aid 56 | Tailoring |
 | [Flip Kowlier](./flip-kowlier) | Warrior | 20 | Mining 18, Blacksmithing 150 | First Aid 86, Cooking 10 | Blacksmithing |
-| [Keira Quietly](./keira-quietly) | Rogue | 8 | Skinning 66, Mining 2 | – | Combat (until at least 30); gathers |
+| [Keira Quietly](./keira-quietly) | Rogue | 10 | Skinning 66, Mining 2 | – | Combat (until at least 30); gathers |
 | [Spark Twain](./spark-twain) | Shaman | 1 | – (planned: Engineering) | – | Enhancement; Engineering |
 | [Pray Romano](./pray-romano) | Priest | 1 | – (planned: Herbalism, Alchemy) | – | Shadow; Alchemy |
 | [Aura Dern](./aura-dern) | Paladin | 1 | – | – | Retribution |

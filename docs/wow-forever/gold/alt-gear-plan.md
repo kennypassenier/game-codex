@@ -137,7 +137,7 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 | Level | Main hand | Damage, speed | DPS | Off hand | Low | Average |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 8 | Shared one-hander with Fiery Weapon | | | From 10: Blade of Cunning (class quest) | shared | |
-| 9 | Enamelled Broadsword (bought December 29, 2026) | 12–23, 2.40 | 7.3 | – | 69s | |
+| 9 | Enamelled Broadsword (bought December 29, 2026) | 12–23, 2.40 | 7.3 | From 10: Gladius (3.8 DPS); from 15: Hook Dagger of Stamina (10 DPS), both in the bags | 69s | |
 | 9+ | Hammer of Orgrimmar, quest Hidden Enemies in Ragefire Chasm | 25–47, 2.90 | 12.4 | Shared one-hander | free | |
 | 20 | **Diamond Hammer** (+3 Strength, +4 Stamina) | 28–53, 2.50 | 16.2 | Shared one-hander | 3g | 4g 36s |
 | 29 | **Zealot Blade** | 43–81, 2.80 | 22.1 | Diamond Hammer | 3g 70s | 3g 78s |
