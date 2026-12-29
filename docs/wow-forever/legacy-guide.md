@@ -24,26 +24,28 @@ Perks, challenges and point totals were read in the game on December 28, 2026; s
 
 ## Where the account stands
 
-**7 points** on the evening of December 28, 2026. Read in the Legacy window earlier that day: Druid 25, 45 and 60 (Courteney) and Hunter 25 (Shania). Added since, one point each for skill 150: Tailoring (Laura), Leatherworking (Shania) and Blacksmithing (Flip). None are spent on Courteney.
+**8 points** on December 29, 2026: Druid 25, 45 and 60 (Courteney), Hunter 25 (Shania), and skill 150 in Tailoring (Laura), Leatherworking (Shania) and Blacksmithing (Flip). The eighth is most likely Leatherworking 225: Shania was at 222 in the last saved addon data.
 
 | Close to a point | Now | Goal |
 |---|---|---|
-| Shania, Leatherworking | 150 | 225 (level is high enough) |
 | Flip, Blacksmithing | 150 | 225 (level is high enough, but expensive) |
 | Flip, level | 20 | 25 |
 | Courteney, Novice Spelunker | 3 of 6 dungeons | Shadowfang Keep, Ruins of Lordaeron and The Deadmines left |
 | Courteney, Experienced Spelunker | 1 of 10 (Krol'dok Stronghold) | See the [dungeon lists](./legacy#dungeon-lists) |
 | Courteney, Master Spelunker | 3 of 17 (Zul'Farrak, Maraudon, Atal'Hakkar) | See the [dungeon lists](./legacy#dungeon-lists) |
 
-## What to spend now, with 4 points
+## What to spend now, with 8 points
 
-Each step is the start of that character's final build, so nothing is lost when more points arrive.
+Every pick is part of that character's build below, so nothing has to be reset when more points arrive.
 
-| Character | Spend | What you get today |
-|---|---|---|
-| Courteney | Bountiful Harvest 4 | 80% more likely to find Scarce materials |
-| Laura | The Quick and the Dead 2, Gourmand 2 | Little: this is the road to Reagent Economy at 11 points |
-| Shania, Flip, Keira, Spark, Grim, Aura, Pray | Thrill of Adventure 4 | 4% health and mana back per killing blow, outside dungeons |
+| Character | Spend | Why | Why not the rest |
+|---|---|---|---|
+| Courteney | Bountiful Harvest 5, Working Overtime 3 | Twice the chance of Scarce materials, and faster Herbalism, Cooking and First Aid. All of them must reach 300 for the daily essences of Dedicated Study | Adventure is mostly for leveling. Resourcefulness suits a raider, not a gatherer |
+| Laura | The Quick and the Dead 2, Gourmand 3, Reinforce 3 | The road to Reagent Economy: Reinforce 5 at 10 points, then the perk at 11 | Leveling perks first would cost a reset of about 10 gold later |
+| Shania, Spark, Grim, Aura, Pray | Thrill of Adventure 5, Well Rested 3 | They use mana, so they gain twice from Thrill: 5% health and mana per killing blow | Working Overtime saves less than the reset costs: a craft to 150 is only 2 to 6 gold |
+| Flip, Keira | Well Rested 5, Talented 3 | No mana, so Thrill only does half its work. Three extra talent points help in every fight | As above. If Thrill already has points: finish Thrill 5, then Well Rested. The build ends the same at 15 points |
+
+Thrill first or Talented first is my own judgement; [Method](https://www.method.gg/wow-forever/the-best-way-to-spend-your-legacy-points-in-wow-forever-best-legacy-talent-builds) calls the two hard to compare.
 
 ::: info Untested on hunters and warlocks
 The tooltip of Thrill of Adventure says "each time you deliver the killing blow". Whether a killing blow by a pet counts is not in the sources. Test: let the pet finish an enemy and look for the regeneration.
@@ -53,18 +55,18 @@ The tooltip of Thrill of Adventure says "each time you deliver the killing blow"
 
 This is the only number that matters for the perks. Everything above 16 only unlocks the cosmetic rewards at 15, 25, 40 and 55 points (Innkeeper Wiley, Ratchet).
 
-The shortest route, counted from 4 points (step 1 is half done: Laura, Shania and Flip are at 150). Skill 150 needs character level 10 and skill 225 needs level 20 ([training tiers](./professions#training-tiers)), so professions are quicker than levels.
+The shortest route from 8 points. Skill 150 needs character level 10 and skill 225 needs level 20 ([training tiers](./professions#training-tiers)), so professions are quicker than levels.
 
 | Step | Points | Account total | Gold |
 |---|---|---|---|
-| 1. Six crafting professions to 150: Tailoring (Laura), Leatherworking (Shania), Blacksmithing (Flip), Alchemy (Pray), Enchanting (Grim), Engineering (Spark). Pray, Grim and Spark first need level 10 | 6 | 10 | about 35g |
-| 2. Flip to level 25 | 1 | 11: Laura can take Reagent Economy | – |
-| 3. Laura to level 25 | 1 | 12 | – |
-| 4. Courteney: the last three dungeons of Novice Spelunker | 1 | 13 | – |
-| 5. Alchemy (Pray) to 225, once Pray is level 20 | 1 | 14 | about 4g |
-| 6. Leatherworking and Tailoring to 225 | 2 | 16 | about 33g and 51g |
+| 1. Flip to level 25 | 1 | 9 | – |
+| 2. Laura to level 25 | 1 | 10 | – |
+| 3. Courteney: the last three dungeons of Novice Spelunker | 1 | 11: Laura can take Reagent Economy | – |
+| 4. Alchemy (Pray), Enchanting (Grim) and Engineering (Spark) to 150, from level 10 | 3 | 14 | about 2g, 4g and 6g |
+| 5. Alchemy (Pray) to 225, from level 20 | 1 | 15 | about 4g |
+| 6. Tailoring (Laura) to 225, from level 20 | 1 | 16 | about 51g |
 
-Step 6 is not wasted gold: it is on the way to the Mooncloth and Refined Deeprock Salt cooldowns. Cheaper points instead of step 6: Enchanting and Engineering to 225 (about 8g and 12g, at level 20), every other class to level 25 (Keira, Spark, Grim, Aura, Pray; 1 point each, no gold), or Onyxia with a raid. Leave Blacksmithing at 150 for now: 225 costs another 50g and it has no cooldown that earns it back.
+The order of steps 1 to 4 does not matter. Step 6 is on the way to the Mooncloth cooldown. Cheaper points instead of step 6: Enchanting and Engineering to 225 (about 8g and 12g, at level 20), every other class to level 25 (Keira, Spark, Grim, Aura, Pray; 1 point each, no gold), or Onyxia with a raid. Leave Blacksmithing at 150 for now: 225 costs another 50g and it has no cooldown that earns it back.
 
 Prices of December 28, 2026, from [Profession costs](./gold/profession-costs). Each amount covers only that step.
 
@@ -86,6 +88,8 @@ For a character that is still leveling.
 | 2 | Well Rested | 5 | 10 | More rested XP, faster. Needed for Talented |
 | 3 | Talented | 5 | 15 | Talent points from level 5 instead of 10: up to 5 extra talent points during the whole leveling, capped at 51 at 60 |
 | 4 | Field Medicine | 1 | 16 | Shorter Recently Bandaged |
+
+For a class without mana (Flip, Keira), buy steps 2 and 3 before step 1.
 
 At level 60, respec once to build C or D (see the warning on Talented above).
 
@@ -171,7 +175,7 @@ Steps:
 
 | Item | Value |
 |---|---|
-| Profession challenges | Leatherworking 150 (done), 225, 300 (now 150) |
+| Profession challenges | Leatherworking 150 (done), 225, 300 (now 222 or higher) |
 | Build | **A** while leveling (crafter variant if Leatherworking gets the focus), **D** at 60 |
 
 Steps:
