@@ -4,6 +4,32 @@
     "wow-forever/gold/professions-plan.md": "b31194db9cae",
     "wow-forever/legacy.md": "ac9fad29f33b"
   },
+  "wow-forever/characters/aura-dern.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
+  "wow-forever/characters/courteney-ox.md": {
+    "wow-forever/characters/index.md": "209efe152413",
+    "wow-forever/setup/features/gear.md": "3c81d49f1a06",
+    "wow-forever/setup/gearrouter.md": "4d751591baa1"
+  },
+  "wow-forever/characters/flip-kowlier.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
+  "wow-forever/characters/grim-burton.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
+  "wow-forever/characters/laura-tesoro.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
+  "wow-forever/characters/pray-romano.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
+  "wow-forever/characters/shania-gooris.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
+  "wow-forever/characters/spark-twain.md": {
+    "wow-forever/characters/index.md": "209efe152413"
+  },
   "wow-forever/fishing.md": {
     "wow-forever/gold/profession-costs.md": "0666718fb6cf",
     "wow-forever/gold/professions-plan.md": "b31194db9cae"
@@ -11,8 +37,18 @@
   "wow-forever/gold/checked-methods.md": {
     "wow-forever/gold/tsm-setup.md": "df55b39a51a6"
   },
+  "wow-forever/gold/professions-plan.md": {
+    "wow-forever/characters/index.md": "209efe152413",
+    "wow-forever/gold/profession-costs.md": "0666718fb6cf"
+  },
+  "wow-forever/legacy-guide.md": {
+    "wow-forever/characters/index.md": "209efe152413",
+    "wow-forever/gold/profession-costs.md": "0666718fb6cf",
+    "wow-forever/gold/professions-plan.md": "b31194db9cae",
+    "wow-forever/legacy.md": "ac9fad29f33b"
+  },
   "wow-forever/playbooks/index.md": {
-    "wow-forever/characters/index.md": "f1429a80e1ba",
+    "wow-forever/characters/index.md": "209efe152413",
     "wow-forever/controls/keybind-scheme.md": "edeb70c21cf7"
   },
   "wow-forever/pvp.md": {
