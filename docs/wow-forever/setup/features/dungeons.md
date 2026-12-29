@@ -42,8 +42,7 @@ Read from each addon's own files on December 20, 2026.
 | Addon | What it does |
 | :--- | :--- |
 | Naowh Forever: Dungeon Journal | Every dungeon's bosses, loot and quests |
-| Forever Dungeon Routes | Map of every WoW Forever dungeon and raid: routes, boss order, notes, boss positions; bosses tick themselves off; own routes |
-| Attune | Made by a WoW Forever player and kept up to date for Forever (version 16001-52): every quest chain to unlock or finish a dungeon or raid (for example Blackmaw Hold, Alcaz Prison, Shaper's Terrace, Maraudon, Blackrock Depths), the Dungeon Set 2 upgrade chain per class, class quests; shows each step as done, in progress or still to do, which steps are inside a dungeon, and rewards; guild progress badges |
+| Attune | Made by a WoW Forever player and kept up to date for Forever (version 16001-54): every quest chain to unlock or finish a dungeon or raid (for example Blackmaw Hold, Alcaz Prison, Shaper's Terrace, Maraudon, Blackrock Depths), the Dungeon Set 2 upgrade chain per class, class quests; shows each step as done, in progress or still to do, which steps are inside a dungeon, and rewards; guild progress badges |
 | Naowh Forever: Raid Tools | Boss reminders on screen and spoken, marker bar, raid cooldowns (who has which defensive, taunt or interrupt ready), kick rotation, Power Infusion and Innervate requests, raid shopping lists, boss shield and power bars |
 
 ## Who does what
@@ -51,7 +50,7 @@ Read from each addon's own files on December 20, 2026.
 | Function | Owner |
 | :--- | :--- |
 | Dungeon journal | Naowh Forever |
-| Routes and boss order | Forever Dungeon Routes (no overlap) |
+| Dungeon maps and boss positions | OpenMap; Forever Dungeon Routes, which also had routes, is no longer installed |
 | Attunements | Attune (no overlap found) |
 | Boss reminders, markers, raid cooldowns, raid shopping list | Naowh Forever: Raid Tools |
 | Report after a run | Naowh Dungeon Journal: Runs, plus Blizzard's Damage Meter overall session |
@@ -65,6 +64,7 @@ Read from each addon's own files on December 20, 2026.
 | Run report: Naowh Runs plus Blizzard's Damage Meter overall session | Proposed |
 | Blizzard's Damage Meter in game | On since December 20, 2026 |
 | Naowh Dungeon Journal; Forever Dungeon Journal removed | Done December 20, 2026 |
-| Forever Dungeon Routes and Attune stay | Proposed |
+| Forever Dungeon Routes | No longer installed (seen December 29, 2026) |
+| Attune stays | Proposed |
 
 Sources: [Forever Meter](https://www.curseforge.com/wow/addons/forever-meter), [Rival Damage and Threat Meter](https://www.curseforge.com/wow/addons/rival-damage-meter).

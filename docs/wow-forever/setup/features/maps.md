@@ -19,7 +19,7 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | Transport departure times | QoL: Transport schedule, times, rides | Shortest Path Forever (live departure times) | Naowh Forever |
 | Best order of quest turn-ins | – | [TurnInRoute](../own-addons#turninroute) (own addon), with travel times from Shortest Path Forever | TurnInRoute |
 | Route planning across the world | – | Shortest Path Forever: walking paths, flights, boats, lifts, tram, portals, minimap trail | Shortest Path Forever |
-| Dungeon entrances, maps and bosses | – | Leatrix Maps (removed); OpenMap (used); Forever Dungeon Routes | See the dungeons area |
+| Dungeon entrances, maps and bosses | – | Leatrix Maps (removed); OpenMap (used) | OpenMap; see the [dungeons area](./dungeons) |
 | Town map: mailboxes, spirit healers, travel | QoL: Town Map, Town Mailboxes, Town Spirit Healers, Town Travel | Leatrix Maps: spirit healers (removed) | Naowh Forever |
 | One stitched world map | – | OpenMap | OpenMap |
 | Map size and fade | QoL: Map Size | Leatrix Maps: no map fade (removed) | Naowh Forever |

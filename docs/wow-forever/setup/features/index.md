@@ -30,13 +30,13 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | :--- | :--- | :--- |
 | [Combat](./combat) | IceHUD, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
 | [Chat and social](./chat) | Chattynator, Naowh Forever: Chat Zones, Trade Filter, Who Zones; Leatrix Plus | <Badge type="warning" text="Draft" /> |
-| [Questing and leveling](./questing) | Questie, RestedXP Guides, TurnInRoute, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
+| [Questing and leveling](./questing) | Questie, RestedXP Guides with Free Guides and Missed Quests, TurnInRoute, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
 | [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
 | [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
 | [Auction house and gold](./auction) | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="warning" text="Draft" /> |
 | [Professions](./professions) | Naowh Forever: Professions and QoL, Professional Help, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
 | [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearRouter for the other characters | <Badge type="warning" text="Draft" /> |
-| [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Forever Dungeon Routes, Attune | <Badge type="warning" text="Draft" /> |
+| [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Attune, OpenMap | <Badge type="warning" text="Draft" /> |
 | [Interface and quality of life](./interface) | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, LayerSwap, BugSack, DialogueUI, Hunter Ammo Forever | <Badge type="warning" text="Draft" /> |
 
 ## All addons at a glance
@@ -52,6 +52,7 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 | ForeverBuffed | Stays | Combat |
 | GlowingBars | Stays | Combat |
 | RestedXP Guides | Stays | Questing |
+| Free Guides (RXP_RivergladesRoutes), RestedXP Missed Quests | Installed beside RestedXP | Questing |
 | Questie, QuestieDB | Stay (tracker; map icons off) | Questing |
 | DialogueUI | Stays | Questing |
 | What's Training? (and Recipe Sources) | Removed December 20, 2026 | Questing |
@@ -74,7 +75,8 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 | Hunter Ammo Forever | Stays | Interface |
 | GearQuest Forever (and class modules) | Removed December 20, 2026 | Gear |
 | Forever Dungeon Journal | Removed December 20, 2026 | Dungeons |
-| Forever Dungeon Routes, Attune | Stay | Dungeons |
+| Attune | Stays | Dungeons |
+| Forever Dungeon Routes | No longer installed (seen December 29, 2026) | Dungeons |
 
 ## Role switch
 
@@ -104,6 +106,6 @@ A layout or profile named `test` is renamed to `Personal`; this applies to the E
 | :--- | :--- | :--- |
 | Profiles | IceHUD, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Every character uses `Personal`; variants follow the naming rule below |
 | Account-wide only | Leatrix Plus, BlizzMove, BugSack, BugGrabber, DialogueUI, LayerSwap, MinimapButtonButton, Hunter Ammo Forever, Syndicator, TSM App Helper | One setting for every character automatically |
-| Account-wide plus character data | GearRouter, TurnInRoute, Professional Help, ForeverBuffed, GlowingBars, Plumber, Forever Dungeon Routes, Attune, Auctionator | Settings shared; per character only progress or small choices |
+| Account-wide plus character data | GearRouter, TurnInRoute, Professional Help, ForeverBuffed, GlowingBars, Plumber, RestedXP Missed Quests, Attune, Auctionator | Settings shared; per character only progress or small choices |
 
 Read from each addon's code and `.toc` file on December 19, 2026; the exact profile options per addon are checked when it is set up.

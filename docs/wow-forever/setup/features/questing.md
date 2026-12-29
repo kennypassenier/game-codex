@@ -11,6 +11,7 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | Function | RestedXP Guides | Questie | Naowh Forever | Other | Owner |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Step-by-step leveling guide | Used | – | – | – | RestedXP |
+| Quests the route still needs but I dropped, and quest items to keep | [Missed Quests](#restedxp-extras) | – | – | – | RestedXP Missed Quests |
 | Quest givers and objectives on map and minimap | Available (waypoints, arrow) | Used: switch map and minimap icons off | Available (Discovery: quest givers, objectives, minimap; Tracked Quests Only off) | – | Naowh Forever |
 | Quest tracker | Guide window shows the current steps | Used | – | Blizzard tracker | Questie |
 | Accept and turn in quests automatically | Used | Available (Auto module) | Available (QoL: Quest Automation; state to check in game) | Leatrix Plus: off | RestedXP |
@@ -41,6 +42,19 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | RestedXP | Tips, item upgrades, vendor treasures, XP step skipping, leveling report | On |
 | Leatrix Plus | Automate quests, automate gossip | Off (sub-options still set to On) |
 | Leatrix Plus | Faster looting, square minimap | On |
+
+## RestedXP extras
+
+Two separate addons that build on RestedXP Guides. Read from their own files on December 29, 2026.
+
+| Addon | What it does | Use |
+| :--- | :--- | :--- |
+| Free Guides (`RXP_RivergladesRoutes`) | Routes for both factions from 20 to 60 (Riverglades to Mount Hyjal), plus preparation for the Sunken Temple quests | RestedXP menu, Free Guides, pick the level range |
+| RestedXP Missed Quests | Lists quests the route still expects and that are not in the log; warns before abandoning such a quest or deleting an item the route needs | `/rxpm` opens the window; `/rxpm items` lists the items in the bags that quests still need |
+
+Clicking a quest in the `/rxpm` window prints its coordinates in chat. It only sets a waypoint with TomTom, which is not installed.
+
+`/rxpm items` is a quick check before clearing quest items out of the bags. It follows the RestedXP route and the current quest log, so it says nothing about other quests.
 
 ## The tracker takes half the screen
 
