@@ -6,11 +6,11 @@ State as of December 29, 2026.
 
 | Addon | Job | Command | In the game | Newest in the repo |
 | :--- | :--- | :--- | :--- | :--- |
-| [GearRouter](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.5 | 0.4.6 |
+| [GearRouter](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.7 (after a game restart) | 0.4.7 |
 | TurnInRoute | Shortest route along all finished quests | `/turnin` | 0.2.0 | 0.2.1 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.2.0 | 0.3.0 |
 
-The newer versions only split the code into more files and work the same. New files need a game restart, so they are installed when WoW is closed.
+The newer versions of TurnInRoute and Professional Help only split the code into more files and work the same. New files need a game restart, so they are installed when WoW is closed.
 
 ## TurnInRoute
 
