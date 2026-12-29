@@ -39,7 +39,7 @@ Which addon owns which job is on [Addon features](./features/).
 | Quality of life | DialogueUI | 1.0.7 e | – | Yes | Replaces the quest dialog window |
 | Quality of life | BlizzMove | v3.8.9 | BlizzMove_Debug (on demand) | Yes | Makes Blizzard windows movable |
 | Suite | NaowhForever | 3.2.0 | Bags, BiS List, Combat, Discovery, Dungeon Journal, The Market, Professions, QoL, Raid Tools, Training Planner, Utilities, plus data modules on demand | Yes | Overlaps with many addons above; modules can be switched off under Settings > Modules |
-| Own | [GearRouter](./gearrouter) | 0.4.7 | – | Yes | Needs Naowh Forever's stat weights |
+| Own | [GearRouter](./gearrouter) | 0.4.8 | – | Yes | Needs Naowh Forever's stat weights |
 | Own | [TurnInRoute](./own-addons#turninroute) | 0.2.0 | – | Yes | Needs Shortest Path Forever |
 | Own | [Professional Help](./own-addons#professional-help) | 0.2.0 | – | Yes | Uses Naowh Forever's recipe data and TSM prices |
 | Chat | Chattynator | 250 | – | Yes | Added December 20, 2026 |

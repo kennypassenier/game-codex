@@ -6,7 +6,7 @@ State as of December 29, 2026.
 
 | Addon | Job | Command | In the game | Newest in the repo |
 | :--- | :--- | :--- | :--- | :--- |
-| [GearRouter](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.7 (after a game restart) | 0.4.7 |
+| [GearRouter](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.8 (after a game restart) | 0.4.8 |
 | TurnInRoute | Shortest route along all finished quests | `/turnin` | 0.2.0 | 0.2.1 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.2.0 | 0.3.0 |
 

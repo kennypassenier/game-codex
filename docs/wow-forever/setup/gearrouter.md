@@ -29,14 +29,14 @@ Naowh can't do this: its "Plan for Other Characters" only weighs gear the alt ca
 | Nobody | **Sell** |
 | Nobody clearly, and one can't be assessed | **To decide**, with "can't assess" |
 
-A suggestion is not my choice: check it before clicking Send. To refuse it, open the item and tick "Don't mail it". Since 0.4.7; before that, suggestions were not marked in the mail panel and the holder's own gain was ignored.
+A suggestion is not my choice: check it before clicking Send. To refuse it, click **Don't mail** beside the item in the mail panel; **Undo** puts the last one back. Since 0.4.7; before that, suggestions were not marked in the mail panel and the holder's own gain was ignored.
 
 ## Mailing gear
 
 1. In `/grt`, open the BoE items and choose who gets each item. It moves to that character's tab, which also shows what is already in the mail.
 2. Open a mailbox. The panel is attached to the TSM or classic mail window and closes with it.
 3. With TSM, stay on its **Inbox** tab: its Send tab takes over attached items.
-4. Look at the lines marked **suggestion**, then click **Send** per character. Send mails picks and suggestions together.
+4. Look at the lines marked **suggestion**, click **Don't mail** on what should stay, then click **Send** per character. Send mails picks and suggestions together.
 
 ## How it is built
 
