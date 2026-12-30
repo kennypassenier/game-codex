@@ -53,6 +53,7 @@ They work in the open world and in dungeons, not in raids. See [World buffs for 
 
 - Horde: Mon'ye, Cleft of Shadows, Orgrimmar (46, 54). Collections open with `Shift+P` and are account-wide.
 - An appearance unlocks when the item becomes soulbound or is sold to a vendor. In a group you also get it when the item is rolled on, even if you lose. A finished quest unlocks every reward option.
+- Until level 60 a look cannot have a higher item level than the item you wear in that slot. The armor type must match too. Every slot can be hidden, and the first outfit change on each character is free ([ForeverChanges](https://foreverchanges.pro/transmog)).
 - Two outfit slots are free. The look belongs to the slot, so it stays when you change gear.
 
 ## References
