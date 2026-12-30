@@ -6,99 +6,80 @@ Everything shown during a fight: health and power, target, cast bars, combo poin
 WoW Forever uses the addon restrictions of the modern client: during combat, addons can see and act on less information, especially about buffs and debuffs. WeakAuras does not work for this reason. The game has its own Cooldown Manager (`/cdm`), Damage Meter and Swing Timer instead, switched on under Advanced Options and placed with Edit Mode. Source: [Icy Veins, October 30, 2026](https://www.icy-veins.com/wow-forever/news/no-weakauras-in-wow-forever-heres-what-to-use-instead/).
 :::
 
-::: info New layout on trial since December 30, 2026
-Forever Unit Frames replaces IceHUD for the player, target, party and focus frames, cast bars, combo points and threat bar. The rows about IceHUD below describe the setup before the trial; they are rewritten once the new layout is approved. What changed: [action log](../action-log#december-30-2026).
-:::
-
 ## Who does what
 
 **Used** means switched on in my saved settings. **Available** means the addon has the feature, but it is off or its state is not recorded.
 
-| Function | IceHUD | Threat Plates | Naowh Forever: Combat | Other | Owner |
+| Function | Forever Unit Frames | Threat Plates | Naowh Forever: Combat | Other | Owner |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Own health and mana | Used (arcs around the character) | – | – | Blizzard player frame | IceHUD |
-| Druid mana while in a form | Available (Player Alt Mana: shows mana while shapeshifted) | – | Available (Druid Mana) | – | IceHUD |
-| Target health and mana | Used | Used (nameplate) | – | Blizzard target frame | IceHUD + nameplate |
-| Cast bars | Used (own and target) | Available (on nameplates) | – | Blizzard cast bar | IceHUD |
-| Cooldowns and buffs to watch | Available (Custom Bar for an aura, Custom CD Bar for a cooldown) | – | – | Blizzard Cooldown Manager; GlowingBars highlights ready cooldowns | Blizzard Cooldown Manager + GlowingBars; IceHUD custom bars to test |
-| Global cooldown | Used | – | – | – | IceHUD |
-| Combo points | Available (Combo Points Bar) | Used (on the target's nameplate) | – | Blizzard target frame | Threat Plates |
+| Own health and power | Used (player frame with portrait) | – | – | Blizzard player frame | Forever Unit Frames |
+| Druid mana while in a form | Available (to check on Courteney) | – | Available (Druid Mana) | – | Open |
+| Target health and power | Used (target, target of target, focus and pet, each also with its target) | Used (nameplate) | – | Blizzard target frame | Forever Unit Frames + nameplate |
+| Cast bars | Used (own and target, under the frame) | Used (on nameplates) | – | Blizzard cast bar | Forever Unit Frames |
+| Cooldowns and buffs to watch | – | – | – | Blizzard Cooldown Manager; GlowingBars highlights ready cooldowns | Blizzard Cooldown Manager + GlowingBars |
+| Global cooldown | – | – | – | – | None since IceHUD is off |
+| Combo points | Used (beside the player frame) | Used (on the target's nameplate) | – | Blizzard target frame | Both |
 | Threat color per enemy | – | Used (core feature) | – | – | Threat Plates |
-| Threat on current target | Used (Threat bar) | Available (Threat widget) | – | – | IceHUD |
+| Threat on current target | Used (bar with percentage under the player frame, only in a group or with a pet; glow around the frame of whoever is attacked) | Used (percentage above the nameplate, only in a group or with a pet) | – | – | Forever Unit Frames + Threat Plates |
 | Threat list of the group | – | – | Off since December 20, 2026 (Threat Meter) | – | None |
-| Swing timer | Available (Swing Timer) | – | Available (Swing Timer) | Blizzard Swing Timer (Advanced Options) | IceHUD, or Blizzard |
-| Debuffs on the target | Available (Target Info) | Available (Auras widget) | Available (Raid Debuffs: Sunder Armor, Faerie Fire, Demoralizing Roar and more) | – | Open |
+| Swing timer | – | – | Available (Swing Timer) | Blizzard Swing Timer: used | Blizzard |
+| Debuffs on the target | Used (above the target frame, mine larger) | Used (Auras widget, only mine) | Available (Raid Debuffs: Sunder Armor, Faerie Fire, Demoralizing Roar and more) | – | Forever Unit Frames + nameplate |
 | Quest mobs marked | – | Used (Quest widget) | – | Questie | Threat Plates |
 | Missing buffs | – | – | Available (Aura Buffs) | ForeverBuffed; GlowingBars | ForeverBuffed (bar), GlowingBars (buttons) |
 | Consumables | – | – | Available (Consumable Bar) | ForeverBuffed; Naowh QoL Restock Reminder (used: "Restock — Food 3 left" in the screen center) | Open |
 | Paladin blessings | – | – | Available (Blessings; on in some saved profiles) | – | Naowh Forever, paladins only |
 | Gear sets | – | – | Available (Gear Sets; on in some saved profiles) | – | Naowh Forever |
 | Action button highlights | – | – | – | GlowingBars: missing buffs, procs, low reagents, ready cooldowns | GlowingBars |
-| Custom counters | Used: "Sunders" counts Sunder Armor on the target | – | – | – | Per class |
 
 ## Current settings worth knowing
 
 | Addon | Setting | Value | Effect |
 | :--- | :--- | :--- | :--- |
-| IceHUD | Profile | `Default` for every character | Warrior, druid and mage share one HUD, including the Sunder Armor counter |
-| IceHUD | Look | Preset `BloodGlaives`, texture `CleanCurves`, scale 1.3 | – |
-| IceHUD | Druid Energy | Hidden in Travel Form | – |
-| IceHUD | Target of Target, absorbs | Off | – |
-| Threat Plates | Profile | `Personal` on Courteney, Laura and Keira; `Default` on the others | Unused profiles `DRUID` and `Courteney Ox` also exist |
+| Forever Unit Frames | Profile | `Personal` on every character; `Default` cannot be deleted and holds the same settings | – |
+| Forever Unit Frames | Player frame | Fades to 45% out of combat | – |
+| Forever Unit Frames | Threat bar | Colors are fixed in the addon (green, yellow, red) | – |
+| Threat Plates | Profile | `Personal`, the only one | – |
 | Threat Plates | Combo points | On, also in headline view | – |
 | Threat Plates | Friendly nameplates | Hidden for players, NPCs, pets, guardians, minions and totems | – |
-| Threat Plates | Plate size | 197 × 28 | – |
+| Threat Plates | Plate size | Click area 197 × 34, health bar 12 high | – |
 
 ## Overlap to resolve
 
-1. **Threat is shown three times.** The nameplate color always stays. The open choice is the extra display: IceHUD's bar (one target, always visible) or Naowh's Threat Meter (whole group, most useful when tanking in a group).
-2. **Combo points can show twice.** Threat Plates already shows them on the target; IceHUD's Combo Points Bar can stay off.
-3. **Druid mana is offered twice.** IceHUD and Naowh both show mana while in a form; one is enough.
-4. **Swing timer is offered twice.** IceHUD and Naowh each have one; pick one or none.
-5. **Missing buffs are offered three times.** ForeverBuffed, Naowh's Aura Buffs and GlowingBars overlap; GlowingBars highlights buttons, the other two show a reminder.
-6. **Blizzard's player and target frames** duplicate IceHUD; hiding them is decided in [UI layout](../ui-layout).
-7. **One IceHUD profile for all classes.** A profile per class and role fixes the warrior counter on the druid and enables the [role switch](./#role-switch).
+1. **Druid mana:** check on Courteney whether Forever Unit Frames shows it well; otherwise Naowh's Druid Mana goes on.
+2. **Missing buffs are offered three times.** ForeverBuffed, Naowh's Aura Buffs and GlowingBars overlap; GlowingBars highlights buttons, the other two show a reminder.
 
 ## Decisions
 
 | Date | Decision |
 | :--- | :--- |
-| 2026-12-19 | Threat: IceHUD threat bar and Threat Plates colors only; Naowh Threat Meter off |
-| 2026-12-19 | IceHUD stays the HUD: player bars left of the character, target bars right, as now |
-| 2026-12-30 | On trial, replaces the two IceHUD decisions above: Forever Unit Frames instead of IceHUD, frames at the bottom center; threat is green, yellow or red on the threat bar and the nameplates |
+| 2026-12-30 | Forever Unit Frames replaces IceHUD: frames at the bottom center; threat is green, yellow or red on the threat bar and the nameplates |
+| 2026-12-30 | No separate list of all enemies in combat (looked at, not wanted) |
 | 2026-12-19 | Threat Plates stays; combo points on the target's nameplate |
 | 2026-12-19 | Reminders sit in a prominent place outside the center of the screen |
-| 2026-12-30 | On trial, replaces the ForeverBuffed place below: its bar sits left of the player frame. The addon stays, because it warns about missing buffs, poisons and food, which Forever Unit Frames does only for group buffs |
-| 2026-12-19 | ForeverBuffed bar stays above action bar 3 |
+| 2026-12-30 | The ForeverBuffed bar sits left of the player frame. The addon stays, because it warns about missing buffs, poisons and food, which Forever Unit Frames does only for group buffs |
 | 2026-12-19 | Expiring auras are watched on the nameplates, with a subtle highlight before they run out |
 
-## IceHUD spacing
+## Reading threat
 
-Wish: more room between the bars and the character, so the HUD feels more open. In IceHUD's settings, the gap between the left and right bars and the vertical offset set that; the value is chosen in game with the layout.
-
-## IceHUD target setup
-
-| Bar | Shows | Color |
-| :--- | :--- | :--- |
-| Player Health | Health | Green, always; low-health color change off |
-| Player Mana | Mana in caster form; energy in Cat Form; rage in Bear Form | Mana blue, energy yellow, rage as now |
-| Player Alt Mana | Mana while in Cat or Bear Form | Blue |
-| Target Health, Target Mana | Same on the right side | Same colors |
-
-Each power type has its own color under IceHUD's Colors page (`PlayerHealth`, `PlayerMana`, `PlayerAltMana`, `PlayerEnergy`, `PlayerRage`, plus the `Min`, `Mid` and `MaxHealthColor` used for the low-health change). Steps follow when the addon is set up.
+| Where | Meaning when I am not the tank |
+| :--- | :--- |
+| Nameplate color | Green safe, yellow close, red it attacks me. As tank the colors turn around: green means I hold it |
+| Glow around my own frame | None safe, yellow almost pulling, orange or red I am attacked |
+| Bar under my frame, in a group | My share of the threat needed to pull; 100% is aggro |
+| Glow around a party member | That member is attacked |
 
 ## Reminders: proposed layout
 
 | When | What | Where |
 | :--- | :--- | :--- |
-| Before a fight | ForeverBuffed bar: missing buffs, food, consumables, repair | Where it is now: above action bar 3, bottom center (`BOTTOM`, x 26.5, y 140.5, icons 40, locked) |
+| Before a fight | ForeverBuffed bar: missing buffs, food, consumables, repair | Left of the player frame, icons 32, three per row, growing upwards |
 | During a fight | GlowingBars: highlights ready cooldowns, procs, missing buffs and low reagents on the action buttons | On the buttons themselves |
-| During a fight | Blizzard Cooldown Manager: chosen cooldowns and buffs | Small, just below the HUD |
+| During a fight | Blizzard Cooldown Manager: chosen cooldowns and buffs | Small, just below the character |
 | Debuffs and buffs running out | Threat Plates auras on the nameplate: only mine, time left, cooldown spiral, and Highlight Expiring (color and flash below a set number of seconds) | On the nameplates, as now; subtle until an aura is about to expire |
-| Keeping a debuff up (Faerie Fire) | Threat Plates expiring highlight first; IceHUD Custom Bar or the Cooldown Manager as an extra | To test in game, given the combat restrictions |
+| Keeping a debuff up (Faerie Fire) | Threat Plates expiring highlight first; the Cooldown Manager as an extra | To test in game, given the combat restrictions |
 | Raids only | Naowh Raid Debuffs | Raid profile only |
 
-Naowh Aura Buffs and Naowh Druid Mana are off: ForeverBuffed and IceHUD already do this.
+Naowh Aura Buffs is off: ForeverBuffed already does this. Naowh Druid Mana is off too; see the overlap above.
 
 ## Nameplates compared
 
@@ -120,12 +101,12 @@ Sources: [Threat Plates](https://www.curseforge.com/wow/addons/tidy-plates-threa
 
 ## Player and target portraits, and the tank as focus
 
-The game's own player and target frames are hidden, because IceHUD shows the same. As DPS I set the tank as focus: the focus frame keeps his portrait on screen, and under it the frame of his target, which I click to take his target.
+The game's own player, target, focus and party frames are replaced by Forever Unit Frames, with a portrait on the player, target and party frames. As DPS I set the tank as focus: the focus frame keeps his portrait on screen, and under it the frame of his target, which I click to take his target.
 
 | Need | Proposal |
 | :--- | :--- |
-| Tank's portrait and his target, clickable | The game's focus frame with its "target of focus" frame stays; it gets a fixed spot next to IceHUD's target arc |
-| Player and target frames | Hidden: IceHUD shows the same (IceHUD's player health module has a "hide Blizzard frame" option) |
+| Tank's portrait and his target, clickable | The focus frame with its target beside it, above the target of target |
+| Player and target frames | Bottom center, player left and target right |
 | Party frames | Stay, to click the tank and set focus |
 | Keybinds | Later, together with the G502 work per character; no button is assigned now |
 

@@ -231,19 +231,22 @@ At level 10 the layout went into the game: Slice and Dice on key 4 of both bars,
 
 ## December 30, 2026
 
-New screen layout on trial, set up in game on Keira. Backup first: the whole `WTF` folder and all addons to `Documents\WoW-Forever-tools\backups\2026-12-30-voor-ui-B`.
+New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder and all addons to `Documents\WoW-Forever-tools\backups\2026-12-30-voor-ui-B`.
 
 | Addon | Change |
 | :--- | :--- |
-| Forever Unit Frames | Installed. Profile `Personal` on Keira, with the same settings in `Default` for the other characters: player and target at the bottom center with portraits, party on the left, combo points beside the player frame, threat bar under the player frame (only in a group), player frame faded out of combat |
+| Forever Unit Frames | Installed. Profile `Personal` on every character; `Default` cannot be deleted and holds the same settings: player and target at the bottom center with portraits, party on the left, combo points beside the player frame, threat bar under the player frame (only in a group), player frame faded out of combat |
 | IceHUD | Switched off on every character, still installed |
-| Threat Plates | New profile `Cockpit` on Keira, a copy of `Personal` with the new look; threat colors green, yellow and red |
+| Threat Plates | New look in `Personal`; threat colors green, yellow and red; profiles `DRUID`, `Default` and `Courteney Ox` deleted |
 | Naowh Forever | Waypoint card and edge pin off, because they covered the player frame; the bar at the top stays |
-| Edit Mode | Stance bar moved to the left of the bottom bars; tooltip moved to the top left corner |
+| Edit Mode | Stance bar moved to the left of the bottom bars; tooltip moved to the top left corner. `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
+| RestedXP | Active Items moved to the left under the player frame, because the swing timer covered it |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
-Checked in the addon's test mode. Not checked yet: the threat bar in a group, the nameplates on an enemy, the other characters.
+Checked in the addon's test mode and in a solo fight on Keira. Not checked yet: the threat bar in a group and the other characters. Courteney and Shania used a deleted Edit Mode layout: pick `Personal` once in the Edit Mode window if their screen looks like the default one.
+
+Before the profiles were deleted: a second copy of these settings in `backups\2026-12-30-voor-enkel-personal`.
 
 ### Undo
 
-Switch IceHUD and IceHUD_Options on and Forever Unit Frames off in the addon list, and set Threat Plates back to `Personal`. Or close WoW and copy the backup back; the steps are in the backup folder.
+Switch IceHUD and IceHUD_Options on and Forever Unit Frames off in the addon list. For the old nameplates and Edit Mode layouts, close WoW and copy the backup back; the steps are in the backup folder.

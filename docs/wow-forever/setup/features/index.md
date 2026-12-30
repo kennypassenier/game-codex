@@ -10,7 +10,7 @@ Everything is set up once and then works by itself: no checklists before a dunge
 
 ## Rule for overlap
 
-Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: IceHUD for the HUD, threat bar, druid mana and swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags; Chattynator for chat; BlizzMove for moving windows. TradeSkillMaster and Auctionator for the auction house.
+Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: Forever Unit Frames for the unit frames, cast bars and threat bar; the game for the swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags; Chattynator for chat; BlizzMove for moving windows. TradeSkillMaster and Auctionator for the auction house.
 
 ## Elements to keep
 
@@ -28,7 +28,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 
 | Area | Addons involved | Status |
 | :--- | :--- | :--- |
-| [Combat](./combat) | IceHUD, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
+| [Combat](./combat) | Forever Unit Frames, Threat Plates, Naowh Forever: Combat, GlowingBars, ForeverBuffed | <Badge type="warning" text="Draft" /> |
 | [Chat and social](./chat) | Chattynator, Naowh Forever: Chat Zones, Trade Filter, Who Zones; Leatrix Plus | <Badge type="warning" text="Draft" /> |
 | [Questing and leveling](./questing) | Questie, RestedXP Guides with Free Guides and Missed Quests, TurnInRoute, Naowh Forever: Discovery, Training Planner and QoL, DialogueUI | <Badge type="warning" text="Draft" /> |
 | [Maps and navigation](./maps) | Naowh Forever: QoL and Discovery, OpenMap, Shortest Path Forever, GatherMate2, RareScanner, LayerSwap, MinimapButtonButton, BlizzMove | <Badge type="warning" text="Draft" /> |
@@ -47,8 +47,8 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 | :--- | :--- | :--- |
 | [GearRouter, TurnInRoute, Professional Help](../own-addons) | Our own addons | Gear, questing, professions |
 | Naowh Forever (with its modules) | Stays; The Market, Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana are off | All |
-| Forever Unit Frames | On trial since December 30, 2026, replaces IceHUD | Combat |
-| IceHUD | Switched off during the trial, still installed | Combat |
+| Forever Unit Frames | Used since December 30, 2026, replaces IceHUD | Combat |
+| IceHUD | Switched off, still installed | Combat |
 | Threat Plates | Stays | Combat |
 | ForeverBuffed | Stays | Combat |
 | GlowingBars | Stays | Combat |
@@ -85,7 +85,7 @@ Courteney plays every role, so the interface needs a tank, a DPS and a heal vers
 
 | Addon | Profile system | Switch in a macro | Status |
 | :--- | :--- | :--- | :--- |
-| IceHUD | AceDB profiles (`IceCoreDB`) | `/run IceHUD.db:SetProfile("Personal-Tank")` | To test |
+| Forever Unit Frames | Own profile system (`/fuf`) | To find out | To test |
 | Threat Plates | AceDB profiles (`ThreatPlatesDB`) | `/run TidyPlatesThreat.db:SetProfile("Personal-Tank")` | To test |
 | Naowh Forever | Own profile system with a switch function | To find out | To test |
 | Blizzard Edit Mode | Layouts; one custom layout exists ("test") | Chosen in Edit Mode | To test |
@@ -105,7 +105,7 @@ A layout or profile named `test` is renamed to `Personal`; this applies to the E
 
 | Kind | Addons | What it means |
 | :--- | :--- | :--- |
-| Profiles | IceHUD, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Every character uses `Personal`; variants follow the naming rule below |
+| Profiles | Forever Unit Frames, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Every character uses `Personal`; variants follow the naming rule below |
 | Account-wide only | Leatrix Plus, BlizzMove, BugSack, BugGrabber, DialogueUI, LayerSwap, MinimapButtonButton, Hunter Ammo Forever, Syndicator, TSM App Helper | One setting for every character automatically |
 | Account-wide plus character data | GearRouter, TurnInRoute, Professional Help, ForeverBuffed, GlowingBars, Plumber, RestedXP Missed Quests, Attune, Auctionator | Settings shared; per character only progress or small choices |
 
