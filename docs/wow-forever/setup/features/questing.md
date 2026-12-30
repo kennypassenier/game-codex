@@ -37,6 +37,8 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | Questie | Objective icons | Off (`enableObjectives`) |
 | Questie | Nameplate icons | Off; Threat Plates shows quest mobs |
 | Questie | Tracker font size for quests | 12 |
+| Questie | Always Show Tracker | On since December 30, 2026. When off, the tracker disappears while the quest log is empty |
+| Questie | Minimize In Instances | Off in the game (read December 30, 2026), although the decision below says on |
 | Questie | Announce channel | Party |
 | RestedXP | Quest, gossip, flight path, bind, bank and target automation | On |
 | RestedXP | Tips, item upgrades, vendor treasures, XP step skipping, leveling report | On |
