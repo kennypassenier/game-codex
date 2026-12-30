@@ -1,6 +1,6 @@
 # Addon inventory
 
-Every addon installed in my WoW Forever client, grouped by category. Read from `Interface\AddOns` on December 29, 2026.
+Every addon installed in my WoW Forever client, grouped by category. Read from `Interface\AddOns` on December 29, 2026; Forever Unit Frames added on December 30.
 
 **Forever build** means the addon ships a `.toc` file for the Forever client (interface 16001). An addon can hold several `.toc` files, one per game version; the client loads the one that matches.
 
@@ -15,7 +15,8 @@ Which addon owns which job is on [Addon features](./features/).
 | Bags | Baganator | 878 | – | Yes | Uses Syndicator |
 | Bags | Syndicator | 296 | – | Yes | Item data across characters; used by Baganator |
 | Combat | TidyPlates_ThreatPlates | 13.3.12 | – | Yes | Threat-reactive nameplates |
-| Combat | IceHUD | v1.17.37 | IceHUD_Options (on demand) | Yes | HUD around the character, includes a threat bar |
+| Combat | IceHUD | v1.17.37 | IceHUD_Options (on demand) | Yes | Installed but switched off since December 30, 2026 |
+| Combat | Forever Unit Frames | 0.108.0 | – | Yes | Player, target, party, focus and pet frames with portraits, threat bar and combo points; settings: `/fuf` |
 | Combat | GlowingBars | 4.12.2 | – | Yes | Highlights action buttons for missing buffs, procs and cooldowns |
 | Combat | ForeverBuffed | 1.0.1 | – | Yes | Missing buff and poison reminder |
 | Class | HunterAmmoForever | 2.9.1 | – | Yes | Ammo count and quiver space |

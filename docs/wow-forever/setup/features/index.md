@@ -47,7 +47,8 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 | :--- | :--- | :--- |
 | [GearRouter, TurnInRoute, Professional Help](../own-addons) | Our own addons | Gear, questing, professions |
 | Naowh Forever (with its modules) | Stays; The Market, Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana are off | All |
-| IceHUD | Stays | Combat |
+| Forever Unit Frames | On trial since December 30, 2026, replaces IceHUD | Combat |
+| IceHUD | Switched off during the trial, still installed | Combat |
 | Threat Plates | Stays | Combat |
 | ForeverBuffed | Stays | Combat |
 | GlowingBars | Stays | Combat |

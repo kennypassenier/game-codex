@@ -2,6 +2,10 @@
 
 Where every element sits on screen, per situation, so no two elements overlap.
 
+::: info New layout on trial since December 30, 2026
+Forever Unit Frames replaces IceHUD for the player, target, party and focus frames, cast bars, combo points and threat bar. The rows about IceHUD below describe the setup before the trial; they are rewritten once the new layout is approved. What changed: [action log](./action-log#december-30-2026).
+:::
+
 ## Situations
 
 | Situation | Must show | Can hide |

@@ -6,6 +6,10 @@ Everything shown during a fight: health and power, target, cast bars, combo poin
 WoW Forever uses the addon restrictions of the modern client: during combat, addons can see and act on less information, especially about buffs and debuffs. WeakAuras does not work for this reason. The game has its own Cooldown Manager (`/cdm`), Damage Meter and Swing Timer instead, switched on under Advanced Options and placed with Edit Mode. Source: [Icy Veins, October 30, 2026](https://www.icy-veins.com/wow-forever/news/no-weakauras-in-wow-forever-heres-what-to-use-instead/).
 :::
 
+::: info New layout on trial since December 30, 2026
+Forever Unit Frames replaces IceHUD for the player, target, party and focus frames, cast bars, combo points and threat bar. The rows about IceHUD below describe the setup before the trial; they are rewritten once the new layout is approved. What changed: [action log](../action-log#december-30-2026).
+:::
+
 ## Who does what
 
 **Used** means switched on in my saved settings. **Available** means the addon has the feature, but it is off or its state is not recorded.
@@ -61,6 +65,7 @@ WoW Forever uses the addon restrictions of the modern client: during combat, add
 | :--- | :--- |
 | 2026-12-19 | Threat: IceHUD threat bar and Threat Plates colors only; Naowh Threat Meter off |
 | 2026-12-19 | IceHUD stays the HUD: player bars left of the character, target bars right, as now |
+| 2026-12-30 | On trial, replaces the two IceHUD decisions above: Forever Unit Frames instead of IceHUD, frames at the bottom center; threat is green, yellow or red on the threat bar and the nameplates |
 | 2026-12-19 | Threat Plates stays; combo points on the target's nameplate |
 | 2026-12-19 | Reminders sit in a prominent place outside the center of the screen |
 | 2026-12-19 | ForeverBuffed bar stays above action bar 3 |
