@@ -239,7 +239,8 @@ New screen layout on trial, set up in game on Keira. Backup first: the whole `WT
 | IceHUD | Switched off on every character, still installed |
 | Threat Plates | New profile `Cockpit` on Keira, a copy of `Personal` with the new look; threat colors green, yellow and red |
 | Naowh Forever | Waypoint card and edge pin off, because they covered the player frame; the bar at the top stays |
-| Edit Mode | Stance bar moved to the left of the bottom bars |
+| Edit Mode | Stance bar moved to the left of the bottom bars; tooltip moved above the RestedXP guide |
+| ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
 Checked in the addon's test mode. Not checked yet: the threat bar in a group, the nameplates on an enemy, the other characters.
 
