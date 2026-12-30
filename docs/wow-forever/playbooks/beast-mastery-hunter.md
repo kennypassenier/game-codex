@@ -58,7 +58,7 @@ Bar 3: Aspect of the Hawk, Aspect of the Cheetah, Aspect of the Monkey.
 
 Side bar: AiO Pet Utility (macro), Feed Pet, Beast Lore, Dismiss Pet, Tame Beast, Beast Training, tracking (Hidden, Humanoids, Beasts, Undead), Eyes of the Beast, Eagle Eye.
 
-Pet bar: centered just above Bar 3 in both layouts, `Ctrl+1` to `Ctrl+0`.
+Pet bar: two rows at the bottom right, left of the RestedXP guide, `Ctrl+1` to `Ctrl+0`.
 
 ## Macros
 

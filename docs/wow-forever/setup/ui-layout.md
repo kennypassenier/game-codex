@@ -75,7 +75,7 @@ Called "Cockpit": everything needed in a fight sits together at the bottom cente
 | :--- | :--- | :--- | :--- |
 | Top | – | Buffs, waypoint bar | Journey card, minimap |
 | Middle | Party frames, each with its target | Character, nameplates | Boss frames, Questie tracker |
-| Bottom | Damage meter, chat, missing buffs, action bar 4, bag space | Player and target frames with combo points or the pet bar between them, pet above the player, focus above the target of target, action bars | RestedXP active items, swing timer, RestedXP guide, menu and bags |
+| Bottom | Damage meter, chat, missing buffs, action bar 4, bag space | Player and target frames with combo points and the swing bars between them, pet above the player, focus above the target of target, action bars | RestedXP active items, pet bar, RestedXP guide, menu and bags |
 
 - Everything on the bottom row stands against the bottom edge of the screen; action bars 1 to 3 and the XP bar are stacked right above it.
 - The threat bar under the player frame stays clear of action bars 3 and 4.

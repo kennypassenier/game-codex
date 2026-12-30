@@ -22,7 +22,7 @@ WoW Forever uses the addon restrictions of the modern client: during combat, add
 | Threat color per enemy | – | Used (core feature) | – | – | Threat Plates |
 | Threat on current target | Used (bar with percentage under the player frame, only in a group or with a pet; glow around the frame of whoever is attacked) | Used (percentage above the nameplate, only in a group or with a pet) | – | – | Forever Unit Frames + Threat Plates |
 | Threat list of the group | – | – | Off since December 20, 2026 (Threat Meter) | – | None |
-| Swing timer | – | – | Available (Swing Timer) | Blizzard Swing Timer: used | Blizzard |
+| Swing timer | – | – | Used (thin bars in the class color under the combo points, only in combat; ranged bar only with a ranged weapon equipped) | Blizzard Swing Timer: off | Naowh Forever |
 | Debuffs on the target | Used (above the target frame, mine larger) | Used (Auras widget, only mine) | Available (Raid Debuffs: Sunder Armor, Faerie Fire, Demoralizing Roar and more) | – | Forever Unit Frames + nameplate |
 | Quest mobs marked | – | Used (Quest widget) | – | Questie | Threat Plates |
 | Missing buffs | – | – | Available (Aura Buffs) | ForeverBuffed; GlowingBars | ForeverBuffed (bar), GlowingBars (buttons) |

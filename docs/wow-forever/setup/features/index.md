@@ -10,7 +10,7 @@ Everything is set up once and then works by itself: no checklists before a dunge
 
 ## Rule for overlap
 
-Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: Forever Unit Frames for the unit frames, cast bars and threat bar; the game for the swing timer; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags; Chattynator for chat; BlizzMove for moving windows. TradeSkillMaster and Auctionator for the auction house.
+Where two addons do the same thing, Naowh Forever is preferred. Exceptions are recorded on each area page; so far: Forever Unit Frames for the unit frames, cast bars and threat bar; Threat Plates for nameplates; ForeverBuffed for the buff reminder bar; RestedXP for quest automation, trainer help and selling junk; Baganator for bags; Chattynator for chat; BlizzMove for moving windows. TradeSkillMaster and Auctionator for the auction house.
 
 ## Elements to keep
 

@@ -246,11 +246,13 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | Bottom row, later that day | Action bars 1 to 3, stance and pet bar, XP bar, chat and damage meter 8 lower; shortcut buttons, item buttons and bag space down to the bottom edge; action bar 4 level with bar 3. Copy of the old settings: `backups\2026-12-30-voor-onderbalk` |
 | Leatrix Plus | Hide stance bar on (every character): it covered action bar 4. Flip's stances, Courteney's forms and Keira's Stealth are on their action bars |
 | Pet bar | Three rows between the player and target frame, because it covered the threat bar |
+| Swing timer | The game's swing bars off (`showSwingTimer 0`). Naowh Forever's swing timer on in `Personal`: main hand, off hand and ranged, class color, only in combat, 126 wide, between the player and target frame under the combo points |
+| Pet bar, moved again | Two rows of five at the bottom right, where the game's swing bars were |
 | Naowh Forever, blessing buttons | Higher, above the ForeverBuffed icons |
 | RestedXP | Active Items moved to the right, between the target frame and the swing timer; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
-Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Later that day every character in use was logged in and looked at: `Personal` is active and nothing overlaps, except the Questie tracker over the target of target when many quests are open (Shania, Flip). Not checked yet: a warlock's pet bar and a shaman's totems, because Grim and Spark are level 1.
+Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Later that day every character in use was logged in and looked at: `Personal` is active and nothing overlaps, except the Questie tracker over the target of target when many quests are open (Shania, Flip). The places of the swing bars and the pet bar were checked on Keira and Shania, out of combat. Not checked yet: the swing bars in a fight, a warlock's pet bar and a shaman's totems, because Grim and Spark are level 1.
 
 Before the profiles were deleted: a second copy of these settings in `backups\2026-12-30-voor-enkel-personal`.
 
