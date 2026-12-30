@@ -68,7 +68,7 @@ Forever Unit Frames replaces IceHUD for the player, target, party and focus fram
 | 2026-12-30 | On trial, replaces the two IceHUD decisions above: Forever Unit Frames instead of IceHUD, frames at the bottom center; threat is green, yellow or red on the threat bar and the nameplates |
 | 2026-12-19 | Threat Plates stays; combo points on the target's nameplate |
 | 2026-12-19 | Reminders sit in a prominent place outside the center of the screen |
-| 2026-12-30 | On trial, replaces the ForeverBuffed place below: its bar sits left of the player frame. The addon stays, because it warns about missing buffs and poisons and Forever Unit Frames shows active ones |
+| 2026-12-30 | On trial, replaces the ForeverBuffed place below: its bar sits left of the player frame. The addon stays, because it warns about missing buffs, poisons and food, which Forever Unit Frames does only for group buffs |
 | 2026-12-19 | ForeverBuffed bar stays above action bar 3 |
 | 2026-12-19 | Expiring auras are watched on the nameplates, with a subtle highlight before they run out |
 
