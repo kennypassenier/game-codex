@@ -30,6 +30,7 @@ Why Combat: my choice for the levels up to at least 30. It is the simplest rogue
 - [x] Level 14: Garrote on key 1 of the Stealth bar
 - [x] Level 20–22: Riposte on key 2
 - [ ] Level 22: learn Vanish (already in the Evade macro) and Distract (key 6 of the Stealth bar)
+- [ ] Level 23, 24 and 39: put on the gear from the bag group `Combat later` and save the gear set `Combat` ([list](../gold/alt-gear-plan#keira-quietly-rogue))
 - [ ] Level 24: Shank on key 5
 - [ ] Level 26: Cheap Shot on key 2 of the Stealth bar
 - [ ] Level 30: stay Combat or reset to Subtlety (Hemorrhage)

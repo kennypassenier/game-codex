@@ -259,3 +259,12 @@ Before the profiles were deleted: a second copy of these settings in `backups\20
 ### Undo
 
 Switch IceHUD and IceHUD_Options on and Forever Unit Frames off in the addon list. For the old nameplates and Edit Mode layouts, close WoW and copy the backup back; the steps are in the backup folder.
+
+## December 30, 2026: Keira's gear set
+
+| What | Change |
+| :--- | :--- |
+| Gear set `Combat` | New, saved with nine worn pieces. Shoulders and both weapons are left out, because better ones are waiting; wearing the set does not touch those slots |
+| Baganator | New category `Combat later` next to the gear sets: Dark Leather Shoulders, Meteor Shard, Beazel's Basher, Sacrificial Kris of the Bandit |
+| Worn | Toughened Leather Gloves and Seal of Sylvanas |
+| RestedXP junk | Flesh Piercer and Forest Leather Gloves marked; RestedXP sells them at the next merchant |

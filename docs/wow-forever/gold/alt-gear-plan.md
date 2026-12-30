@@ -149,6 +149,16 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 - **Worn at level 21 (December 30, 2026):** Wingblade in the main hand, Meathook Slicer in the off hand. Compare the Diamond Hammer with them before buying it.
 - **Bought at level 21 (December 30, 2026, 33s, neutral auction house in Booty Bay):** Gray Leather Boots (+5 Agility), Fortified Cloak of Agility (+4) and Bristlebark Belt (+4 Agility, +4 Stamina).
 - **Bought on the Horde auction house (December 30, 2026, 4g 50s):** Dark Leather Tunic (now), Toughened Leather Gloves (22), Dark Leather Shoulders (23), Beazel's Basher (24) for the main hand and Flesh Piercer (24) for the off hand. The Basher hits about a third harder per swing than Wingblade (32–60 against 24–45).
+- **Gear set `Combat` (level 22, December 30, 2026):** holds what she wears and keeps for now. The game only saves worn items in a set, so the better items for later wait in the bag group `Combat later`:
+
+  | Level | Item | Slot | Replaces |
+  | :--- | :--- | :--- | :--- |
+  | 23 | Dark Leather Shoulders | Shoulders | Serpent's Shoulders |
+  | 23 | Meteor Shard | Off hand | Meathook Slicer |
+  | 24 | Beazel's Basher | Main hand | Wingblade |
+  | 39 | Sacrificial Kris of the Bandit | Main hand | Beazel's Basher |
+
+  At each level: put the item on and save the set again. Flesh Piercer is not needed any more, because Meteor Shard is better.
 - **Bought for level 9–10 (December 29, 2026, 1g 96s with the sword):** Pioneer Tunic of the Wolf, Grizzly Pants of the Falcon, Light Leather Bracers, and from 10 Lupine Cord of Power, Ceremonial Leather Gloves, Embossed Leather Boots and Mystic's Cape.
 - **Shared one-hander:** take a slow axe if you can; rogues can use axes without training. It must not be "Main Hand" only, or it cannot move to the off hand.
 - **Ironpatch Blade (15) is off the list.** It now costs 7g and hits no harder than the free Hammer of Orgrimmar (24–46 against 25–47). Only buy it if you skip Ragefire Chasm.

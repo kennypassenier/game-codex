@@ -10,7 +10,7 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | :--- | :--- | :--- | :--- | :--- |
 | Bag window | Bags: bags, reagent bag and keyring in one window, with a takeover option | Baganator: used (category view) | – | Baganator (exception) |
 | Bank and guild bank window | Bags: bank window, guild bank | Baganator | – | Same as the bag window |
-| Custom bag sections | Bags: categories | Baganator: automatic categories per gear set, plus `Tools` (Skinning Knife, fishing poles) | – | Same as the bag window |
+| Custom bag sections | Bags: categories | Baganator: automatic categories per gear set, plus `Tools` (Skinning Knife, fishing poles) and `Combat later` (Keira's gear for higher levels) | – | Same as the bag window |
 | Sorting | Bags: sorter | Baganator: sort by type, sort on open | – | Same as the bag window |
 | Items of all characters | Bags: alts; Loot: alt dashboard, characters window | Syndicator (data), Baganator (search and tooltips) | – | Syndicator and Baganator |
 | Bag space bar with items and vendor prices | Loot: Bag Space (used: "36/90 free") | – | – | Naowh Forever |
@@ -34,7 +34,7 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | Setting | Value |
 | :--- | :--- |
 | Bag and bank view | Category view on at least one profile; single view on another |
-| Custom sections | `Tools` (Skinning Knife, fishing poles); gear sets get their own category by themselves |
+| Custom sections | `Tools` (Skinning Knife, fishing poles); `Combat later` ([Keira's gear for higher levels](../../gold/alt-gear-plan#keira-quietly-rogue)); gear sets get their own category by themselves |
 | Sorting | By type; sort on open on one profile |
 | Icons | Junk greyed out, unusable items marked, quality colors, equipment set border; icon size 37 |
 
