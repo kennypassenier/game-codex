@@ -47,7 +47,7 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 
 ## Useful for the set-once rule
 
-Naowh's Action Bars sets can load by themselves when I enter a dungeon or raid, or reach a level. Together with the role switch (IceHUD and Threat Plates profiles), this can turn Courteney's bars to the tank or cat set without a step to remember. To work out in the role switch design.
+Naowh's Action Bars sets can load by themselves when I enter a dungeon or raid, or reach a level. Together with the role switch (unit frame and Threat Plates profiles), this can turn Courteney's bars to the tank or cat set without a step to remember. To work out in the role switch design.
 
 ## Decisions
 

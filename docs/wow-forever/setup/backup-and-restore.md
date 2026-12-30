@@ -34,6 +34,7 @@ Backups go to `C:\Users\Kenny\Documents\WoW-Forever-backups\<date>\`, outside th
 | Date | Contents | Size | Note |
 | :--- | :--- | :--- | :--- |
 | 2026-12-19 | `WTF` (732 files), `Interface` (15,298 files) | 1.4 GB | Baseline before the setup project. Taken while the game was running, so it holds the state of the last logout or `/reload`. |
+| 2026-12-30 | `WTF` (1,018 files), addons (13,215 files) | – | Before the new screen layout; in `Documents\WoW-Forever-tools\backups\2026-12-30-voor-ui-B`, with restore steps |
 
 ## Make a backup
 
