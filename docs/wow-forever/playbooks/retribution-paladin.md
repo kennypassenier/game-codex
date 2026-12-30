@@ -49,6 +49,8 @@ Naowh talent build `Retribution` (Icy Veins leveling order, one point per level 
 
 Resistance auras (Shadow 28, Frost 32, Fire 36) only when a fight needs them.
 
+The stance bar is hidden, so put every aura you use (Devotion, Concentration) on Action Bar 4 when you learn it.
+
 ## Bars
 
 ### Bar 1 (keys 1–6, 7–9 clicked)

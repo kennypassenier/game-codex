@@ -243,11 +243,13 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | Edit Mode | Stance bar moved to the left of the bottom bars; tooltip above the target of target (I moved it there later). `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
 | Forever Unit Frames, later that day | Its raid frames switched off on every character, because they hid the game's slide-out group panel; player, target and the frames around them 8 higher, so the threat bar clears action bar 3 |
 | Bottom row, later that day | Action bars 1 to 3, stance and pet bar, XP bar, chat and damage meter 8 lower; shortcut buttons, item buttons and bag space down to the bottom edge; action bar 4 level with bar 3. Copy of the old settings: `backups\2026-12-30-voor-onderbalk` |
-| Leatrix Plus | Hide stance bar on (every character): it covered action bar 4, and the druid forms are on the action bars. To check on the other classes |
+| Leatrix Plus | Hide stance bar on (every character): it covered action bar 4. Flip's stances, Courteney's forms and Keira's Stealth are on their action bars |
+| Pet bar | Three rows between the player and target frame, because it covered the threat bar |
+| Naowh Forever, blessing buttons | Higher, above the ForeverBuffed icons |
 | RestedXP | Active Items moved to the right, between the target frame and the swing timer; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
-Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Not checked yet: the group panel in a group and the other characters. Shania used a deleted Edit Mode layout: pick `Personal` once in the Edit Mode window if the screen looks like the default one.
+Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Later that day every character in use was logged in and looked at: `Personal` is active and nothing overlaps, except the Questie tracker over the target of target when many quests are open (Shania, Flip). Not checked yet: the group panel in a group, and a warlock's pet bar and a shaman's totems, because Grim and Spark are level 1.
 
 Before the profiles were deleted: a second copy of these settings in `backups\2026-12-30-voor-enkel-personal`.
 
