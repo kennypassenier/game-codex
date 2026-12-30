@@ -176,7 +176,7 @@ These five are in the game (checked again December 30, 2026) and work for Combat
 
 **What it does, exactly:** Without Shift, Evasion; with Shift, Vanish.
 
-**Test:** F10 in a fight: the Evasion buff. Shift+F10: you vanish. If the game says a reagent is missing, check the Vanish tooltip for what it needs.
+**Test:** F10 in a fight: the Evasion buff. Shift+F10: you vanish. Vanish uses one Flash Powder each time (reagent and poison vendors); without it nothing happens.
 
 ```lua
 -- Sprint Mount (F12). Icon set to Sprint by file ID 132307
