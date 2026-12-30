@@ -240,7 +240,7 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | Threat Plates | New look in `Personal`; threat colors green, yellow and red; profiles `DRUID`, `Default` and `Courteney Ox` deleted |
 | Naowh Forever | Waypoint card and edge pin off, because they covered the player frame; the bar at the top stays |
 | Edit Mode | Stance bar moved to the left of the bottom bars; tooltip moved to the top left corner. `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
-| RestedXP | Active Items moved to the left under the player frame, because the swing timer covered it |
+| RestedXP | Active Items moved to the left under the player frame, because the swing timer covered it; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
 Checked in the addon's test mode and in a solo fight on Keira. Not checked yet: the threat bar in a group and the other characters. Courteney and Shania used a deleted Edit Mode layout: pick `Personal` once in the Edit Mode window if their screen looks like the default one.
