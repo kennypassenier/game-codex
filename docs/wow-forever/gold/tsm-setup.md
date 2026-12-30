@@ -141,13 +141,14 @@ Names describe the role, never the character: when a new character takes over a 
 | Group | Items | Operations |
 | :--- | :--- | :--- |
 | `Keep (Never Sell)` (`Keep`) | 10 items: Skinning Knife, every fishing pole, Waylaid Crate: Expert Ore, Scum Covered Bag | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
-| `Prof` | Parent of the six profession groups (323 items); no items of its own | One tick at the mailbox selects all six. Every group inherits `#Default` and `Vendor When Cheap`, so what I do not mail can still go to the auction house or the vendor |
+| `Prof` | Parent of the six profession groups (323 materials, plus 786 recipes since December 30, 2026); no items of its own | One tick at the mailbox selects all six. Every group inherits `#Default` and `Vendor When Cheap`, so what I do not mail can still go to the auction house or the vendor |
 | `Prof > Alchemy` (`Pray Alchemy`) | Herbs and vials | Mailing `Send to Alchemist` (Pray Romano) |
 | `Prof > Blacksmithing` (`Flip Mining`) | Ore, bars, stones, grinding stones, flux | Mailing `Send to Blacksmith` (Flip Kowlier) |
 | `Prof > Enchanting` (`Grim Enchanting`) | Dusts, essences, shards, Nexus Crystal | Mailing `Send to Enchanter` (Grim Burton) |
 | `Prof > Engineering` | Parts, powders, gears and other engineering materials | Mailing `Send to Engineer` (Spark Twain) |
 | `Prof > Leatherworking` (`Shania Leather`) | Leathers, hides, cured hides, salts, scales | Mailing `Send to Leatherworker` (Shania Gooris) |
 | `Prof > Tailoring` (`Laura Tailoring`) | Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `Send to Tailor` (Laura Tesoro) |
+| `Prof > Alchemy > Alchemy Recipes`, and the same in the other five profession groups | Every recipe that can be mailed, see [Recipes go to their crafter](#recipes-go-to-their-crafter) | Inherits everything from its profession group, the `Send to …` mailing included |
 | `Sell` | Parent of ten categories; no items of its own. Every category inherits `#Default` and `Vendor When Cheap` and keeps nothing back | One tick sells everything; tick a single category to sell only that, at the auction house or the vendor |
 | `Sell > Consumables` | 292: potions, elixirs, flasks, scrolls, bandages, stones, oils, poisons, Juju, armor kits, fishing lures | |
 | `Sell > Food` | 173: vendor food and water, everything Cooking makes, buff food, drinks and rum | |
@@ -159,7 +160,7 @@ Names describe the role, never the character: when a new character takes over a 
 | `Sell > Meat and Fish` | 11: raw meat, eggs, clam and fish for cooking | |
 | `Sell > Reagents and Tools` | 42: class reagents, arrows and bullets, Light Feather, Small Flame Sac, Gyrochronatom, mining pick, blacksmith hammer, enchanting rods, spanner | |
 | `Sell > Quest Drops` | 7: Power Crystals, Un'Goro Soil, Vibrant Plume, Soft Bushy Tail, Torn Bear Pelt | |
-| Base Group (everything else) | Ungrouped items | Auctioning `#Default`, Vendoring `Vendor When Cheap`. Works as the category "everything else": gear, recipes and any item not in a list |
+| Base Group (everything else) | Ungrouped items | Auctioning `#Default`, Vendoring `Vendor When Cheap`. Works as the category "everything else": gear, cooking and first aid recipes, and any item not in a list |
 
 | Operation | Old name | Module |
 | :--- | :--- | :--- |
@@ -186,15 +187,33 @@ Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmit
 
 Routine on every character, with full bags:
 
-1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials; on the crafter itself I leave its own group unticked.
-2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell` (and `Prof` for materials I did not mail), Run Post Scan, scroll through. Everything that brings in at least 110% of its vendor price is offered, which covers the 5% auction house cut. The Base Group also offers green or better gear that is not soulbound; I leave it unticked when I want to sell that by hand. To keep food or potions for myself, I untick that category for the round.
+1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials and recipes; on the crafter itself I leave its own group unticked.
+2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell` (and `Prof` for materials I did not mail; on a crafter not its own profession group while recipes to learn are still in the bags, because they would be posted), Run Post Scan, scroll through. Everything that brings in at least 110% of its vendor price is offered, which covers the 5% auction house cut. The Base Group also offers green or better gear that is not soulbound; I leave it unticked when I want to sell that by hand. To keep food or potions for myself, I untick that category for the round.
 3. **Vendor:** TSM Vendoring, tick the same groups, "Sell Groups" (Ctrl+click first for a dry run). Everything left goes, except green or better weapons and armor, soulbound items and `Keep (Never Sell)`.
 
 TSM groups are fixed item lists, not filters by item type: a new kind of item lands in the Base Group until I drag it into a category (TSM, Groups, the ungrouped list shows my bag items first).
 
 Gear for another character is mailed with [GearRouter](../setup/gearrouter#mailing-gear), beside the TSM mail window, not with a TSM group.
 
-What still needs me: soulbound gear that is in no equipment set (TSM never sells soulbound items), and recipes, patterns and plans, which the Base Group posts unless I move them to `Keep (Never Sell)`.
+What still needs me: soulbound gear that is in no equipment set (TSM never sells soulbound items), and recipes outside the six crafts (cooking, first aid, fishing), which the Base Group posts.
+
+### Recipes go to their crafter
+
+Since December 30, 2026 every profession group has a subgroup with its recipes, so ticking `Prof` at the mailbox also sends each recipe to the character that can learn it.
+
+| Subgroup | Recipes | Mailing |
+| :--- | ---: | :--- |
+| `Alchemy Recipes` | 75 | `Send to Alchemist` |
+| `Blacksmithing Recipes` | 121 | `Send to Blacksmith` |
+| `Enchanting Recipes` | 69 | `Send to Enchanter` |
+| `Engineering Recipes` | 82 | `Send to Engineer` |
+| `Leatherworking Recipes` | 245 | `Send to Leatherworker` |
+| `Tailoring Recipes` | 194 | `Send to Tailor` |
+
+- **In the list:** recipes that do not bind when picked up, camp blueprints for these crafts included. Read from WoW Forever's own item data (build 1.60.1.71619, through [wago.tools](https://wago.tools/db2/ItemSparse?build=1.60.1.71619)).
+- **Not in the list:** soulbound recipes (they cannot be mailed) and cooking, first aid and fishing recipes (no fixed character for them).
+- **After a patch:** a new recipe lands in the Base Group until I add it to its subgroup.
+- **How to import a list like this:** a TSM import always makes a new top-level group and never carries mailing operations. Import with `group:Recipes` and a subgroup per craft, then drag each subgroup onto its profession group; it takes over that group's operations. Delete the empty group afterwards.
 
 ### How `Keep (Never Sell)` and the `Sell` categories came about
 

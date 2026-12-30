@@ -10,7 +10,7 @@ Priest. The account's alchemist.
 | Spec | Shadow, by Icy Veins' recommended route: Naowh build `Shadow (Meditation to 40)` to level 40, then a respec (1 gold) to `Shadow (Respec at 40)` |
 | Level and skills | On the [roster](./#roster) |
 | Primary professions | Herbalism + Alchemy (planned) |
-| Role | Alchemist: the TSM mailing operation `Send to Alchemist` sends herbs here |
+| Role | Alchemist: the TSM mailing operation `Send to Alchemist` sends herbs and alchemy recipes here |
 | Keybinds | Account-wide |
 | Macros | Nuke, Pain, Heal, Silence, Shackle, Shield, Fade Mount; shared Wand |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |

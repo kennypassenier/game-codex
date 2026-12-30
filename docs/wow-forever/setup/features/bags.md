@@ -18,7 +18,7 @@ Everything about bags, bank, junk, restocking and items across characters. Bagan
 | Sell junk | Loot: Restock (sell junk), Scrap List | – | RestedXP: used (grey items except its exceptions list, plus items marked as junk); Leatrix Plus: off | RestedXP (exception) |
 | Repair, destroy cheapest junk | Loot: Restock (auto repair), Destroy Cheapest | – | RestedXP: "Delete Cheapest Junk Item" key | Naowh Forever |
 | Durability | Loot: Durability | – | ForeverBuffed: repair | Open |
-| Mail | Loot: Mail, Mail Groups | – | TSM: profession materials; [GearRouter](../gearrouter#mailing-gear): gear for other characters | TSM and GearRouter |
+| Mail | Loot: Mail, Mail Groups | – | TSM: profession materials and recipes; [GearRouter](../gearrouter#mailing-gear): gear for other characters | TSM and GearRouter |
 | Bank tools | Loot: Bank Groups, Bank Marker, Bank Move | – | – | Naowh Forever |
 | Loot feed and loot alerts | Loot: Loot Feed, Loot Alert, Loot Card, Loot Session, Loot Zones | – | – | Naowh Forever |
 | Group loot rolls | Loot: Loot Rolls, Roll Bars | – | – | Naowh Forever |
