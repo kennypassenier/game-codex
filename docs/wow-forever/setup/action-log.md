@@ -242,7 +242,8 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | Naowh Forever | Waypoint card and edge pin off, because they covered the player frame; the bar at the top stays |
 | Edit Mode | Stance bar moved to the left of the bottom bars; tooltip above the target of target (I moved it there later). `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
 | Forever Unit Frames, later that day | Its raid frames switched off on every character, because they hid the game's slide-out group panel; player, target and the frames around them 8 higher, so the threat bar clears action bar 3 |
-| Bottom row, later that day | Action bars 1 to 3, stance and pet bar, XP bar, chat and damage meter 8 lower; shortcut buttons, item buttons and bag space down to the bottom edge; action bar 4 20 higher, because the stance bar covered its second row. Copy of the old settings: `backups\2026-12-30-voor-onderbalk` |
+| Bottom row, later that day | Action bars 1 to 3, stance and pet bar, XP bar, chat and damage meter 8 lower; shortcut buttons, item buttons and bag space down to the bottom edge; action bar 4 level with bar 3. Copy of the old settings: `backups\2026-12-30-voor-onderbalk` |
+| Leatrix Plus | Hide stance bar on (every character): it covered action bar 4, and the druid forms are on the action bars. To check on the other classes |
 | RestedXP | Active Items moved to the right, between the target frame and the swing timer; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
