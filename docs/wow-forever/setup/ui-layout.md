@@ -73,11 +73,14 @@ Called "Cockpit": everything needed in a fight sits together at the bottom cente
 
 | Zone | Left | Center | Right |
 | :--- | :--- | :--- | :--- |
-| Top | Tooltip | Buffs, waypoint bar | Journey card, minimap |
+| Top | – | Buffs, waypoint bar | Journey card, minimap |
 | Middle | Party frames, each with its target | Character, nameplates | Boss frames, Questie tracker |
-| Bottom | Damage meter, chat, missing buffs, RestedXP active items | Player and target frames with combo points between them, pet above the player, focus above the target of target, action bars | Swing timer, RestedXP guide, menu and bags |
+| Bottom | Damage meter, chat, missing buffs, action bar 4, stance bar, bag space | Player and target frames with combo points between them, pet above the player, focus above the target of target, action bars | RestedXP active items, swing timer, RestedXP guide, menu and bags |
 
-- Chat, minimap and tracker stay as they were.
+- Everything on the bottom row stands against the bottom edge of the screen; action bars 1 to 3 and the XP bar are stacked right above it.
+- The threat bar under the player frame stays clear of action bar 3.
+- Minimap and tracker stay as they were.
+- The tooltip stands above the target of target.
 - The RestedXP guide often grows taller, so the space above it stays free.
 - In a boss fight the boss frames can cover part of the Questie tracker.
 - Every character uses the same Edit Mode layout, `Personal`.

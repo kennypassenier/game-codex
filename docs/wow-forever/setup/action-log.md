@@ -206,6 +206,7 @@ A brand-new character starts with the default UI and per-character addon profile
 | :--- | :--- |
 | Edit Mode layout | Esc → Edit Mode → Layout: `Personal` → close |
 | Ace addons (IceHUD, Threat Plates, RestedXP and others) | Switch every addon that has a `Personal` profile to it; RestedXP's tracking databases stay per character |
+| Forever Unit Frames | `/fuf raid off`, then `/reload`: gives back the game's slide-out group panel with Leave Party; the setting is per character |
 | Naowh Forever | Esc → Naowh Forever → Profiles: `Personal` in use |
 | Baganator | `/baganator` → Profiles: `Personal` |
 | Chattynator | `/chattynator` → Profiles: `Personal` → reload |
@@ -239,11 +240,13 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | IceHUD | Switched off on every character, still installed |
 | Threat Plates | New look in `Personal`; threat colors green, yellow and red; profiles `DRUID`, `Default` and `Courteney Ox` deleted |
 | Naowh Forever | Waypoint card and edge pin off, because they covered the player frame; the bar at the top stays |
-| Edit Mode | Stance bar moved to the left of the bottom bars; tooltip moved to the top left corner. `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
-| RestedXP | Active Items moved to the left under the player frame, because the swing timer covered it; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
+| Edit Mode | Stance bar moved to the left of the bottom bars; tooltip above the target of target (I moved it there later). `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
+| Forever Unit Frames, later that day | Its raid frames switched off on every character, because they hid the game's slide-out group panel; player, target and the frames around them 8 higher, so the threat bar clears action bar 3 |
+| Bottom row, later that day | Action bars 1 to 3, stance and pet bar, XP bar, chat and damage meter 8 lower; shortcut buttons, item buttons and bag space down to the bottom edge; action bar 4 20 higher, because the stance bar covered its second row. Copy of the old settings: `backups\2026-12-30-voor-onderbalk` |
+| RestedXP | Active Items moved to the right, between the target frame and the swing timer; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
-Checked in the addon's test mode and in a solo fight on Keira. Not checked yet: the threat bar in a group and the other characters. Courteney and Shania used a deleted Edit Mode layout: pick `Personal` once in the Edit Mode window if their screen looks like the default one.
+Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Not checked yet: the group panel in a group and the other characters. Shania used a deleted Edit Mode layout: pick `Personal` once in the Edit Mode window if the screen looks like the default one.
 
 Before the profiles were deleted: a second copy of these settings in `backups\2026-12-30-voor-enkel-personal`.
 
