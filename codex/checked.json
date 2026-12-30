@@ -1,4 +1,7 @@
 {
+  "index.md": {
+    "wow-forever/game-rules.md": "3cbda1adaf9c"
+  },
   "wow-forever/camping.md": {
     "wow-forever/gold/profession-costs.md": "0666718fb6cf",
     "wow-forever/gold/professions-plan.md": "b31194db9cae",
@@ -30,6 +33,10 @@
   "wow-forever/characters/spark-twain.md": {
     "wow-forever/characters/index.md": "1ca589067f77"
   },
+  "wow-forever/experience.md": {
+    "wow-forever/game-rules.md": "3cbda1adaf9c",
+    "wow-forever/legacy.md": "ac9fad29f33b"
+  },
   "wow-forever/fishing.md": {
     "wow-forever/gold/profession-costs.md": "0666718fb6cf",
     "wow-forever/gold/professions-plan.md": "b31194db9cae"
@@ -46,6 +53,9 @@
     "wow-forever/characters/index.md": "1ca589067f77",
     "wow-forever/gold/profession-costs.md": "0666718fb6cf"
   },
+  "wow-forever/index.md": {
+    "wow-forever/game-rules.md": "3cbda1adaf9c"
+  },
   "wow-forever/legacy-guide.md": {
     "wow-forever/characters/index.md": "1ca589067f77",
     "wow-forever/gold/profession-costs.md": "0666718fb6cf",
@@ -57,7 +67,7 @@
     "wow-forever/controls/keybind-scheme.md": "edeb70c21cf7"
   },
   "wow-forever/pvp.md": {
-    "wow-forever/game-rules.md": "931a26edc305"
+    "wow-forever/game-rules.md": "3cbda1adaf9c"
   },
   "wow-forever/setup/backup-and-restore.md": {
     "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
