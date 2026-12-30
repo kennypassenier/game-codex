@@ -43,7 +43,7 @@ Riposte can be had at 20 and Blade Flurry at 30 at the earliest; the exact level
 
 Stats, per Icy Veins: weapon damage first, then hit and expertise, Agility, critical strike, Strength, Stamina.
 
-**Poisons** (from the quest The Shattered Salute in Orgrimmar, 20): Instant Poison on both weapons. From 30, Deadly Poison on the off hand for elites and dungeons. Crippling Poison if mobs keep running away.
+**Poisons** (quest chain from The Shattered Salute in Orgrimmar, 20; needs about 80 Lockpicking and ends in Tarren Mill, where the debuff that hinders Stealth is cured): Instant Poison on both weapons. From 30, Deadly Poison on the off hand for elites and dungeons. Crippling Poison if mobs keep running away.
 
 ## Bars
 
