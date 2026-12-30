@@ -206,7 +206,7 @@ A brand-new character starts with the default UI and per-character addon profile
 | :--- | :--- |
 | Edit Mode layout | Esc → Edit Mode → Layout: `Personal` → close |
 | Ace addons (IceHUD, Threat Plates, RestedXP and others) | Switch every addon that has a `Personal` profile to it; RestedXP's tracking databases stay per character |
-| Forever Unit Frames | `/fuf raid off`, then `/reload`: gives back the game's slide-out group panel with Leave Party; the setting is per character |
+| Forever Unit Frames | `/fuf raid`, tab General: switch off "Hide Blizzard's raid frames" first, then "Show raid frames", then `/reload`. This gives back the game's slide-out group panel with Leave Party. The setting is per character; do it before trying other themes, because a new theme copies the current settings |
 | Naowh Forever | Esc → Naowh Forever → Profiles: `Personal` in use |
 | Baganator | `/baganator` → Profiles: `Personal` |
 | Chattynator | `/chattynator` → Profiles: `Personal` → reload |
@@ -242,6 +242,7 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | Naowh Forever | Waypoint card and edge pin off, because they covered the player frame; the bar at the top stays |
 | Edit Mode | Stance bar moved to the left of the bottom bars; tooltip above the target of target (I moved it there later). `Personal` now holds what `Healer` held; `Healer` and `Healer Role Sort` deleted |
 | Forever Unit Frames, later that day | Its raid frames switched off on every character, because they hid the game's slide-out group panel; player, target and the frames around them 8 higher, so the threat bar clears action bar 3 |
+| Forever Unit Frames, group panel | The panel was hidden again on Keira: the addon keeps separate raid settings per theme, and Keira's 13 stored themes still had the raid frames on. "Show raid frames" and "Hide Blizzard's raid frames" are now both off on every character and in every stored theme. Seen in a party after a reload: the panel slides out and shows Leave Party |
 | Bottom row, later that day | Action bars 1 to 3, stance and pet bar, XP bar, chat and damage meter 8 lower; shortcut buttons, item buttons and bag space down to the bottom edge; action bar 4 level with bar 3. Copy of the old settings: `backups\2026-12-30-voor-onderbalk` |
 | Leatrix Plus | Hide stance bar on (every character): it covered action bar 4. Flip's stances, Courteney's forms and Keira's Stealth are on their action bars |
 | Pet bar | Three rows between the player and target frame, because it covered the threat bar |
@@ -249,7 +250,7 @@ New screen layout, set up in game on Keira. Backup first: the whole `WTF` folder
 | RestedXP | Active Items moved to the right, between the target frame and the swing timer; gear upgrades in Active Items switched off for every character, so it only shows what the current guide steps need |
 | ForeverBuffed | Bar moved from the middle to the left of the player frame, icons 32 px, three per row, growing upwards |
 
-Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Later that day every character in use was logged in and looked at: `Personal` is active and nothing overlaps, except the Questie tracker over the target of target when many quests are open (Shania, Flip). Not checked yet: the group panel in a group, and a warlock's pet bar and a shaman's totems, because Grim and Spark are level 1.
+Checked on Keira (test mode and a solo fight) and Courteney (threat bar in a dungeon group). Later that day every character in use was logged in and looked at: `Personal` is active and nothing overlaps, except the Questie tracker over the target of target when many quests are open (Shania, Flip). Not checked yet: a warlock's pet bar and a shaman's totems, because Grim and Spark are level 1.
 
 Before the profiles were deleted: a second copy of these settings in `backups\2026-12-30-voor-enkel-personal`.
 
