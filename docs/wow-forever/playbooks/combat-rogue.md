@@ -59,10 +59,12 @@ New layout, designed December 29, 2026, and **in the game since level 10** (read
 
 ### Bar 1 in a fight (keys 1–6, 7–9 clicked)
 
+**Riposte goes on key 2** as soon as you have the talent (20–22): drag it over Backstab. Until then it is not on the bar.
+
 | Key | Now (level 10) | Later |
 | :--- | :--- | :--- |
 | 1 | SS: Sinister Strike, finds a target (macro) | – |
-| 2 `é` | Backstab (behind, dagger only) | Riposte (20–22, talent) |
+| 2 `é` | Backstab (behind, dagger only) | **Riposte** (20–22, talent) replaces Backstab |
 | 3 | Eviscerate | – |
 | 4 | Slice and Dice | – |
 | 5 | – | Shank (24) |
