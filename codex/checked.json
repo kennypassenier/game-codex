@@ -65,16 +65,16 @@
   },
   "wow-forever/setup/features/auction.md": {
     "wow-forever/gold/tsm-setup.md": "df55b39a51a6",
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/bags.md": {
     "wow-forever/gold/tsm-setup.md": "df55b39a51a6",
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/chat.md": {
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/combat.md": {
@@ -86,7 +86,7 @@
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/gear.md": {
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/gearrouter.md": "8aaf4374dae5",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
@@ -99,33 +99,33 @@
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/maps.md": {
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/professions.md": {
     "wow-forever/gold/profession-costs.md": "0666718fb6cf",
     "wow-forever/gold/professions-plan.md": "b31194db9cae",
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/features/questing.md": {
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/gearrouter.md": {
     "wow-forever/controls/keybind-scheme.md": "edeb70c21cf7",
-    "wow-forever/setup/addon-inventory.md": "fa8d3ed655ab",
-    "wow-forever/setup/features/gear.md": "3c81d49f1a06",
-    "wow-forever/setup/own-addons.md": "69948614e62d"
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
+    "wow-forever/setup/features/gear.md": "6f1d195e7344",
+    "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/index.md": {
-    "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
     "wow-forever/setup/own-addons.md": "09028b06566b"
   },
   "wow-forever/setup/own-addons.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8d3ed655ab",
-    "wow-forever/setup/features/gear.md": "3c81d49f1a06",
-    "wow-forever/setup/gearrouter.md": "4d751591baa1"
+    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
+    "wow-forever/setup/features/gear.md": "6f1d195e7344",
+    "wow-forever/setup/gearrouter.md": "8aaf4374dae5"
   },
   "wow-forever/setup/ui-layout.md": {
     "wow-forever/setup/addon-inventory.md": "db52002b0fa0",
