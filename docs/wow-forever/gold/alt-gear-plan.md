@@ -130,7 +130,7 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 | 49 | **Viking Warhammer** (+5 Strength, +11 Stamina) | 35.8 | 4g | 4g 17s |
 | | **Total** | | **10g 70s** | **12g 31s** |
 
-### Keira Quietly: Rogue, 8
+### Keira Quietly: Rogue
 
 [Combat](../playbooks/combat-rogue) until at least 30: a slow, hard-hitting main hand, and an off hand with good damage.
 
@@ -146,6 +146,7 @@ Protection: one-hander and shield. Shields come from quests and dungeons, such a
 | 49 | **Viking Warhammer** (+5 Strength, +11 Stamina) | | 35.8 | Vanquisher's Sword | 4g | 4g 17s |
 | | **Total** | | | | **10g 70s** | **12g 31s** |
 
+- **Worn at level 21 (December 30, 2026):** Wingblade in the main hand, Meathook Slicer in the off hand. Compare the Diamond Hammer with them before buying it.
 - **Bought for level 9–10 (December 29, 2026, 1g 96s with the sword):** Pioneer Tunic of the Wolf, Grizzly Pants of the Falcon, Light Leather Bracers, and from 10 Lupine Cord of Power, Ceremonial Leather Gloves, Embossed Leather Boots and Mystic's Cape.
 - **Shared one-hander:** take a slow axe if you can; rogues can use axes without training. It must not be "Main Hand" only, or it cannot move to the off hand.
 - **Ironpatch Blade (15) is off the list.** It now costs 7g and hits no harder than the free Hammer of Orgrimmar (24–46 against 25–47). Only buy it if you skip Ragefire Chasm.

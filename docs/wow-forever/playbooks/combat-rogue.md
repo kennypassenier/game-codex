@@ -39,7 +39,7 @@ Riposte can be had at 20 and Blade Flurry at 30 at the earliest; the exact level
 - **Off hand: high damage too.** Shank (24) strikes with the off hand.
 - **Weapon skills.** Rogues know daggers, axes and thrown weapons. Learn **Maces** from Ansekhwa in Thunder Bluff and **Swords** from Archibald in Undercity before you need them. A new skill starts low, so expect misses at first.
 - **Keep one dagger in the bags.** Backstab and Ambush need a dagger in the main hand; one guide advises having it for Ambush during the Horde poison quest at 20.
-- What to get and what it costs: [Alt gear plan](../gold/alt-gear-plan#keira-quietly-rogue-8).
+- What to get and what it costs: [Alt gear plan](../gold/alt-gear-plan#keira-quietly-rogue).
 
 Stats, per Icy Veins: weapon damage first, then hit and expertise, Agility, critical strike, Strength, Stamina.
 
@@ -47,7 +47,7 @@ Stats, per Icy Veins: weapon damage first, then hit and expertise, Agility, crit
 
 ## Bars
 
-New layout, designed December 29, 2026, and **in the game since level 10** (read back the same day).
+New layout, designed December 29, 2026, and **in the game**: read back at level 21 on December 30, 2026.
 
 ### Why it looks like this
 
@@ -59,32 +59,32 @@ New layout, designed December 29, 2026, and **in the game since level 10** (read
 
 ### Bar 1 in a fight (keys 1–6, 7–9 clicked)
 
-**Riposte goes on key 2** as soon as you have the talent (20–22): drag it over Backstab. Until then it is not on the bar.
+**Riposte is on key 2.** It comes from a talent (20–22) and replaced Backstab there.
 
-| Key | Now (level 10) | Later |
+| Key | Now (level 21) | Later |
 | :--- | :--- | :--- |
 | 1 | SS: Sinister Strike, finds a target (macro) | – |
-| 2 `é` | Backstab (behind, dagger only) | **Riposte** (20–22, talent) replaces Backstab |
+| 2 `é` | **Riposte** (after a parry) | – |
 | 3 | Eviscerate | – |
 | 4 | Slice and Dice | – |
 | 5 | – | Shank (24) |
 | 6 | – | Blade Flurry (30–32, talent) |
-| 7 (click) | – | Expose Armor (14), for bosses |
-| 8 (click) | – | Feint (16), for groups |
+| 7 (click) | Expose Armor, for bosses | – |
+| 8 (click) | Feint, for groups | – |
 | 9 (click) | Attack | – |
 
 ### Bar 1 in Stealth (a separate bar)
 
-| Key | Now (level 10) | Later |
+| Key | Now (level 21) | Later |
 | :--- | :--- | :--- |
-| 1 | SS | Garrote (14) |
+| 1 | Garrote | – |
 | 2 `é` | Backstab (behind, dagger only) | Cheap Shot (26), for a mob that hits hard |
 | 3 | Eviscerate | – |
 | 4 | Slice and Dice | – |
 | 6 | – | Distract (22) |
 | 9 (click) | Attack | – |
 
-Sinister Strike stays on key 1 until Garrote, because Backstab does nothing with the sword Keira wears.
+Backstab does nothing with the sword Keira wears; it stays on key 2 until Cheap Shot. Ambush (learned, dagger only) and Pick Lock are on no bar. Rupture is not learned: this build does not use it.
 
 Go into Stealth to see this bar, then drag the spells onto it.
 
@@ -128,10 +128,10 @@ Combat keeps working after 30: Blade Flurry is the only real cleave a rogue has.
 
 ## Macros
 
-These five are in the game (checked again December 29, 2026) and work for Combat unchanged. Kick is there too, see [below](#kick-f8-from-12).
+These five are in the game (checked again December 30, 2026) and work for Combat unchanged. Kick is there too, see [below](#kick-f8-from-12).
 
 ```lua
--- SS (key 1; also in Stealth until Garrote at 14)
+-- SS (key 1 in a fight)
 #showtooltip Sinister Strike
 /cleartarget [dead][help]
 /targetenemy [noexists]
@@ -195,7 +195,7 @@ These five are in the game (checked again December 29, 2026) and work for Combat
 
 #### Kick (F8, from 12)
 
-In the game and on F8 since level 10; the button does nothing until Kick is learned at 12.
+In the game on F8, and Kick is learned.
 
 ```lua
 -- Kick (F8)
