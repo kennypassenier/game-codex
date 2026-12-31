@@ -78,43 +78,43 @@
     "wow-forever/setup/own-addons.md": "f3ff9c95925e"
   },
   "wow-forever/setup/backup-and-restore.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/auction.md": {
-    "wow-forever/gold/tsm-setup.md": "72004505973e",
-    "wow-forever/setup/addon-inventory.md": "84ca4c056694",
-    "wow-forever/setup/own-addons.md": "f3ff9c95925e"
+    "wow-forever/gold/tsm-setup.md": "cac200c733d6",
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/bags.md": {
     "wow-forever/gold/tsm-setup.md": "cac200c733d6",
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/chat.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/combat.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/dungeons.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/gear.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
     "wow-forever/setup/gearrouter.md": "133819910173",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/index.md": {
     "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
     "wow-forever/setup/own-addons.md": "ce849331f0a7"
   },
   "wow-forever/setup/features/interface.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/maps.md": {
     "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
@@ -123,8 +123,8 @@
   "wow-forever/setup/features/professions.md": {
     "wow-forever/gold/profession-costs.md": "ee61c54068d1",
     "wow-forever/gold/professions-plan.md": "e84747c09f14",
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/features/questing.md": {
     "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
@@ -132,9 +132,9 @@
   },
   "wow-forever/setup/gearrouter.md": {
     "wow-forever/controls/keybind-scheme.md": "edeb70c21cf7",
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
     "wow-forever/setup/features/gear.md": "f4fdd2211263",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   },
   "wow-forever/setup/index.md": {
     "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
@@ -146,7 +146,7 @@
     "wow-forever/setup/gearrouter.md": "8aaf4374dae5"
   },
   "wow-forever/setup/ui-layout.md": {
-    "wow-forever/setup/addon-inventory.md": "fa8f4826fcba",
-    "wow-forever/setup/own-addons.md": "ce849331f0a7"
+    "wow-forever/setup/addon-inventory.md": "81bce2701acb",
+    "wow-forever/setup/own-addons.md": "7b3c8f0ed004"
   }
 }
