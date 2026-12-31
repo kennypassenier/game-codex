@@ -6,7 +6,7 @@ State as of December 29, 2026.
 
 | Addon | Job | Command | In the game | Newest in the repo |
 | :--- | :--- | :--- | :--- | :--- |
-| [GearRouter](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.8 (after a game restart) | 0.4.8 |
+| [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | TurnInRoute | Shortest route along all finished quests | `/turnin` | 0.2.0 | 0.2.1 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.2.0 | 0.3.0 |
 
@@ -39,8 +39,8 @@ The window and the craft panel are seen working in the game. The newest route ru
 
 | Job | Owner | Before |
 | :--- | :--- | :--- |
-| Gear for other characters | GearRouter | Nothing |
-| Mailing assigned gear | GearRouter, beside the TSM or classic mail window | By hand |
+| Gear for other characters | Gear Router | Nothing |
+| Mailing assigned gear | Gear Router, beside the TSM or classic mail window | By hand |
 | Mailing profession materials | TSM groups | Unchanged |
 | Order of quest turn-ins | TurnInRoute, on top of Shortest Path Forever | By hand |
 | What to craft next, and what to buy for it | Professional Help | Naowh Forever's skill-up plan |

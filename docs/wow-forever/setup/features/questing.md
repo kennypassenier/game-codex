@@ -26,7 +26,7 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | What to buy at the class trainer | Used on some profiles (trainer automation) | – | Available (Training Planner; QoL: Trainer) | – | RestedXP |
 | Talent advice | Available (talents) | – | Used (Training Planner: my builds are saved there) | – | Naowh Forever |
 | XP rate and leveling report | Used | – | Available (QoL: XP) | – | RestedXP |
-| Gear upgrades while leveling | Used (item upgrades) | – | – | GearRouter for the other characters | See the [gear area](./gear) |
+| Gear upgrades while leveling | Used (item upgrades) | – | – | Gear Router for the other characters | See the [gear area](./gear) |
 | Rares, library books, sleeping bag | – | – | Available (Discovery) | RareScanner | See the maps area |
 | Targeting macro for guide mobs | Used (target automation, `RXPTargeting` macro) | – | – | – | RestedXP |
 

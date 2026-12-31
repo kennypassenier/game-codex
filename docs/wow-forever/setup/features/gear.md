@@ -57,7 +57,7 @@ GearQuest Forever is gone: it used a different source (Wowhead) and showed other
 
 ## Gear for other characters
 
-Naowh's BiS List looks at the character I play. For everyone else, our own [GearRouter](../gearrouter) decides: it compares a green or better drop with the gear of every character, says who gains most or that it can be sold, and mails it there. An item that is an upgrade for the character holding it is kept, not suggested for mailing. It uses the same Naowh stat weights, so procs and use effects show as "can't assess" and need a look by hand.
+Naowh's BiS List looks at the character I play. For everyone else, our own [Gear Router](../gearrouter) decides: it compares a green or better drop with the gear of every character, says who gains most or that it can be sold, and mails it there. An item that is an upgrade for the character holding it is kept, not suggested for mailing. It uses the same Naowh stat weights, so procs and use effects show as "can't assess" and need a look by hand.
 
 ## Need reminder
 

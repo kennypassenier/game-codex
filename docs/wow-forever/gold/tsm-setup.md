@@ -63,7 +63,7 @@ Checked on a screenshot of December 20, 2026 (Ring of Saviors). Every price line
 
 | Block in the tooltip today | From | Action |
 | :--- | :--- | :--- |
-| GearRouter: best characters | [GearRouter](../setup/gearrouter) (own addon) | Stays; not a price |
+| Gear Router: best characters | [Gear Router](../setup/gearrouter) (own addon) | Stays; not a price |
 | Item ID | Naowh Forever (Item ID on tooltips) | Stays; not a price |
 | Market Price "… each, 16m ago" | Naowh QoL: Auction Prices, from its own last scan | Off (Auction Prices tooltip) |
 | TSM General Info and TSM AuctionDB | TradeSkillMaster | Stays: the only prices |
@@ -193,7 +193,7 @@ Routine on every character, with full bags:
 
 TSM groups are fixed item lists, not filters by item type: a new kind of item lands in the Base Group until I drag it into a category (TSM, Groups, the ungrouped list shows my bag items first).
 
-Gear for another character is mailed with [GearRouter](../setup/gearrouter#mailing-gear), beside the TSM mail window, not with a TSM group.
+Gear for another character is mailed with [Gear Router](../setup/gearrouter#mailing-gear), beside the TSM mail window, not with a TSM group.
 
 What still needs me: soulbound gear that is in no equipment set (TSM never sells soulbound items), and recipes outside the six crafts (cooking, first aid, fishing), which the Base Group posts.
 

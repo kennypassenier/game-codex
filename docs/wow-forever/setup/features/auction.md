@@ -42,7 +42,7 @@ Read from each addon's own code and settings on December 19, 2026.
 | Price floor and ceiling | Minimum and maximum price per operation | None (warns on low or below-vendor prices) | Undercut and "ask before a bad post" | TSM |
 | Never sell (blacklist) | Group without an auctioning operation, vendoring "Enable selling" off | Hide item | Ignore list, protected items | TSM, mirrored with Auctionator's Hide |
 | Always sell (whitelist) | Groups with an auctioning or vendoring operation | Favourites and custom groups | Sell list | TSM |
-| Mail gear to the character it suits | – | – | – | [GearRouter](../gearrouter#mailing-gear) (own addon) |
+| Mail gear to the character it suits | – | – | – | [Gear Router](../gearrouter#mailing-gear) (own addon) |
 | Mail items to another character | Mailing operations (for example all cloth and tailoring patterns to Laura) | – | Mail groups | TSM |
 | Cancel undercut auctions | Cancel scan | Undercut scan, cancel shortcut | Cancel next undercut auction | TSM |
 | Sniper and deals | Sniper with price strings | – | Sniper, watch list, vendor flips | TSM |

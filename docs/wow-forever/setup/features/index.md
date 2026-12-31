@@ -35,7 +35,7 @@ Elements I use and want to keep, whatever else changes. Identified from screensh
 | [Bags and inventory](./bags) | Baganator, Syndicator, Naowh Forever: Bags and QoL Loot | <Badge type="warning" text="Draft" /> |
 | [Auction house and gold](./auction) | TradeSkillMaster, Auctionator, Naowh Forever: The Market | <Badge type="warning" text="Draft" /> |
 | [Professions](./professions) | Naowh Forever: Professions and QoL, Professional Help, Forever Fishing, TradeSkillMaster, GatherMate2 | <Badge type="warning" text="Draft" /> |
-| [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); GearRouter for the other characters | <Badge type="warning" text="Draft" /> |
+| [Gear](./gear) | Naowh Forever: BiS List (with Icy Veins lists); Gear Router for the other characters | <Badge type="warning" text="Draft" /> |
 | [Dungeons and raids](./dungeons) | Naowh Forever: Dungeon Journal and Raid Tools, Attune, OpenMap | <Badge type="warning" text="Draft" /> |
 | [Interface and quality of life](./interface) | Leatrix Plus, Naowh Forever: QoL and Utilities, Plumber, BlizzMove, MinimapButtonButton, LayerSwap, BugSack, DialogueUI, Hunter Ammo Forever | <Badge type="warning" text="Draft" /> |
 
@@ -45,7 +45,7 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 
 | Addon | Outcome | Area |
 | :--- | :--- | :--- |
-| [GearRouter, TurnInRoute, Professional Help](../own-addons) | Our own addons | Gear, questing, professions |
+| [Gear Router, TurnInRoute, Professional Help](../own-addons) | Our own addons | Gear, questing, professions |
 | Naowh Forever (with its modules) | Stays; The Market, Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana are off | All |
 | Forever Unit Frames | Used since December 30, 2026, replaces IceHUD | Combat |
 | IceHUD | Switched off, still installed | Combat |
@@ -107,6 +107,6 @@ A layout or profile named `test` is renamed to `Personal`; this applies to the E
 | :--- | :--- | :--- |
 | Profiles | Forever Unit Frames, Threat Plates, GatherMate2, Questie, RareScanner, RestedXP Guides, Baganator, TradeSkillMaster, Naowh Forever, Shortest Path Forever, OpenMap, ForeverFishing | Every character uses `Personal`; variants follow the naming rule below |
 | Account-wide only | Leatrix Plus, BlizzMove, BugSack, BugGrabber, DialogueUI, LayerSwap, MinimapButtonButton, Hunter Ammo Forever, Syndicator, TSM App Helper | One setting for every character automatically |
-| Account-wide plus character data | GearRouter, TurnInRoute, Professional Help, ForeverBuffed, GlowingBars, Plumber, RestedXP Missed Quests, Attune, Auctionator | Settings shared; per character only progress or small choices |
+| Account-wide plus character data | Gear Router, TurnInRoute, Professional Help, ForeverBuffed, GlowingBars, Plumber, RestedXP Missed Quests, Attune, Auctionator | Settings shared; per character only progress or small choices |
 
 Read from each addon's code and `.toc` file on December 19, 2026; the exact profile options per addon are checked when it is set up.

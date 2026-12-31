@@ -77,7 +77,7 @@ export default withMermaid({
                     items: [
                         { text: 'Overview', link: '/wow-forever/setup/' },
                         { text: 'Own addons', link: '/wow-forever/setup/own-addons' },
-                        { text: 'GearRouter', link: '/wow-forever/setup/gearrouter' },
+                        { text: 'Gear Router', link: '/wow-forever/setup/gearrouter' },
                         { text: 'Backup and restore', link: '/wow-forever/setup/backup-and-restore' },
                         { text: 'Addon inventory', link: '/wow-forever/setup/addon-inventory' },
                         { text: 'Addon features', link: '/wow-forever/setup/features/' },
