@@ -4,13 +4,13 @@ How I make gold in WoW Forever (EU, Normal ruleset, Horde), with as little effor
 
 ## Strategy
 
-| Method | Effort | Risk | Status |
-| :--- | :--- | :--- | :--- |
-| Sell own materials fast (herbs, leather, scarce materials) | Low | Low | <Badge type="tip" text="In use" /> |
-| Buy auctions below vendor price and vendor them | Low | Near zero | <Badge type="warning" text="Planned" /> |
-| Profession cooldowns on alts | Very low once set up | Low | <Badge type="warning" text="Planned" /> |
-| Crafting for profit with TSM | Medium | Low to medium | <Badge type="warning" text="Planned" /> |
-| Weekly cycle around the raid reset | Low | Medium | <Badge type="warning" text="Planned" /> |
+| Method | Effort | Risk |
+| :--- | :--- | :--- |
+| Sell own materials fast (herbs, leather, scarce materials) | Low | Low |
+| Buy auctions below vendor price and vendor them | Low | Near zero |
+| Profession cooldowns on alts | Very low once set up | Low |
+| Crafting for profit with TSM | Medium | Low to medium |
+| Weekly cycle around the raid reset | Low | Medium |
 
 ## Market rules
 
@@ -39,5 +39,5 @@ Source: [Blizzard, WoW: Forever hotfixes](https://worldofwarcraft.blizzard.com/e
 | [Professions plan](./professions-plan) | Which character gets which profession and cooldown |
 | [Alt gear plan](./alt-gear-plan) | What to buy for each alt while leveling, at which level, and what it costs |
 | [Checked methods](./checked-methods) | Tips from others and a scan of every recipe, checked with Forever prices: no good AFK craft right now |
-| [Profession costs](./profession-costs) | What it costs today to level each craft, the cheapest routes, and what the cooldowns earn |
-| [Crafting profits](./crafting-profits) | Per crafter, from which skill each profession makes money on the auction house, and the next goal |
+| [Profession costs](./profession-costs) | What it costs to level each craft, the cheapest routes, and what the cooldowns earn |
+| [Crafting profits](./crafting-profits) | Per crafter, from which skill each profession makes money on the auction house, and the goal |

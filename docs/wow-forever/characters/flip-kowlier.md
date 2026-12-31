@@ -7,7 +7,6 @@ Warrior. The account's blacksmith.
 | Topic | Value |
 | :--- | :--- |
 | Class | Warrior |
-| Level and skills | On the [roster](./#roster) |
 | Primary professions | Mining, Blacksmithing |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
@@ -15,11 +14,6 @@ Warrior. The account's blacksmith.
 ## Playbook
 
 [Protection Warrior playbook](../playbooks/protection-warrior). Professions: Mining + Blacksmithing.
-
-## Goals
-
-- [x] Sunder typo fixed, mouse map on the scheme, stance bars (December 21, 2026)
-- [ ] Bags: one free slot on December 21; Mail/plate for later was sorted by hand
 
 ## Macros
 

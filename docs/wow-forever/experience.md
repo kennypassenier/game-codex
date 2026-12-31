@@ -61,7 +61,7 @@ Rested XP is a bonus pool that doubles the XP you get from kills until it runs o
 - You earn it while resting in an inn, a capital city or near a Cozy Sleeping Bag, including while logged out there.
 - Rate: 5% of your current level's requirement per 8 hours.
 - Cap: 150% of a level, shown as 30 bubbles on the XP bar. Filling it from empty takes about 10 days.
-- The Legacy talent **Well Rested** raises both the rate and the cap by 4% per rank. See [Legacy](./legacy).
+- The Legacy talent **Well Rested** raises both the rate and the cap by 4% per rank. See [Legacy points](./legacy-guide).
 
 ## XP buffs
 

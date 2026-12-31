@@ -4,21 +4,21 @@ My WoW Forever characters, their professions and their role in the setup. Each a
 
 ## Roster
 
-| Character | Class | Level | Primary professions | Secondary professions | Role |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| [Courteney Ox](./courteney-ox) | Druid | 60 | Skinning 300, Herbalism 85 | Fishing 263, Cooking 129, First Aid 58 | Main; gathers herbs, leather and scarce materials |
-| [Shania Gooris](./shania-gooris) | Hunter | 30 | Skinning 218, Leatherworking 222 | First Aid 72, Fishing 8 | Leatherworking |
-| [Laura Tesoro](./laura-tesoro) | Mage | 15 | Skinning 96, Tailoring 150 | First Aid 56 | Tailoring |
-| [Flip Kowlier](./flip-kowlier) | Warrior | 20 | Mining 18, Blacksmithing 150 | First Aid 86, Cooking 10 | Blacksmithing |
-| [Keira Quietly](./keira-quietly) | Rogue | 22 | Skinning 66, Mining 2 | – | Combat (until at least 30); gathers |
-| [Spark Twain](./spark-twain) | Shaman | 1 | – (planned: Engineering) | – | Enhancement; Engineering |
-| [Pray Romano](./pray-romano) | Priest | 1 | – (planned: Herbalism, Alchemy) | – | Shadow; Alchemy |
-| [Aura Dern](./aura-dern) | Paladin | 1 | – | – | Retribution |
-| [Grim Burton](./grim-burton) | Warlock | 1 | – (planned: Enchanting) | – | Affliction; Enchanting |
-| Henry Hoard | Warrior | 1 | – | – | Bank character |
-| Stephen Coldbert | Warlock | 1 | – | – | Not used now |
+| Character | Class | Professions | Role |
+| :--- | :--- | :--- | :--- |
+| [Courteney Ox](./courteney-ox) | Druid | Skinning, Herbalism | Main; gathers herbs, leather and scarce materials |
+| [Shania Gooris](./shania-gooris) | Hunter | Skinning, Leatherworking | Leatherworking |
+| [Laura Tesoro](./laura-tesoro) | Mage | Skinning, Tailoring | Tailoring |
+| [Flip Kowlier](./flip-kowlier) | Warrior | Mining, Blacksmithing | Blacksmithing |
+| [Keira Quietly](./keira-quietly) | Rogue | Skinning, Mining | Combat (until at least 30); gathers |
+| [Spark Twain](./spark-twain) | Shaman | Engineering | Enhancement; Engineering |
+| [Pray Romano](./pray-romano) | Priest | Herbalism, Alchemy | Shadow; Alchemy |
+| [Aura Dern](./aura-dern) | Paladin | – | Retribution |
+| [Grim Burton](./grim-burton) | Warlock | Enchanting | Affliction; Enchanting |
+| Henry Hoard | Warrior | – | Bank character |
+| Stephen Coldbert | Warlock | – | Not used now |
 
-Levels and skills as of December 29, 2026 (Keira's level: December 31), read from my addons. **This table is the only place for levels and skills**; other pages link here. The goal is every class and every profession on the account.
+The goal is every class and every profession on the account.
 
 ## More
 

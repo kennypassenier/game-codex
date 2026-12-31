@@ -7,7 +7,6 @@ Hunter. Leatherworker.
 | Topic | Value |
 | :--- | :--- |
 | Class | Hunter |
-| Level and skills | On the [roster](./#roster) |
 | Primary professions | Skinning, Leatherworking |
 | Keybinds | Character-specific (own `bindings-cache.wtf`) |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
@@ -16,12 +15,9 @@ Hunter. Leatherworker.
 
 [Beast Mastery Hunter playbook](../playbooks/beast-mastery-hunter). Receives the TSM group `Prof > Leatherworking` (mailing `Send to Leatherworker`). Uses the account keybind set since December 21, 2026. Pet bar at the bottom right, left of the RestedXP guide.
 
-## Goals
+## Per level
 
-- [ ] Level 35 for Artisan Leatherworking
-- [x] Account keybind set instead of her own (December 21, 2026); the old G/H BetterFishing binds are gone with it
-- [x] Hawk typo fixed, mouse map and macros (December 21, 2026)
-- [ ] Set the `Disengage` and `FD Mount` macro icons (still a question mark in the macro window)
+- Level 35: Artisan Leatherworking, then 250 for Refined Deeprock Salt
 
 ## Macros
 

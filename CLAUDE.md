@@ -2,7 +2,7 @@
 
 - Public repo: no raw settings files, account names or other private data. Content in English.
 - Sources must be about WoW Forever, not Classic Era, Anniversary or retail.
-- One fact, one place: levels and profession skills live only in `docs/wow-forever/characters/index.md`. Other pages link to it.
+- No progress on any page: no current levels, skills, point totals or done/to-do lists of my characters. Guides are plain, ordered steps. `setup/action-log.md` is the log of setup changes and the only exception.
 
 ## Keeping pages in step
 

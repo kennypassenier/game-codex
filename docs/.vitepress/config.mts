@@ -67,8 +67,7 @@ export default withMermaid({
                         { text: 'Professions', link: '/wow-forever/professions' },
                         { text: 'Fishing', link: '/wow-forever/fishing' },
                         { text: 'Camping', link: '/wow-forever/camping' },
-                        { text: 'Legacy', link: '/wow-forever/legacy' },
-                        { text: 'Legacy points guide', link: '/wow-forever/legacy-guide' },
+                        { text: 'Legacy points', link: '/wow-forever/legacy-guide' },
                         { text: 'PvP and honor', link: '/wow-forever/pvp' }
                     ]
                 },

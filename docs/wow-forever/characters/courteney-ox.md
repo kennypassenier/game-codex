@@ -7,7 +7,6 @@ Druid. Main character and the account's main gatherer: Travel Form lets a druid 
 | Topic | Value |
 | :--- | :--- |
 | Class | Druid |
-| Level and skills | On the [roster](./#roster) |
 | Primary professions | Skinning, Herbalism |
 | Secondary professions | Fishing, Cooking, First Aid |
 | Keybinds | Account-wide (no character-specific bindings file) |
@@ -24,13 +23,6 @@ Three gear sets in the game's Equipment Manager: **Cat**, **Bear** and **Resto**
 - Every check compares all items in the bags with all three sets, using Naowh's stat weights.
 - The Resto-only pieces are kept in the bank. A Resto check needs the bank open.
 - Procs and use effects are not in the weights and are judged by hand.
-
-## Goals
-
-- [x] Level 60
-- [ ] Herbalism to 300
-- [x] Mouse map, keybinds and macros (December 21, 2026)
-- [ ] Set the `Buff` macro icon to Mark of the Wild (still a question mark in the macro window)
 
 ## Macros
 

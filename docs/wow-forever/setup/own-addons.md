@@ -28,7 +28,7 @@ Finds the order of quest turn-ins with the shortest total travel time, not just 
 Shows the professions and materials of every character and plans the next steps.
 
 - `/phelp` opens the window, `/phelp shop` the shopping list.
-- **Leveling steps:** the lowest spending, using materials I already own first. It suggests buying earlier only when that saves 1g or more. Primary crafts below 150 get 150 as their goal, for the [Legacy](../legacy) point.
+- **Leveling steps:** the lowest spending, using materials I already own first. It suggests buying earlier only when that saves 1g or more. Primary crafts below 150 get 150 as their goal, for the [Legacy](../legacy-guide) point.
 - **Craft panel:** sits beside Naowh Forever's profession window.
 - **Shopping list:** "Add a recipe" adds any recipe times a number, leaves out what I own, and gives text to paste into TSM's search.
 - It does not mail anything: TSM's groups do that.

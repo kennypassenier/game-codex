@@ -1,53 +1,51 @@
 # Profession costs and earnings
 
-What it costs to level each crafting profession at today's auction house prices, and what it can earn afterwards. Calculated for my own characters and their current skill.
+What it costs to level each crafting profession at today's auction house prices, and what it can earn afterwards. Every cost counts from skill 1.
 
-**Prices:** TSM data for my auction house (EU, Normal, Horde) of December 28, 2026, 17:14 UTC. **Recipes:** Forever reagents, skill ranges and trainer costs from Naowh Forever's recipe data. This page replaces the older profit numbers in [Crafting profits](./crafting-profits) for the recipes named here.
+**Prices:** TSM data for my auction house (EU, Normal, Horde) of December 29, 2026, 00:11 UTC, for the leveling costs, and of December 28, 17:14 UTC, for the earnings. **Recipes:** Forever reagents, skill ranges and trainer costs from Naowh Forever's recipe data. This page replaces the older profit numbers in [Crafting profits](./crafting-profits) for the recipes named here.
 
 ## In short
 
-- **Mooncloth is by far the best earner:** about 34g per craft, one craft every 95 hours. Two crafts pay back everything Laura still has to spend to reach Tailoring 230.
+- **Mooncloth is by far the best earner:** about 34g per craft, one craft every 95 hours. Two to three crafts pay back all of Tailoring 1 to 230.
 - **Arcanite Bar is second:** about 8g per craft every 47 hours, for a total investment of about 25g on Pray.
 - **Refined Deeprock Salt is third, but its price is falling fast:** 36g on average before, 12g today.
 - **Bolt of Mageweave earns nothing:** 21s of cloth becomes a bolt that brings in 21–22s after the auction house cut.
-- **All six crafts to 150** (the first Legacy step) cost about **35g together**.
+- **All six crafts to 150** (the first Legacy step) cost about **40g together**.
 - **300 is only worth it for my own use.** The last 75 points cost more than everything before them, most of all for Tailoring and Blacksmithing.
 
 ## Cost to level
 
 Cash needed when buying every material, including recipes and trainer ranks. The columns are per bracket, not cumulative.
 
-| Profession | Who, from | To 75 | 75–150 | 150–225 | 225–300 | Total to 300 | Possibly back |
+| Profession | Who | To 75 | 75–150 | 150–225 | 225–300 | Total to 300 | Possibly back |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Alchemy | Pray, 0 | 25s | 1g 85s | 4g 13s | 18g 45s | **24g 67s** | 10g |
-| Enchanting | Grim, 0 | 1g 07s | 3g 13s | 8g 46s | 69g 03s | **81g 70s** | – |
-| Engineering | Spark, 0 | 1g 30s | 4g 19s | 11g 84s | 51g 91s | **69g 24s** | 37g |
-| Leatherworking | Shania, 93 | done | 6g 46s | 32g 97s | 156g 07s | **195g 50s** | 111g |
-| Tailoring | Laura, 128 | done | 5g 52s | 51g 15s | 389g 60s | **446g 27s** | 230g |
-| Blacksmithing | Flip, 5 | 16s | 10g 84s | 50g 02s | 348g 01s | **409g 03s** | 80g |
-| **All six** | | | | | | **about 1,226g** | |
+| Alchemy | Pray | 25s | 1g 80s | 4g 37s | 18g 76s | **25g 18s** | 10g |
+| Enchanting | Grim | 1g 18s | 3g 02s | 8g 70s | 56g 66s | **69g 56s** | 21g |
+| Engineering | Spark | 1g 30s | 4g 07s | 11g 68s | 49g 58s | **66g 63s** | 37g |
+| Leatherworking | Shania | 61s | 6g 51s | 33g 17s | 149g 66s | **189g 95s** | 123g |
+| Tailoring | Laura | 59s | 10g 78s | 51g 05s | 381g 70s | **444g 12s** | 235g |
+| Blacksmithing | Flip | 16s | 10g 68s | 48g 30s | 339g 96s | **399g 10s** | 81g |
+| **All six** | | | | | | **about 1,195g** | |
 
 "Possibly back" is the auction house value of what gets crafted, at the lowest of four price measures, minus the 5% cut and limited to three days of average sales per item. It is an estimate: crafted leveling gear sells slowly, so do not count on it.
 
-| Other | From | Cost to 300 |
-| :--- | :--- | ---: |
-| Cooking (Courteney) | 129 | about 3g, plus the Artisan quest |
-| First Aid (Courteney) | 58 | about 27g, plus the Artisan quest |
-| Mining, Herbalism, Skinning | any | 5g 55s for the ranks; the rest is gathering |
+| Other | Cost to 300 |
+| :--- | ---: |
+| Mining, Herbalism, Skinning | 5g 55s for the ranks; the rest is gathering |
 
-Check: the routes of [Warcraft Tavern](https://www.warcrafttavern.com/forever/guides/type/professions/) at the same prices cost 25g for Alchemy, 61g for Engineering, 109g for Enchanting, 208g for Leatherworking (from 1), 368g for Tailoring (from 1) and 495g for Blacksmithing, without recipes and ranks. The routes below land in the same range.
+Check: the routes of [Warcraft Tavern](https://www.warcrafttavern.com/forever/guides/type/professions/) at the same prices (December 28) cost 25g for Alchemy, 61g for Engineering, 109g for Enchanting, 208g for Leatherworking, 368g for Tailoring and 495g for Blacksmithing, without recipes and ranks. The routes below land in the same range.
 
 ### What it costs to reach the goal that matters
 
-| Goal | Cost from today | Character level needed |
+| Goal | Cost from skill 1 | Character level needed |
 | :--- | ---: | :--- |
-| All six crafts at 150 (Legacy) | about 35g: Alchemy 2g 10s, Enchanting 4g 20s, Engineering 5g 50s, Leatherworking 6g 50s, Tailoring 5g 50s, Blacksmithing 11g | 10 |
-| Tailoring, Leatherworking and Blacksmithing at 225 (Legacy) | 57g, 39g and 61g | 20 |
-| Tailoring 230: Mooncloth | 68g, plus 2g for the pattern | 35 |
+| All six crafts at 150 (Legacy) | about 40g: Alchemy 2g, Enchanting 3g 90s, Engineering 5g 40s, Leatherworking 6g 70s, Tailoring 11g 40s, Blacksmithing 10g 90s | 10 |
+| Tailoring, Leatherworking and Blacksmithing at 225 (Legacy) | 62g, 40g and 59g | 20 |
+| Tailoring 230: Mooncloth | 74g, plus 2g for the pattern | 35 |
 | Alchemy 275: Arcanite | 20g, plus 5g for the recipe and the Philosopher's Stone | 35 |
-| Leatherworking 250: Refined Deeprock Salt | 78g, plus 3g for a Salt Shaker | 35 |
+| Leatherworking 250: Refined Deeprock Salt | 79g, plus 3g for a Salt Shaker | 35 |
 
-Rank levels: 10 for skill 150, 20 for 225, 35 for 300. Today Laura is 15, Shania 30, Flip 20, and Pray, Grim and Spark are 1. So levels, not gold, hold back the three cooldowns.
+Rank levels: 10 for skill 150, 20 for 225, 35 for 300. All three cooldowns need level 35.
 
 ## What it can earn
 
@@ -70,11 +68,11 @@ Rank levels: 10 for skill 150, 20 for 225, 35 for 300. Today Laura is 15, Shania
 
 ### Payback
 
-| Cooldown | Investment from today | Crafts to earn it back | Time |
+| Cooldown | Investment from skill 1 | Crafts to earn it back | Time |
 | :--- | ---: | ---: | :--- |
-| Mooncloth | about 70g | 2–3 | 8–12 days |
+| Mooncloth | about 76g | 2–3 | 8–12 days |
 | Arcanite | about 25g, plus the Philosopher's Stone | 4 | 8 days |
-| Refined Deeprock Salt | about 81g | 8 | 24 days |
+| Refined Deeprock Salt | about 82g | 8 | 24 days |
 
 The time starts once the skill is reached. Money back from selling the crafted items is not counted, so it can go faster.
 
@@ -102,8 +100,8 @@ Few recipes make a profit at today's prices. Only the ones that sell at least fo
 | Tailoring | Bolt of Runecloth, Bolt of Mageweave | 0–1s | 521 and 1,329 | Only useful for skill points |
 | Leatherworking | Mongoose Boots (290) | 6g 39s | 9 | World drop pattern, not on the auction house today |
 | Leatherworking | Barbaric Bracers (130) | 35s | 13 | Vendor pattern |
-| Leatherworking | Low-level Azure and Cloudy pieces (50–55) | 20–29s | 4–13 | Patterns 10–11s from Vayn Moongaze; Shania can make these now |
-| Blacksmithing | Starter pieces from 5 Copper Bars (50) | 33–37s | 6–9 | Plans 10s each from Vayn Moongaze; good for Flip on the way up |
+| Leatherworking | Low-level Azure and Cloudy pieces (50–55) | 20–29s | 4–13 | Patterns 10–11s from Vayn Moongaze |
+| Blacksmithing | Starter pieces from 5 Copper Bars (50) | 33–37s | 6–9 | Plans 10s each from Vayn Moongaze |
 | Blacksmithing | Elemental Sharpening Stone (300) | 13s | 340 | Was 96s a week ago |
 | Engineering | Scopes, goggles and small devices | 15–25s | 6–29 | Nothing worth leveling for |
 | Alchemy | Flasks and potions | 10–25s | 107–130 | Flask recipes cost 87–95g; not worth it |
@@ -125,19 +123,19 @@ Arcane Crystals are the expensive half of an Arcanite Bar, so a miner at Thorium
 
 ## Best order
 
-1. **All six crafts to 150**, about 35g, as each character reaches level 10. This gives the Legacy points.
-2. **Laura to level 35 and Tailoring 230 first.** Best income, and only 70g away.
+1. **All six crafts to 150**, about 40g, as each character reaches level 10. This gives the Legacy points.
+2. **Laura to level 35 and Tailoring 230 first.** Best income, for about 76g.
 3. **Pray to level 35 and Alchemy 275.** Cheapest investment of all.
-4. **Shania to Leatherworking 250** only if Refined Deeprock Salt is still above about 8g by then. Shania is closest in level (30).
+4. **Shania to Leatherworking 250** only if Refined Deeprock Salt is still above about 8g by then.
 5. **Stop at the cooldown skill.** Go to 300 only for something I want to wear or use.
 
 ## Routes
 
-The starting skills are those of December 28, 2026. Compare them with the [roster](../characters/) and skip the rows that are already done; the shopping lists count every row. For an up-to-date list, use `/phelp` ([Professional Help](../setup/own-addons#professional-help)).
+Every route starts at skill 1, and the shopping list counts every row. For a list from any other skill, use `/phelp` ([Professional Help](../setup/own-addons#professional-help)).
 
 The cheapest route per profession at today's prices. "Times" is the expected number of crafts; skill-ups are partly luck, so buy about 10% extra. Buy per bracket, not everything at once, because prices move. Bolts, powders and bars that are cheaper to make are made, and the shopping list counts their raw materials.
 
-### Alchemy (Pray, from 0)
+### Alchemy (Pray)
 
 | Skill | Craft | Times | Materials | Recipe |
 | :--- | :--- | ---: | ---: | :--- |
@@ -146,159 +144,172 @@ The cheapest route per profession at today's prices. "Times" is the expected num
 | 13–75 | Elixir of Minor Defense | 69 | 21s | known |
 | 75 | Train Journeyman | – | 5s | trainer |
 | 75–86 | Elixir of Minor Defense | 31 | 10s | known |
-| 86–120 | Rage Potion | 58 | 75s | auction house, 12s |
-| 120–150 | Lesser Mana Potion | 30 | 68s | trainer |
+| 86–120 | Rage Potion | 58 | 72s | auction house, 12s |
+| 120–130 | Lesser Mana Potion | 10 | 23s | trainer |
+| 130–150 | Fire Oil | 20 | 34s | trainer |
 | 150 | Train Expert | – | 50s | trainer |
-| 150–200 | Elixir of Ogre's Strength | 63 | 1g 08s | auction house, 76s |
-| 200–225 | Elixir of Greater Defense | 26 | 1g 11s | trainer |
+| 150–160 | Fire Oil | 13 | 22s | trainer |
+| 160–175 | Elixir of Firepower | 16 | 48s | trainer |
+| 175–212 | Great Rage Potion | 42 | 1g 10s | auction house, 48s |
+| 212–225 | Elixir of Greater Defense | 14 | 61s | trainer |
 | 225 | Train Artisan | – | 4g 50s | trainer |
-| 225–245 | Elixir of Greater Defense | 43 | 1g 80s | trainer |
-| 245–265 | Elixir of Greater Agility | 21 | 3g 40s | trainer |
-| 265–300 | Elixir of Superior Defense | 42 | 6g 36s | vendor Kor'geld, 1g 30s |
+| 225–246 | Elixir of Greater Defense | 47 | 1g 98s | trainer |
+| 246–265 | Elixir of Greater Agility | 20 | 3g 30s | trainer |
+| 265–300 | Elixir of Superior Defense | 42 | 6g 61s | vendor Kor'geld, 1g 30s |
 
-**Shopping list:** 201 Empty Vial, 175 Leaded Vial, 113 Silverleaf, 109 Peacebloom, 90 Goldthorn, 69 Wild Steelbloom, 64 Sungrass, 64 Crystal Vial, 63 Earthroot, 63 Kingsblood, 58 Sharp Claw, 58 Briarthorn, 42 Stonescale Eel, 30 Mageroyal, 30 Stranglekelp.
+**Shopping list:** 231 Empty Vial, 161 Leaded Vial, 113 Silverleaf, 109 Peacebloom, 99 Firefin Snapper, 81 Goldthorn, 63 Sungrass, 63 Crystal Vial, 61 Wild Steelbloom, 58 Kingsblood, 58 Sharp Claw, 58 Briarthorn, 42 Stonescale Eel, 42 Large Fang, 10 Mageroyal, 10 Stranglekelp.
 
-### Enchanting (Grim, from 0)
+### Enchanting (Grim)
 
 | Skill | Craft | Times | Materials | Recipe |
 | :--- | :--- | ---: | ---: | :--- |
-| 1–10 | Runed Copper Rod | 15 | 21s | known |
+| 1–10 | Runed Copper Rod | 15 | 20s | known |
 | 10–15 | Starter craft (1 Simple Wood, 1 Mote of Magic) | 11 | 5s | known |
-| 15–75 | Enchant Chest - Minor Health | 60 | 81s | trainer |
+| 15–75 | Enchant Chest - Minor Health | 60 | 92s | trainer |
 | 75 | Train Journeyman | – | 5s | trainer |
-| 75–92 | Enchant Chest - Minor Health | 26 | 35s | trainer |
-| 92–130 | Enchant Cloak - Minor Protection | 45 | 1g 21s | trainer |
-| 130–150 | Enchant Bracer - Lesser Stamina | 20 | 1g 00s | trainer |
+| 75–81 | Enchant Chest - Minor Health | 7 | 11s | trainer |
+| 81–132 | Enchant Bracer - Minor Spirit | 68 | 1g 33s | auction house, 7s |
+| 132–150 | Enchant Bracer - Lesser Stamina | 18 | 98s | trainer |
 | 150 | Train Expert | – | 50s | trainer |
-| 150–160 | Enchant Bracer - Lesser Stamina | 10 | 51s | trainer |
-| 160–205 | Enchant Boots - Lesser Agility | 58 | 2g 91s | trainer |
-| 205–225 | Enchant Cloak - Greater Defense | 20 | 1g 61s | trainer |
+| 150–160 | Enchant Bracer - Lesser Stamina | 10 | 56s | trainer |
+| 160–205 | Enchant Boots - Lesser Agility | 58 | 3g 18s | trainer |
+| 205–225 | Enchant Cloak - Greater Defense | 20 | 1g 55s | trainer |
 | 225 | Train Artisan | – | 5g 00s | trainer |
-| 225–228 | Enchant Cloak - Greater Defense | 3 | 25s | trainer |
-| 228–266 | Enchant Gloves - Agility | 90 | 7g 21s | trainer |
-| 266–270 | Enchant Chest - Superior Health | 13 | 3g 11s | trainer |
-| 270–292 | Enchant Bracer - Greater Stamina | 39 | 29g 60s | auction house, 79s |
-| 292–300 | Enchant Boots - Greater Stamina | 13 | 20g 18s | auction house, 1g 97s |
+| 225–228 | Enchant Cloak - Greater Defense | 3 | 24s | trainer |
+| 228–263 | Enchant Gloves - Agility | 69 | 5g 38s | trainer |
+| 263–275 | Lesser Mana Oil | 23 | 8g 04s | auction house, 1g 78s |
+| 275–300 | Wizard Oil | 36 | 33g 13s | auction house, 2g 65s |
 | 100, 150, 200 | Runed Silver, Golden and Truesilver Rod | 1 each | included in the totals | trainer |
 
-**Shopping list:** 195 Dream Dust, 180 Strange Dust, 153 Vision Dust, 90 Soul Dust, 27 Mote of Magic, 15 Copper Rod, 11 Simple Wood, 4 Lesser Magic Essence, 1 Silver Rod, 1 Shadowgem, 1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Truesilver Rod, 1 Black Pearl, 1 Greater Mystic Essence.
+**Shopping list:** 109 Illusion Dust, 94 Vision Dust, 88 Soul Dust, 73 Firebloom, 72 Lesser Magic Essence, 71 Strange Dust, 59 Crystal Vial, 27 Mote of Magic, 23 Dream Dust, 23 Purple Lotus, 15 Copper Rod, 11 Simple Wood, 1 Silver Rod, 1 Shadowgem, 1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Truesilver Rod, 1 Black Pearl, 1 Greater Mystic Essence.
 
-### Engineering (Spark, from 0)
+### Engineering (Spark)
 
 | Skill | Craft | Times | Materials | Recipe |
 | :--- | :--- | ---: | ---: | :--- |
-| 1–58 | Rough Dynamite | 104 | 42s | known |
+| 1–58 | Rough Dynamite | 104 | 43s | known |
 | 58–64 | Rough Copper Bomb | 6 | 29s | trainer |
 | 64–75 | Copper Tube | 11 | 56s | trainer |
 | 75 | Train Journeyman | – | 5s | trainer |
-| 75–93 | Coarse Blasting Powder | 24 | 21s | trainer |
+| 75–93 | Coarse Blasting Powder | 24 | 20s | trainer |
 | 93–98 | Coarse Dynamite | 8 | 21s | trainer |
-| 98–123 | Silver Contact | 29 | 1g 49s | trainer |
-| 123–125 | Flying Tiger Goggles | 2 | 17s | trainer |
+| 98–120 | Silver Contact | 24 | 1g 20s | trainer |
+| 120–125 | Flying Tiger Goggles | 5 | 35s | trainer |
 | 125–138 | Heavy Blasting Powder | 20 | 70s | trainer |
 | 138–145 | Whirring Bronze Gizmo | 10 | 68s | trainer |
 | 145–150 | Bronze Framework | 5 | 40s | trainer |
 | 150 | Train Expert | – | 50s | trainer |
-| 150–160 | Red Firework | 12 | 77s | auction house, 68s |
-| 160–169 | Iron Strut | 12 | 1g 02s | trainer |
-| 169–170 | Bronze Framework | 2 | 15s | trainer |
-| 170–175 | Gyrochronatom | 5 | 49s | trainer |
+| 150–160 | Red Firework | 12 | 80s | auction house, 67s |
+| 160–170 | Iron Strut | 13 | 1g 14s | trainer |
+| 170–175 | Gyrochronatom | 5 | 50s | trainer |
 | 175–192 | Solid Blasting Powder | 35 | 1g 19s | trainer |
-| 192–200 | Iron Grenade | 17 | 1g 65s | trainer |
-| 200–217 | Large Seaforium Charge | 22 | 2g 64s | auction house, 41s |
-| 217–225 | Hi-Impact Mithril Slugs | 11 | 1g 80s | trainer |
+| 192–200 | Iron Grenade | 17 | 1g 62s | trainer |
+| 200–210 | Large Seaforium Charge | 11 | 1g 43s | auction house, 38s |
+| 210–225 | Hi-Impact Mithril Slugs | 19 | 2g 92s | trainer |
 | 225 | Train Artisan | – | 5g 00s | trainer |
-| 225–245 | Hi-Impact Mithril Slugs | 61 | 10g 08s | trainer |
-| 245–250 | Mithril Gyro-Shot | 5 | 1g 73s | trainer |
-| 250–258 | Dense Blasting Powder | 14 | 1g 52s | trainer |
-| 258–269 | Mithril Gyro-Shot | 20 | 6g 72s | trainer |
-| 269–285 | Thorium Widget | 17 | 12g 69s | auction house, 1g 77s |
-| 285–300 | Thorium Shells | 15 | 8g 75s | auction house, 2g 95s |
+| 225–245 | Hi-Impact Mithril Slugs | 61 | 9g 68s | trainer |
+| 245–250 | Mithril Gyro-Shot | 5 | 1g 66s | trainer |
+| 250–258 | Dense Blasting Powder | 14 | 1g 42s | trainer |
+| 258–270 | Mithril Gyro-Shot | 23 | 7g 24s | trainer |
+| 270–285 | Thorium Widget | 16 | 11g 77s | auction house, 1g 73s |
+| 285–300 | Thorium Shells | 15 | 8g 54s | auction house, 1g 84s |
 
-**Shopping list:** 405 Solid Stone, 124 Mithril Bar, 118 Linen Cloth, 116 Rough Blasting Powder, 80 Thorium Bar, 59 Dense Stone, 56 Heavy Leather, 49 Heavy Stone, 47 Coarse Stone, 45 Iron Bar, 35 Bronze Bar, 34 Copper Bar, 29 Silver Bar, 22 Refreshing Spring Water, 17 Wool Cloth, 17 Silk Cloth, 17 Runecloth, 12 Light Leather, 11 Weak Flux, 7 Medium Leather, 4 Tigerseye, 2 Gold Bar.
+**Shopping list:** 388 Solid Stone, 136 Mithril Bar, 118 Linen Cloth, 116 Rough Blasting Powder, 77 Thorium Bar, 59 Dense Stone, 49 Heavy Stone, 49 Iron Bar, 47 Coarse Stone, 35 Heavy Leather, 34 Copper Bar, 31 Bronze Bar, 30 Light Leather, 24 Silver Bar, 17 Silk Cloth, 16 Runecloth, 16 Wool Cloth, 11 Refreshing Spring Water, 11 Weak Flux, 10 Tigerseye, 5 Gold Power Core, 5 Medium Leather.
 
-### Leatherworking (Shania, from 93)
+### Leatherworking (Shania)
 
 | Skill | Craft | Times | Materials | Recipe |
 | :--- | :--- | ---: | ---: | :--- |
-| 93–105 | Fine Leather Belt | 23 | 79s | trainer |
-| 105–111 | Light Leather Pants | 8 | 62s | trainer |
-| 111–125 | Hillman's Shoulders | 14 | 1g 62s | trainer |
-| 125–131 | Heavy Leather | 8 | 47s | trainer |
-| 131–138 | Cured Heavy Hide | 7 | 83s | trainer |
-| 138–150 | Heavy Armor Kit | 13 | 1g 79s | trainer |
+| 1–52 | Light Armor Kit | 67 | 27s | known |
+| 52–75 | Embossed Leather Gloves | 23 | 33s | trainer |
+| 75 | Train Journeyman | – | 5s | trainer |
+| 75–87 | Embossed Leather Gloves | 19 | 27s | trainer |
+| 87–118 | Fine Leather Boots | 50 | 1g 50s | auction house, 8s |
+| 118–125 | Hillman's Shoulders | 7 | 81s | trainer |
+| 125–130 | Heavy Leather | 6 | 35s | trainer |
+| 130–139 | Cured Heavy Hide | 10 | 97s | trainer |
+| 139–149 | Heavy Armor Kit | 10 | 1g 61s | trainer |
+| 149–150 | Mystic Heavy Armor Kit | 1 | 18s | auction house, 40s |
 | 150 | Train Expert | – | 50s | trainer |
-| 150–165 | Mystic Heavy Armor Kit | 18 | 3g 18s | auction house, 41s |
-| 165–189 | Guardian Gloves | 24 | 6g 54s | trainer |
+| 150–165 | Mystic Heavy Armor Kit | 18 | 3g 37s | auction house, 40s |
+| 165–189 | Guardian Gloves | 24 | 6g 46s | trainer |
 | 189–199 | Thick Armor Kit | 10 | 3g 18s | trainer |
-| 199–212 | Nightscape Headband | 19 | 6g 66s | trainer |
-| 212–220 | Big Voodoo Mask | 9 | 6g 61s | auction house, 21s |
-| 220–225 | Nightscape Pants | 5 | 4g 61s | trainer |
+| 199–213 | Nightscape Headband | 21 | 7g 54s | trainer |
+| 213–225 | Nightscape Pants | 12 | 11g 05s | trainer |
 | 225 | Train Artisan | – | 5g 00s | trainer |
-| 225–240 | Rugged Armor Kit | 26 | 16g 67s | trainer |
-| 240–250 | Blue Suede Gloves | 10 | 15g 19s | auction house, 55s |
-| 250–255 | Skycaller's Leather Gauntlets | 5 | 6g 02s | auction house, 40s |
-| 255–264 | Blue Suede Gloves | 9 | 14g 19s | auction house, 55s |
-| 264–282 | Blue Suede Shoulders | 18 | 32g 10s | auction house, 9g 51s |
-| 282–300 | Tooled Leather Bracers | 21 | 39g 93s | auction house, 16g 01s |
+| 225–240 | Rugged Armor Kit | 26 | 16g 57s | trainer |
+| 240–250 | Blue Suede Gloves | 10 | 15g 14s | auction house, 55s |
+| 250–255 | Skycaller's Leather Gauntlets | 5 | 6g 13s | auction house, 40s |
+| 255–267 | Blue Suede Gloves | 13 | 20g 21s | auction house, 55s |
+| 267–270 | Wicked Leather Headband | 3 | 6g 34s | auction house, 99s |
+| 270–300 | Tooled Leather Bracers | 33 | 62g 11s | auction house, 15g 71s |
 
-**Shopping list:** 680 Rugged Leather, 363 Thick Leather, 218 Light Leather, 160 Heavy Leather, 117 Salt, 98 Medium Leather, 92 Silken Thread, 59 Rune Thread, 55 Blue Dye, 52 Flask of Mojo, 46 Coarse Thread, 37 Soul Dust, 37 Lesser Mana Potion, 35 Fine Thread, 32 Heavy Hide, 21 Orange Dye, 18 Heavy Armor Kit, 14 Medium Hide, 10 Thick Hide, 10 Deeprock Salt, 10 Elemental Water, 9 Heavy Silken Thread, 8 Light Hide.
+**Shopping list:** 688 Rugged Leather, 545 Light Leather, 405 Thick Leather, 185 Coarse Thread, 149 Heavy Leather, 125 Silken Thread, 109 Salt, 60 Medium Leather, 60 Rune Thread, 39 Soul Dust, 39 Lesser Mana Potion, 34 Heavy Hide, 33 Orange Dye, 23 Blue Dye, 19 Heavy Armor Kit, 17 Fine Thread, 10 Thick Hide, 10 Deeprock Salt, 10 Elemental Water, 7 Medium Hide, 3 Black Dye.
 
-### Tailoring (Laura, from 128)
+### Tailoring (Laura)
 
 | Skill | Craft | Times | Materials | Recipe |
 | :--- | :--- | ---: | ---: | :--- |
-| 128–135 | Azure Silk Hood | 8 | 1g 53s | trainer |
-| 135–140 | Formal White Shirt | 5 | 1g 28s | trainer |
+| 1–37 | Linen Cloak | 36 | 23s | known |
+| 37–75 | Linen Belt | 56 | 36s | trainer |
+| 75 | Train Journeyman | – | 5s | trainer |
+| 75–78 | Linen Belt | 12 | 8s | trainer |
+| 78–85 | Reinforced Linen Cape | 18 | 25s | trainer |
+| 85–100 | Simple Kilt | 31 | 98s | trainer |
+| 100–117 | Bolt of Silk Cloth | 21 | 1g 67s | trainer |
+| 117–120 | Stylish Red Shirt | 4 | 71s | trainer |
+| 120–135 | Azure Silk Hood | 16 | 2g 95s | trainer |
+| 135–140 | Formal White Shirt | 5 | 1g 27s | trainer |
 | 140–147 | Bolt of Mageweave | 7 | 1g 53s | trainer |
 | 147–150 | Red Swashbuckler's Shirt | 3 | 90s | trainer |
 | 150 | Train Expert | – | 50s | trainer |
-| 150–152 | Red Swashbuckler's Shirt | 2 | 64s | trainer |
-| 152–179 | Crimson Silk Vest | 30 | 10g 39s | trainer |
-| 179–196 | Black Mageweave Vest | 19 | 11g 13s | trainer |
+| 150–152 | Red Swashbuckler's Shirt | 2 | 63s | trainer |
+| 152–177 | Crimson Silk Vest | 26 | 9g 18s | trainer |
+| 177–181 | Long Silken Cloak | 6 | 2g 16s | trainer |
+| 181–196 | Black Mageweave Vest | 17 | 9g 98s | trainer |
 | 196–201 | Black Mageweave Gloves | 6 | 4g 58s | trainer |
 | 201–205 | Mageweave Bag | 4 | 3g 78s | trainer |
 | 205–215 | Bolt of Runecloth | 16 | 4g 10s | trainer |
 | 215–225 | Runecloth Belt | 10 | 12g 50s | trainer |
 | 225 | Train Artisan | – | 5g 00s | trainer |
 | 225–236 | Runecloth Belt | 13 | 16g 77s | trainer |
-| 236–260 | Brightcloth Cloak | 29 | 52g 46s | auction house, 8g 28s |
-| 260–275 | Earthenweave Cuffs | 15 | 49g 23s | auction house, 3g 00s |
-| 275–300 | Wizardweave Turban | 51 | 183g 86s | auction house, 71g 00s |
+| 236–259 | Brightcloth Cloak | 27 | 50g 66s | auction house, 3g 97s |
+| 259–275 | Earthenweave Cuffs | 16 | 53g 19s | auction house, 2g 89s |
+| 275–300 | Wizardweave Turban | 51 | 184g 22s | auction house, 65g 00s |
 
-**Shopping list:** 2944 Runecloth, 662 Silk Cloth, 366 Mageweave Cloth, 205 Dream Dust, 119 Rune Thread, 73 Fine Thread, 71 Silken Thread, 69 Red Dye, 59 Gold Bar, 51 Star Ruby, 17 Blue Dye, 15 Essence of Earth, 11 Heavy Silken Thread, 10 Bleach.
+**Shopping list:** 2932 Runecloth, 848 Silk Cloth, 346 Mageweave Cloth, 263 Bolt of Linen Cloth, 205 Dream Dust, 157 Coarse Thread, 119 Rune Thread, 109 Fine Thread, 71 Silken Thread, 71 Red Dye, 55 Gold Bar, 51 Star Ruby, 35 Wool Cloth, 33 Blue Dye, 16 Essence of Earth, 11 Heavy Silken Thread, 10 Bleach, 6 Mana Potion.
 
-### Blacksmithing (Flip, from 5)
+### Blacksmithing (Flip)
 
 | Skill | Craft | Times | Materials | Recipe |
 | :--- | :--- | ---: | ---: | :--- |
-| 5–38 | Rough Sharpening Stone | 44 | 4s | known |
+| 1–38 | Rough Sharpening Stone | 48 | 4s | known |
 | 38–75 | Rough Grinding Stone | 61 | 11s | trainer |
 | 75 | Train Journeyman | – | 5s | trainer |
 | 75–85 | Rough Grinding Stone | 117 | 21s | trainer |
-| 85–88 | Silver Skeleton Key | 7 | 36s | trainer |
-| 88–100 | Rough Bronze Leggings | 12 | 1g 71s | trainer |
+| 85–89 | Silver Skeleton Key | 10 | 50s | trainer |
+| 89–100 | Rough Bronze Leggings | 11 | 1g 56s | trainer |
 | 100–112 | Heavy Weightstone | 22 | 78s | trainer |
 | 112–124 | Rough Bronze Leggings | 12 | 1g 74s | trainer |
 | 124–125 | Patterned Bronze Bracers | 1 | 15s | trainer |
-| 125–129 | Iron Buckle | 6 | 28s | trainer |
-| 129–140 | Patterned Bronze Bracers | 16 | 2g 46s | trainer |
-| 140–150 | Green Iron Bracers | 10 | 2g 77s | trainer |
+| 125–129 | Iron Buckle | 6 | 27s | trainer |
+| 129–140 | Patterned Bronze Bracers | 16 | 2g 45s | trainer |
+| 140–150 | Green Iron Bracers | 10 | 2g 66s | trainer |
 | 150 | Train Expert | – | 50s | trainer |
-| 150–175 | Green Iron Bracers | 27 | 7g 60s | trainer |
+| 150–175 | Green Iron Bracers | 27 | 7g 30s | trainer |
 | 175–185 | Solid Sharpening Stone | 29 | 49s | trainer |
-| 185–192 | Golden Scale Bracers | 8 | 5g 80s | trainer |
-| 192–208 | Heavy Mithril Gauntlet | 18 | 17g 06s | trainer |
-| 208–210 | Steel Plate Helm | 2 | 3g 01s | trainer |
-| 210–225 | Mithril Spurs | 15 | 10g 88s | auction house, 3g 32s |
+| 185–192 | Golden Scale Bracers | 8 | 5g 62s | trainer |
+| 192–209 | Heavy Mithril Gauntlet | 20 | 17g 89s | trainer |
+| 209–210 | Steel Plate Helm | 1 | 1g 46s | trainer |
+| 210–225 | Mithril Spurs | 15 | 10g 48s | auction house, 3g 19s |
 | 225 | Train Artisan | – | 5g 00s | trainer |
-| 225–235 | Dense Weightstone | 16 | 88s | trainer |
-| 235–246 | Mithril Spurs | 25 | 17g 92s | auction house, 3g 32s |
-| 246–261 | Thorium Bracers | 19 | 60g 84s | auction house, 2g 96s |
-| 261–278 | Thorium Boots | 17 | 104g 69s | auction house, 3g 68s |
-| 278–300 | Thorium Leggings | 23 | 149g 73s | auction house, 1g 26s |
+| 225–235 | Dense Weightstone | 16 | 82s | trainer |
+| 235–246 | Mithril Spurs | 25 | 17g 26s | auction house, 3g 19s |
+| 246–261 | Thorium Bracers | 19 | 59g 47s | auction house, 2g 87s |
+| 261–278 | Thorium Boots | 17 | 104g 51s | auction house, 1g 40s |
+| 278–300 | Thorium Leggings | 23 | 146g 34s | auction house, 1g 24s |
 
-**Shopping list:** 1163 Thorium Bar, 514 Solid Stone, 400 Rough Stone, 266 Mithril Bar, 231 Iron Bar, 231 Bronze Bar, 137 Rugged Leather, 90 Red Power Crystal, 78 Blue Power Crystal, 72 Mageweave Cloth, 70 Heavy Stone, 69 Green Power Crystal, 68 Coarse Stone, 68 Steel Bar, 37 Green Dye, 16 Dense Stone, 7 Silver Bar, 7 Rough Grinding Stone.
+**Shopping list:** 1163 Thorium Bar, 510 Solid Stone, 404 Rough Stone, 276 Mithril Bar, 231 Iron Bar, 225 Bronze Bar, 137 Rugged Leather, 90 Red Power Crystal, 78 Mageweave Cloth, 78 Blue Power Crystal, 69 Green Power Crystal, 68 Coarse Stone, 54 Steel Bar, 37 Green Dye, 22 Heavy Stone, 16 Dense Stone, 16 Heavy Grinding Stone, 10 Silver Bar, 10 Rough Grinding Stone.
 
 ## How this was calculated
 
@@ -312,4 +323,4 @@ The cheapest route per profession at today's prices. "Times" is the expected num
 
 - [Professions plan](./professions-plan)
 - [Crafting profits](./crafting-profits)
-- [Legacy guide](../legacy-guide)
+- [Legacy points](../legacy-guide)

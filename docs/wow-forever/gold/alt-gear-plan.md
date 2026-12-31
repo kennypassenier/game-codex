@@ -1,6 +1,6 @@
 # Alt gear plan
 
-What to buy for each alt, at which level, and what it costs. Courteney, now 60, pays for it.
+What to buy for each alt, at which level, and what it costs. Courteney pays for it.
 
 Goal: a clear boost for little gold, not the best item in every slot. Prices are for my own auction house (EU, Normal, Horde).
 

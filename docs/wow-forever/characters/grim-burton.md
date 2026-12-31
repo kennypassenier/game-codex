@@ -7,18 +7,15 @@ Warlock. Enchanter for the account; the cloth-wearer I want to play most after C
 | Topic | Value |
 | :--- | :--- |
 | Class | Warlock |
-| Level and skills | On the [roster](./#roster) |
 | Spec | Affliction, see [playbook](../playbooks/affliction-warlock); Naowh talent build `Affliction` follows the Icy Veins leveling order (updated December 21, 2026) |
-| Primary profession | Enchanting (planned) |
+| Primary profession | Enchanting |
 | Keybinds | Account-wide (F6–F12 on the mouse) |
 | Mail | Receives the TSM group `Prof > Enchanting` (mailing `Send to Enchanter`) (dusts, essences, shards, formulas) |
 
-## Goals
+## Per level
 
-- [ ] Learn Enchanting
-- [x] First-login setup and bars (December 21, 2026)
-- [ ] When trained: Bane of Agony into the Opener macro, Life Tap (F6), curses (F7), Fear (F9), Death Coil (F10), Drain Soul (F11)
-- [x] Cloth gear from Laura mailed (done by hand)
+- Level 5: learn Enchanting
+- When trained: Bane of Agony into the Opener macro, Life Tap (F6), curses (F7), Fear (F9), Death Coil (F10), Drain Soul (F11)
 
 ## First login setup (December 21, 2026)
 

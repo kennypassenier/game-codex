@@ -76,7 +76,7 @@ Fishing has its own camp objects. See [Camping](./camping) for how camps work.
 
 ## Legacy perk
 
-The Legacy talent **Luremaster** gives a 25% chance at an extra fish when you fish with a lure (2 ranks). See [Legacy](./legacy).
+The Legacy talent **Luremaster** gives a 25% chance at an extra fish when you fish with a lure (2 ranks). See [Legacy points](./legacy-guide).
 
 ## References
 

@@ -1,6 +1,6 @@
 # Professions plan
 
-Which character gets which profession, and which profession cooldown each one runs. The main gathers; the alts process and run cooldowns. Direction: Skinning on every character, plus one other profession. Current levels and skills are on [Characters](../characters/).
+Which character gets which profession, and which profession cooldown each one runs. The main gathers; the alts process and run cooldowns. Direction: Skinning on every character, plus one other profession.
 
 ## Plan
 
@@ -17,7 +17,7 @@ Which character gets which profession, and which profession cooldown each one ru
 | Pray Romano (priest) | Herbalism, Alchemy | Alchemy 275: Arcanite and Legionite transmutes |
 | Aura Dern (paladin) | Open | – |
 
-The crafter per profession is confirmed by the mailing targets in TradeSkillMaster, and the skills were read from its data, on December 28, 2026.
+The crafter per profession is confirmed by the mailing targets in TradeSkillMaster (December 28, 2026).
 
 ## Profession cooldowns
 
@@ -30,7 +30,8 @@ The crafter per profession is confirmed by the mailing targets in TradeSkillMast
 
 Source: [Kami Labs, from the Forever tooltips](https://kami-labs.fr/en/wow-forever/temps-de-recharge-metiers-wow-forever/). Profit per craft, investment and payback at current prices: [Profession costs](./profession-costs).
 
-## Gaps
+## Level requirements
 
-- Pray, Grim and Spark still have to learn their profession (crafting from level 5, skill 150 from level 10). Alchemy turns Courteney's herbs into consumables and has the two transmute cooldowns.
-- Artisan (skill 200 to 300) needs character level 35, so Shania and Laura need level 35 for their cooldowns.
+- Crafting starts at character level 5; skill 150 needs level 10, 225 level 20 and 300 level 35.
+- Every cooldown above needs level 35.
+- Alchemy turns Courteney's herbs into consumables and has the two transmute cooldowns.

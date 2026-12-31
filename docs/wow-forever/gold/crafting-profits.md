@@ -14,7 +14,7 @@ Prices move, and a single odd auction can inflate a market value. Before craftin
 :::
 
 ::: tip Newer numbers
-These tables are from December 21, 2026. Leveling costs, cooldown profits and prices of December 28 are on [Profession costs](./profession-costs).
+These tables are from December 21, 2026. Leveling costs, cooldown profits and prices of December 28 and 29 are on [Profession costs](./profession-costs).
 :::
 
 ## Tailoring (Laura)
@@ -42,7 +42,7 @@ These tables are from December 21, 2026. Leveling costs, cooldown profits and pr
 | 300 | Felblood Soul Bag | Unknown | 5g 22s | 11 |
 | 300 | Demonheart Spaulders / Pauldrons of Conviction | Vendor | 145g / 108g (check) | 6 / 2 |
 
-**Next goal for Laura: 230 for Mooncloth.** Mooncloth has a 95-hour cooldown in WoW Forever and can only be made at a moonwell. Until then: Bright Yellow Shirt (one or two at a time), then Crimson Silk Robe and Shadoweave pieces, which sell 10+ a day.
+**Goal: 230 for Mooncloth.** Mooncloth has a 95-hour cooldown in WoW Forever and can only be made at a moonwell. On the way: Bright Yellow Shirt (one or two at a time), then Crimson Silk Robe and Shadoweave pieces, which sell 10+ a day.
 
 ## Leatherworking (Shania)
 
@@ -68,7 +68,7 @@ These tables are from December 21, 2026. Leveling costs, cooldown profits and pr
 
 Azure Gustwoven Hood (175) showed 172 gold profit: an outlier in the market data, ignored.
 
-**Next goal for Shania: 250 for Refined Deeprock Salt**, if its price holds; see [Profession costs](./profession-costs).
+**Goal: 250 for Refined Deeprock Salt**, if its price holds; see [Profession costs](./profession-costs).
 
 ## Blacksmithing (Flip)
 
@@ -91,7 +91,7 @@ Azure Gustwoven Hood (175) showed 172 gold profit: an outlier in the market data
 | 300 | **Elemental Sharpening Stone** | Drop | 96s | **293** |
 | 300 | Masterwork Stormhammer / Gauntlets of Glory / Greenhammer / Ironwood Blade | Drop / vendor / unknown | 21–115g (check) | 2–4 |
 
-**Next goal for Flip: 155 for Moonsteel Broadsword** (40 a day). The long-term earner is Elemental Sharpening Stone at 300: almost 300 sold a day.
+**First goal: 155 for Moonsteel Broadsword** (40 a day). The long-term earner is Elemental Sharpening Stone at 300: almost 300 sold a day.
 
 ## Alchemy (Pray)
 
@@ -113,7 +113,7 @@ Enchanting makes few items, so this list is short: Dreambough Wand (215, 52s, 9 
 
 ## Cooking and First Aid
 
-Cooking: only Spinefin Halibut (210, 43s, 5 a day). Courteney is at 129. First Aid: nothing profitable. Both are for my own use, not for gold.
+Cooking: only Spinefin Halibut (210, 43s, 5 a day). First Aid: nothing profitable. Both are for my own use, not for gold.
 
 ## Run it again
 

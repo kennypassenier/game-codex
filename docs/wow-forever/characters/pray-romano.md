@@ -8,8 +8,7 @@ Priest. The account's alchemist.
 | :--- | :--- |
 | Class | Priest |
 | Spec | Shadow, by Icy Veins' recommended route: Naowh build `Shadow (Meditation to 40)` to level 40, then a respec (1 gold) to `Shadow (Respec at 40)` |
-| Level and skills | On the [roster](./#roster) |
-| Primary professions | Herbalism + Alchemy (planned) |
+| Primary professions | Herbalism + Alchemy |
 | Role | Alchemist: the TSM mailing operation `Send to Alchemist` sends herbs and alchemy recipes here |
 | Keybinds | Account-wide |
 | Macros | Nuke, Pain, Heal, Silence, Shackle, Shield, Fade Mount; shared Wand |
@@ -30,12 +29,10 @@ Done with the [first-login checklist](../setup/action-log#first-login-checklist-
 - Damage meter and its auto reset on
 - Keybinds were already account-wide
 
-## Goals
+## Per level
 
-- [ ] Pick a RestedXP guide (the guide picker is still open)
-- [x] Spec: Shadow (chosen December 21, 2026). Icy Veins recommends taking Meditation early for less downtime, then respeccing at 40 for Shadowform
-- [ ] Level 40: respec and switch to the `Shadow (Respec at 40)` build
-- [x] Bars and macros (December 21, 2026)
-- [ ] Level 20: Heal macro to Flash Heal; level 28: Nuke macro to Mind Flay
-- [ ] Learn Herbalism and Alchemy
-- [ ] Alchemy goal: transmutes at 275 (see [crafting profits](../gold/crafting-profits))
+- Level 5: learn Herbalism and Alchemy
+- Level 20: Heal macro to Flash Heal
+- Level 28: Nuke macro to Mind Flay
+- Level 35: Artisan Alchemy, then 275 for the [transmutes](../gold/crafting-profits)
+- Level 40: respec to the `Shadow (Respec at 40)` build for Shadowform

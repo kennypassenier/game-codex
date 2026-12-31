@@ -9,7 +9,6 @@ Paladin. Undead.
 | Class | Paladin |
 | Race | Undead (starts in Tirisfal Glades) |
 | Spec | Retribution (chosen December 21, 2026: A tier on the Icy Veins Forever DPS tier list, "a very solid specialization for leveling") |
-| Level and skills | On the [roster](./#roster) |
 | Primary professions | Not chosen |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
@@ -40,10 +39,7 @@ Naowh's Blessing Bar sits above Action Bar 4, left-aligned with it. It shows the
 - Auto-Assign in the Blessings window (`/nfbless`) picks per class: Might then Kings for warriors and rogues; Might, Kings, Wisdom for hunters; Wisdom then Kings for casters; Wisdom, Kings, Might for paladins, shamans and druids. It works per class, not per spec: a feral druid or an enhancement shaman gets Might through the player list
 - Run Auto-Assign again after learning a new blessing (nothing is learned at level 1, so the buttons show a question mark)
 
-## Goals
+## Per level
 
-- [x] Spec: Retribution; Naowh talent build `Retribution` (Icy Veins leveling order)
-- [x] Bars and macros from the [Retribution Paladin playbook](../playbooks/retribution-paladin) (December 21, 2026)
-- [ ] Level 6: add `/cast Holy Strike` to the Strike macro; put Judgement on `é` (4) and Seal of the Crusader on 5 when trained
-- [ ] Level 34: Divine Shield instead of Divine Protection in Shield Mount
-- [ ] Choose professions
+- Level 6: add `/cast Holy Strike` to the Strike macro; put Judgement on `é` (4) and Seal of the Crusader on 5 when trained
+- Level 34: Divine Shield instead of Divine Protection in Shield Mount

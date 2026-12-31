@@ -30,7 +30,7 @@ How things work in Forever.
 | [Professions](/wow-forever/professions) | Tiers, skill-up colors, specializations, Merchant's Favor |
 | [Fishing](/wow-forever/fishing) | Ranks, poles, lures, tournament, fishing camp objects |
 | [Camping](/wow-forever/camping) | Campfires, profession objects, camp buffs |
-| [Legacy](/wow-forever/legacy) | Account-wide challenges, perk trees, seasonal rewards |
+| [Legacy points](/wow-forever/legacy-guide) | Four builds, step by step to 16 points |
 | [PvP and honor](/wow-forever/pvp) | Honor, Rank Points, ranks 1 to 14, season journey |
 
 ### My setup

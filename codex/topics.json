@@ -33,8 +33,8 @@
     },
     "legacy": {
       "when": "Legacy points are earned or spent, or a perk value turns out different in the game",
-      "facts": ["wow-forever/legacy.md"],
-      "pages": ["wow-forever/legacy-guide.md", "wow-forever/camping.md", "wow-forever/experience.md", "wow-forever/professions.md", "wow-forever/gold/profession-costs.md"]
+      "facts": ["wow-forever/legacy-guide.md"],
+      "pages": ["wow-forever/fishing.md", "wow-forever/camping.md", "wow-forever/experience.md", "wow-forever/professions.md", "wow-forever/gold/profession-costs.md"]
     },
     "game-rules": {
       "when": "A patch or hotfix changes a rule, cost or world buff",

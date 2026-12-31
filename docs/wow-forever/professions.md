@@ -37,7 +37,7 @@ Facts as of December 2, 2026 (patch 1.60.1).
 | Green | Low |
 | Gray | None |
 
-The Legacy talent **Working Overtime** adds 4% skill-up chance per rank (5 ranks). See [Legacy](./legacy).
+The Legacy talent **Working Overtime** adds 4% skill-up chance per rank (5 ranks). See [Legacy points](./legacy-guide).
 
 ## Specializations
 

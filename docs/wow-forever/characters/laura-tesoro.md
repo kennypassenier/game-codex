@@ -7,7 +7,6 @@ Mage. Tailor.
 | Topic | Value |
 | :--- | :--- |
 | Class | Mage |
-| Level and skills | On the [roster](./#roster) |
 | Primary professions | Skinning, Tailoring |
 | Keybinds | Account-wide |
 | Mouse | Shared G502 profile, see [G502 setup](../controls/g502-setup) |
@@ -17,12 +16,10 @@ Mage. Tailor.
 
 [Frost Mage playbook](../playbooks/frost-mage). Tailoring steps come from [Professional Help](../setup/own-addons#professional-help) (`/phelp`). She receives the TSM group `Prof > Tailoring` (mailing `Send to Tailor`); Linen, Wool and Coarse Thread no longer go to her.
 
-## Goals
+## Per level
 
-- [ ] Level 35 for Artisan Tailoring
-- [ ] Decide whether Skinning stays or makes room for a second crafting profession
-- [x] Mouse map, keybinds and macros (December 21, 2026)
-- [ ] Train Arcane Explosion (14) and put it on key 4
+- Level 14: Arcane Explosion on key 4
+- Level 35: Artisan Tailoring, then Tailoring 230 for Mooncloth
 
 ## Macros
 
