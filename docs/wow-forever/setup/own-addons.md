@@ -8,7 +8,7 @@ State as of December 31, 2026.
 | :--- | :--- | :--- | :--- | :--- |
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | Turn In Route | Shortest route along all finished quests | `/turnin` | 0.2.0 with the new name | 0.2.2 |
-| Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.1 (after a game restart) | 0.4.1 |
+| Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.2 (after `/reload`) | 0.4.2 |
 
 The newer version of Turn In Route only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
@@ -35,9 +35,10 @@ Shows the professions and materials of every character and plans the next steps.
 - **Shopping list:** holds only what I put on it.
   - "Add to shopping list" beside the profession window adds everything that profession still needs. Without a goal it plans up to the highest skill the character's level allows.
   - "Add a recipe" adds any recipe times a number and leaves out what I own.
+  - It counts only what that character has itself. "Use what my other characters have" leaves out what they hold and says who has to mail what.
   - Every item says which character and profession or recipe it is for.
   - "Search in TSM" searches the whole list at once, with the auction house open on TSM's Browse tab. "Select text" still gives the text to paste.
-  - "Also search vendor items at the auction house" adds what vendors sell too. The list shows the difference in price.
+  - "Also search vendor items at the auction house" adds what vendors sell too. The list shows the difference in price. What only a vendor has is named in chat after the search.
 - It does not mail anything: TSM's groups do that.
 
 The window and the craft panel are seen working in the game. The newest route rules and the new shopping list, "Search in TSM" included, are tested outside the game only.
