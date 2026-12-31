@@ -8,9 +8,9 @@ State as of December 29, 2026.
 | :--- | :--- | :--- | :--- | :--- |
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | TurnInRoute | Shortest route along all finished quests | `/turnin` | 0.2.0 | 0.2.1 |
-| Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.2.0 | 0.3.0 |
+| Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.1 (after a game restart) | 0.4.1 |
 
-The newer versions of TurnInRoute and Professional Help only split the code into more files and work the same. New files need a game restart, so they are installed when WoW is closed.
+The newer version of TurnInRoute only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
 ## TurnInRoute
 
@@ -30,10 +30,15 @@ Shows the professions and materials of every character and plans the next steps.
 - `/phelp` opens the window, `/phelp shop` the shopping list.
 - **Leveling steps:** the lowest spending, using materials I already own first. It suggests buying earlier only when that saves 1g or more. Primary crafts below 150 get 150 as their goal, for the [Legacy](../legacy-guide) point.
 - **Craft panel:** sits beside Naowh Forever's profession window.
-- **Shopping list:** "Add a recipe" adds any recipe times a number, leaves out what I own, and gives text to paste into TSM's search.
+- **Shopping list:** holds only what I put on it.
+  - "Add to shopping list" beside the profession window adds everything that profession still needs. Without a goal it plans up to the highest skill the character's level allows.
+  - "Add a recipe" adds any recipe times a number and leaves out what I own.
+  - Every item says which character and profession or recipe it is for.
+  - "Search in TSM" searches the whole list at once, with the auction house open on TSM's Browse tab. "Select text" still gives the text to paste.
+  - "Also search vendor items at the auction house" adds what vendors sell too. The list shows the difference in price.
 - It does not mail anything: TSM's groups do that.
 
-The window and the craft panel are seen working in the game. The newest route rules and "Add a recipe" are tested outside the game only.
+The window and the craft panel are seen working in the game. The newest route rules and the new shopping list, "Search in TSM" included, are tested outside the game only.
 
 ## Who does what now
 

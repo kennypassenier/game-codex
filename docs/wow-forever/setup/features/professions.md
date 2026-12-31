@@ -11,7 +11,7 @@ Read from each addon's own code and my saved settings on December 20, 2026.
 | Naowh Forever: Professions | Own profession window over Blizzard's; profit per recipe; skill-up plan to 300 through every rank; crafting queue with a Gather tab; shopping list beside the auction house (Buy All, one confirmed material at a time) and at merchants; recipes to learn and where; trainers per rank; alts' recipes on recipe tooltips; disenchant window; trade enchants; craft timer; one key for Create; guild crafters; craft orders | Installed |
 | Naowh Forever: QoL | Glimmer ("Skill-up every gather"); new herbs and ores toast; skill needed on minimap node tooltips; tracking reminder; profession cooldowns | Glimmer used; cooldowns off, alts on |
 | Naowh Forever: QoL fishing | One-Key Fishing (casts, reels in, puts on lure and fishing gear); auto loot while fishing; louder splash; fishing level per zone | Auto loot and louder splash on in one profile; One-Key Fishing off |
-| [Professional Help](../own-addons#professional-help) (own addon) | Professions and materials of every character; cheapest steps with what I own; shopping list as TSM text; panel beside Naowh's window | Used |
+| [Professional Help](../own-addons#professional-help) (own addon) | Professions and materials of every character; cheapest steps with what I own; shopping list that searches in TSM; panel beside Naowh's window | Used |
 | Forever Fishing | Fishing bar, double-click to cast, lures and gear, camera assist, catch journal with food effects and routes, catch collection, statistics, session goals, achievements, events | Used |
 | TradeSkillMaster | Crafting window, crafting cost as price source (`crafting`), task list with cooldowns | Installed; Naowh's window has a button that switches to it |
 | Auctionator | Reagent cost and profit lines in the profession window | Installed |
@@ -31,7 +31,7 @@ Naowh's profit lines and shopping list take their prices from Naowh QoL: Auction
 | Trainer reminders | Professions: rank alert, trainers | – | Naowh Forever |
 | Gathering targets | QoL: new herbs and ores toast, node tooltips | – | Naowh Forever |
 | Skill-up at every gather | QoL: Glimmer (used) | – | Naowh Forever (keep) |
-| Buy materials | Professions: shopping list at the auction house and merchants | Professional Help makes the list, TSM searches it | Professional Help with TSM |
+| Buy materials | Professions: shopping list at the auction house and merchants | Professional Help makes the list and starts the search in TSM | Professional Help with TSM |
 | Send materials to the crafters | – | TSM mailing groups | TSM |
 | Crafting queue | Professions: queue with Gather tab | TSM crafting queue | Naowh Forever |
 | Disenchanting | Professions: disenchant window, disenchant deals | TSM destroying | Naowh Forever (for Grim later) |

@@ -42,7 +42,7 @@ Which addon owns which job is on [Addon features](./features/).
 | Suite | NaowhForever | 3.2.0 | Bags, BiS List, Combat, Discovery, Dungeon Journal, The Market, Professions, QoL, Raid Tools, Training Planner, Utilities, plus data modules on demand | Yes | Overlaps with many addons above; modules can be switched off under Settings > Modules |
 | Own | [Gear Router](./gearrouter) | 0.4.9 | – | Yes | Needs Naowh Forever's stat weights |
 | Own | [TurnInRoute](./own-addons#turninroute) | 0.2.0 | – | Yes | Needs Shortest Path Forever |
-| Own | [Professional Help](./own-addons#professional-help) | 0.2.0 | – | Yes | Uses Naowh Forever's recipe data and TSM prices |
+| Own | [Professional Help](./own-addons#professional-help) | 0.4.1 | – | Yes | Uses Naowh Forever's recipe data and TSM prices |
 | Chat | Chattynator | 250 | – | Yes | Added December 20, 2026 |
 
 ## Leftovers from removed addons

@@ -48,7 +48,7 @@ Read from each addon's own code and settings on December 19, 2026.
 | Sniper and deals | Sniper with price strings | – | Sniper, watch list, vendor flips | TSM |
 | Accounting and gold log | Yes, already recording | Posting history | Ledger, record gold | TSM |
 | Junk to vendor | Vendoring: Sell Trash, Sell Groups | – | Restock: sell junk | RestedXP (decided) |
-| Buy materials for crafting | Searches the list | – | – | [Professional Help](../own-addons#professional-help) (own addon) makes the list |
+| Buy materials for crafting | Searches the list | – | – | [Professional Help](../own-addons#professional-help) (own addon) makes the list and starts the search |
 | Craft costs and profit | Crafting with price strings | Reagent costs and profit in the crafting window | Craft costs, best way to sell | TSM; Auctionator's crafting lines as a backup |
 
 ## Exception to the overlap rule
