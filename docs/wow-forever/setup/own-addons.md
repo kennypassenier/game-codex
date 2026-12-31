@@ -8,7 +8,7 @@ State as of December 31, 2026.
 | :--- | :--- | :--- | :--- | :--- |
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | Turn In Route | Shortest route along all finished quests | `/turnin` | 0.2.0 with the new name | 0.2.2 |
-| Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.2 (after `/reload`) | 0.4.2 |
+| Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.3 (after `/reload`) | 0.4.3 |
 
 The newer version of Turn In Route only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
@@ -31,7 +31,7 @@ Shows the professions and materials of every character and plans the next steps.
 
 - `/phelp` opens the window, `/phelp shop` the shopping list.
 - **Leveling steps:** the lowest spending, using materials I already own first. It suggests buying earlier only when that saves 1g or more. Primary crafts below 150 get 150 as their goal, for the [Legacy](../legacy-guide) point.
-- **Craft panel:** sits beside Naowh Forever's profession window.
+- **Craft panel:** sits beside Naowh Forever's profession window. When a recipe or rank has to be learned first, it names the nearest trainer and sets a waypoint.
 - **Shopping list:** holds only what I put on it.
   - "Add to shopping list" beside the profession window adds everything that profession still needs. Without a goal it plans up to the highest skill the character's level allows.
   - "Add a recipe" adds any recipe times a number and leaves out what I own.
