@@ -17,7 +17,7 @@ Everything on the world map and the minimap, and everything that gets you somewh
 | Zone exits and crossings | QoL: Zone Exits | Leatrix Maps: zone crossings (removed) | Naowh Forever |
 | Flight points, boats, zeppelins, portals on the map | QoL: Flight, Flight Point, Transport | Leatrix Maps (removed); OpenMap: boats (used) | Naowh Forever |
 | Transport departure times | QoL: Transport schedule, times, rides | Shortest Path Forever (live departure times) | Naowh Forever |
-| Best order of quest turn-ins | – | [TurnInRoute](../own-addons#turninroute) (own addon), with travel times from Shortest Path Forever | TurnInRoute |
+| Best order of quest turn-ins | – | [Turn In Route](../own-addons#turn-in-route) (own addon), with travel times from Shortest Path Forever | Turn In Route |
 | Route planning across the world | – | Shortest Path Forever: walking paths, flights, boats, lifts, tram, portals, minimap trail | Shortest Path Forever |
 | Dungeon entrances, maps and bosses | – | Leatrix Maps (removed); OpenMap (used) | OpenMap; see the [dungeons area](./dungeons) |
 | Town map: mailboxes, spirit healers, travel | QoL: Town Map, Town Mailboxes, Town Spirit Healers, Town Travel | Leatrix Maps: spirit healers (removed) | Naowh Forever |
@@ -65,7 +65,7 @@ Sources: [Icy Veins, Legacy System](https://www.icy-veins.com/wow-forever/legacy
 | BlizzMove | Stays: Naowh's Move Windows covers only about 12 windows | – |
 | Questie | Stays for the tracker only; map and minimap icons off | Naowh owns the pins |
 | OpenMap | Stays for the stitched world map; its quest layer shows Naowh's pins or goes off (agreed) | To check: which source "auto" picks |
-| Shortest Path Forever | Stays: route planning, and TurnInRoute needs it | Its transport times overlap Naowh |
+| Shortest Path Forever | Stays: route planning, and Turn In Route needs it | Its transport times overlap Naowh |
 | GatherMate2 | Stays; the three retail storage modules go | – |
 | RareScanner | Liked: marks the rare instantly, shows an icon above its head when selected, and plays a horn sound. Naowh Discovery has rare pins and an alert | To test side by side |
 

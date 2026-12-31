@@ -2,17 +2,19 @@
 
 Addons we write ourselves, for jobs no other addon does the way I want. Each has its own private GitHub repo and its own folder in `~/Projects` (WSL). `deploy.sh` in that folder copies it to `_forever_\Interface\AddOns`.
 
-State as of December 29, 2026.
+State as of December 31, 2026.
 
 | Addon | Job | Command | In the game | Newest in the repo |
 | :--- | :--- | :--- | :--- | :--- |
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
-| TurnInRoute | Shortest route along all finished quests | `/turnin` | 0.2.0 | 0.2.1 |
+| Turn In Route | Shortest route along all finished quests | `/turnin` | 0.2.0 with the new name | 0.2.2 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.1 (after a game restart) | 0.4.1 |
 
-The newer version of TurnInRoute only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
+The newer version of Turn In Route only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
-## TurnInRoute
+## Turn In Route
+
+The first word is red in the addon list, so our own addons stand out. The folder and the repo are still called `TurnInRoute`.
 
 Finds the order of quest turn-ins with the shortest total travel time, not just the nearest one first. Quests and zones can be switched on and off.
 
@@ -47,6 +49,6 @@ The window and the craft panel are seen working in the game. The newest route ru
 | Gear for other characters | Gear Router | Nothing |
 | Mailing assigned gear | Gear Router, beside the TSM or classic mail window | By hand |
 | Mailing profession materials | TSM groups | Unchanged |
-| Order of quest turn-ins | TurnInRoute, on top of Shortest Path Forever | By hand |
+| Order of quest turn-ins | Turn In Route, on top of Shortest Path Forever | By hand |
 | What to craft next, and what to buy for it | Professional Help | Naowh Forever's skill-up plan |
 | Profession window | Naowh Forever | Unchanged |

@@ -19,7 +19,7 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | Talk to NPCs, flight masters, innkeepers, bank | Used (gossip, flight path, bind and bank automation) | – | – | Leatrix Plus: off | RestedXP |
 | Quest mobs on nameplates | – | Off | Available (Discovery: nameplate icons) | Threat Plates: used | Threat Plates |
 | Quest item buttons | Available (active item frame) | Available (tracker buttons) | Available (QoL: Quest Items, Leftover Quests) | – | Naowh Forever |
-| Order of turning in finished quests | – | – | – | [TurnInRoute](../own-addons#turninroute) (own addon) | TurnInRoute |
+| Order of turning in finished quests | – | – | – | [Turn In Route](../own-addons#turn-in-route) (own addon) | Turn In Route |
 | Quest progress in party chat | – | Available (announce to party) | Off (QoL: Quest Progress) | – | Naowh Forever, if wanted |
 | Quest links in chat | – | Available (Quest Links) | Available (QoL: Quest Links) | – | Naowh Forever |
 | Quest dialog window | – | – | – | DialogueUI | DialogueUI |
