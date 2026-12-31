@@ -57,3 +57,4 @@ To check in game: whether Chattynator can switch to the Group tab by itself on e
 | Chattynator is the chat addon | Decided on December 19, 2026 |
 | Naowh Trade Filter, Chat Zones and Who Zones | To try in game, then keep or switch off |
 | Chattynator settings are account-wide | Exception to the `Personal` rule: there is nothing to switch |
+| Vote sync of Forever Unit Frames | Off since December 31, 2026, for every character. It joined a hidden channel (`FUFHearts...`) as number 1, so General became 2. Switch: `/fuf`, Community, "Sync on" or "Sync off" |

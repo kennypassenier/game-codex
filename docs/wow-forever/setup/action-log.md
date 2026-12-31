@@ -269,3 +269,9 @@ Switch IceHUD and IceHUD_Options on and Forever Unit Frames off in the addon lis
 | Baganator | New category `Combat later` next to the gear sets: Dark Leather Shoulders, Meteor Shard, Beazel's Basher, Sacrificial Kris of the Bandit |
 | Worn | Toughened Leather Gloves and Seal of Sylvanas |
 | RestedXP junk | Flesh Piercer and Forest Leather Gloves marked; RestedXP sells them at the next merchant |
+
+## December 31, 2026: chat channels
+
+On Courteney, in game: the hidden channel of Forever Unit Frames is gone and the channels are back in order (1 General, 2 Trade, 3 LocalDefense, 4 Services, 5 TradeLocal). Its vote sync is off for every character.
+
+Undo: `/fuf`, Community, click "Sync off" so that it says "Sync on".
