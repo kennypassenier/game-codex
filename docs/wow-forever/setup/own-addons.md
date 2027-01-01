@@ -9,7 +9,7 @@ State as of January 1, 2027.
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | Turn In Route | Shortest route along all finished quests | `/turnin` | 0.2.0 with the new name | 0.2.2 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.3 (after `/reload`) | 0.4.3 |
-| Gold Quest Guide | RestedXP guides for the quests that still pay gold at level 60 | RestedXP menu | 0.1.1 (after `/reload`) | 0.1.1 |
+| Gold Quest Guide | RestedXP guides for the quests that still pay gold at level 60 | RestedXP menu | 0.1.2 (after `/reload`) | 0.1.2 |
 
 The newer version of Turn In Route only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
@@ -52,7 +52,8 @@ Adds guides to RestedXP. It has no window or command of its own.
 - Every quest shows what it is worth: the money plus the vendor price of its best reward. Rewards were read in the game on January 1, 2027.
 - It is made for Courteney's quest history. Finished quests are left out, so another character misses steps.
 - At 900 gold a step sends me to the riding trainer.
-- The outdoor route is worth about 210 gold and the three dungeon runs about 92, without loot.
+- The outdoor route is worth about 210 gold, of which about 133 without a group. The three dungeon runs add about 92. Loot is not counted.
+- Quests that can kill me have a red GROUP QUEST or DANGEROUS line, with the level of the enemy.
 
 Every step is checked against RestedXP's own guide reader, outside the game only.
 
