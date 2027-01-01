@@ -20,6 +20,7 @@ What I use while leveling: the RestedXP guide, the Questie tracker and Questie o
 | Quest mobs on nameplates | – | Off | Available (Discovery: nameplate icons) | Threat Plates: used | Threat Plates |
 | Quest item buttons | Available (active item frame) | Available (tracker buttons) | Available (QoL: Quest Items, Leftover Quests) | – | Naowh Forever |
 | Order of turning in finished quests | – | – | – | [Turn In Route](../own-addons#turn-in-route) (own addon) | Turn In Route |
+| Gold quests at level 60 | – | – | – | [Gold Quest Guide](../own-addons#gold-quest-guide) (own addon, runs inside RestedXP) | Gold Quest Guide |
 | Quest progress in party chat | – | Available (announce to party) | Off (QoL: Quest Progress) | – | Naowh Forever, if wanted |
 | Quest links in chat | – | Available (Quest Links) | Available (QoL: Quest Links) | – | Naowh Forever |
 | Quest dialog window | – | – | – | DialogueUI | DialogueUI |

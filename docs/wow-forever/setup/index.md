@@ -15,7 +15,7 @@ How my WoW Forever client is set up: addons, game settings, screen layout, mouse
 
 | Page | Content |
 | :--- | :--- |
-| [Own addons](./own-addons) | Gear Router, Turn In Route and Professional Help: what they do and which jobs they took over |
+| [Own addons](./own-addons) | Gear Router, Turn In Route, Professional Help and Gold Quest Guide: what they do and which jobs they took over |
 | [Addon inventory](./addon-inventory) | Every installed addon |
 | [Addon features](./features/) | Which addon does what, per area of the game, and the choices made |
 | [Action log](./action-log) | What was changed, when, how to undo it, and the checklist for a new character |

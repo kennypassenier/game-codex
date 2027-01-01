@@ -45,7 +45,7 @@ The outcome of every area page, per addon. "Test" means a choice is made in game
 
 | Addon | Outcome | Area |
 | :--- | :--- | :--- |
-| [Gear Router, Turn In Route, Professional Help](../own-addons) | Our own addons | Gear, questing, professions |
+| [Gear Router, Turn In Route, Professional Help, Gold Quest Guide](../own-addons) | Our own addons | Gear, questing, professions |
 | Naowh Forever (with its modules) | Stays; The Market, Bags, Restock "sell junk", Threat Meter, Aura Buffs and Druid Mana are off | All |
 | Forever Unit Frames | Used since December 30, 2026, replaces IceHUD | Combat |
 | IceHUD | Switched off, still installed | Combat |

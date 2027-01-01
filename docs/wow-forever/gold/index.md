@@ -11,6 +11,7 @@ How I make gold in WoW Forever (EU, Normal ruleset, Horde), with as little effor
 | Profession cooldowns on alts | Very low once set up | Low |
 | Crafting for profit with TSM | Medium | Low to medium |
 | Weekly cycle around the raid reset | Low | Medium |
+| Gold quests at level 60 with the [Gold Quest Guide](../setup/own-addons#gold-quest-guide) | Medium | Near zero |
 
 ## Market rules
 

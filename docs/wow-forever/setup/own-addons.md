@@ -2,13 +2,14 @@
 
 Addons we write ourselves, for jobs no other addon does the way I want. Each has its own private GitHub repo and its own folder in `~/Projects` (WSL). `deploy.sh` in that folder copies it to `_forever_\Interface\AddOns`.
 
-State as of December 31, 2026.
+State as of January 1, 2027.
 
 | Addon | Job | Command | In the game | Newest in the repo |
 | :--- | :--- | :--- | :--- | :--- |
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | Turn In Route | Shortest route along all finished quests | `/turnin` | 0.2.0 with the new name | 0.2.2 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.3 (after `/reload`) | 0.4.3 |
+| Gold Quest Guide | RestedXP guides for the quests that still pay gold at level 60 | RestedXP menu | 0.1.0 (after a game restart) | 0.1.0 |
 
 The newer version of Turn In Route only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
@@ -43,6 +44,18 @@ Shows the professions and materials of every character and plans the next steps.
 
 The window and the craft panel are seen working in the game. The newest route rules and the new shopping list, "Search in TSM" included, are tested outside the game only.
 
+## Gold Quest Guide
+
+Adds guides to RestedXP. It has no window or command of its own.
+
+- RestedXP guide menu, group **Gold Quests**. "Outdoor route" has 18 chapters, one area at a time, that follow each other. "Dungeon runs" has Alcaz Prison, Blackrock Depths and Lower Blackrock Spire.
+- Every quest shows what it is worth: the money plus the vendor price of its best reward. Rewards were read in the game on January 1, 2027.
+- It is made for Courteney's quest history. Finished quests are left out, so another character misses steps.
+- At 900 gold a step sends me to the riding trainer.
+- The outdoor route is worth about 210 gold and the three dungeon runs about 92, without loot.
+
+Every step is checked against RestedXP's own guide reader, outside the game only.
+
 ## Who does what now
 
 | Job | Owner | Before |
@@ -51,5 +64,6 @@ The window and the craft panel are seen working in the game. The newest route ru
 | Mailing assigned gear | Gear Router, beside the TSM or classic mail window | By hand |
 | Mailing profession materials | TSM groups | Unchanged |
 | Order of quest turn-ins | Turn In Route, on top of Shortest Path Forever | By hand |
+| Which quests to do for gold at level 60 | Gold Quest Guide, inside RestedXP | Nothing |
 | What to craft next, and what to buy for it | Professional Help | Naowh Forever's skill-up plan |
 | Profession window | Naowh Forever | Unchanged |
