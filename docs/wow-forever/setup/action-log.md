@@ -208,7 +208,7 @@ A brand-new character starts with the default UI and per-character addon profile
 | :--- | :--- |
 | Edit Mode layout | Esc → Edit Mode → Layout: `Personal` → close |
 | Ace addons (IceHUD, Threat Plates, RestedXP and others) | Switch every addon that has a `Personal` profile to it; RestedXP's tracking databases stay per character |
-| Forever Unit Frames | `/fuf raid`, tab General: switch off "Hide Blizzard's raid frames" first, then "Show raid frames", then `/reload`. This gives back the game's slide-out group panel with Leave Party. The setting is per character; do it before trying other themes, because a new theme copies the current settings |
+| Forever Unit Frames | `/fuf raid`, tab General: switch off "Hide Blizzard's raid frames", because it also hides the game's slide-out group panel with Leave Party. Hide the game's own raid frames with `/run SetCVar("raidOptionIsShown","0")`, then `/reload`. Raid frame settings are per character: copy them from another character under `/fuf raid`, tab Profiles |
 | Naowh Forever | Esc → Naowh Forever → Profiles: `Personal` in use |
 | Baganator | `/baganator` → Profiles: `Personal` |
 | Chattynator | `/chattynator` → Profiles: `Personal` → reload |
@@ -276,3 +276,21 @@ Switch IceHUD and IceHUD_Options on and Forever Unit Frames off in the addon lis
 On Courteney, in game: the hidden channel of Forever Unit Frames is gone and the channels are back in order (1 General, 2 Trade, 3 LocalDefense, 4 Services, 5 TradeLocal). Its vote sync is off for every character.
 
 Undo: `/fuf`, Community, click "Sync off" so that it says "Sync on".
+
+## January 2, 2027: raid frames
+
+Forever Unit Frames' raid frames on, in the look of the party frames, stored for every character and every theme. Seen in test mode on Courteney.
+
+| Raid size | Cells | Groups per row | Place (raid panel X, Y) |
+| :--- | :--- | :--- | :--- |
+| 10 | 110 x 79 | 2 | -738, 398 |
+| 20 | 110 x 38 | 2 | -738, 398 |
+| 40 | 110 x 38 | 4 | -936, 398 |
+
+- Class colors, name with health percent under it, power strip, sorted by role within each group, up to three debuffs, a colored border for a debuff I can dispel.
+- Main tanks panel, raid tools bar, buff window and raid minimap button off.
+- "Hide Blizzard's raid frames" stays off for the slide-out group panel. The game's own raid frames are switched off with `raidOptionIsShown 0`, a setting per character: done in game on Courteney, written into the settings files of Aura, Flip, Grim, Keira, Laura, Pray, Shania and Spark.
+
+Not checked yet: a real raid, and whether the game keeps the setting on those eight characters.
+
+Undo: `/fuf raid off`, `/run SetCVar("raidOptionIsShown","1")`, `/reload`. Copy of the old settings: `backups\2027-01-02-voor-raidframes`.

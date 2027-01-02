@@ -74,7 +74,7 @@ Called "Cockpit": everything needed in a fight sits together at the bottom cente
 | Zone | Left | Center | Right |
 | :--- | :--- | :--- | :--- |
 | Top | – | Buffs, waypoint bar | Journey card, minimap |
-| Middle | Party frames, each with its target | Character, nameplates | Boss frames, Questie tracker |
+| Middle | Party frames, each with its target; in a raid the raid frames in the same place, at 40 players against the left edge | Character, nameplates | Boss frames, Questie tracker |
 | Bottom | Damage meter, chat, missing buffs, action bar 4, bag space | Player and target frames with combo points and the swing bars between them, pet above the player, focus above the target of target, action bars | RestedXP active items, pet bar, RestedXP guide, menu and bags |
 
 - Everything on the bottom row stands against the bottom edge of the screen; action bars 1 to 3 and the XP bar are stacked right above it.
