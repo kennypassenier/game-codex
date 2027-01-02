@@ -141,24 +141,24 @@ Names describe the role, never the character: when a new character takes over a 
 | Group | Items | Operations |
 | :--- | :--- | :--- |
 | `Keep (Never Sell)` (`Keep`) | 10 items: Skinning Knife, every fishing pole, Waylaid Crate: Expert Ore, Scum Covered Bag | Auctioning and Vendoring overridden with nothing, no mailing: never posted, never sold, never mailed |
-| `Prof` | Parent of the six profession groups (323 materials, plus 786 recipes since December 30, 2026); no items of its own | One tick at the mailbox selects all six. Every group inherits `#Default` and `Vendor When Cheap`, so what I do not mail can still go to the auction house or the vendor |
+| `Prof` | Parent of six material groups (269 materials) and six recipe groups (786 recipes), all at the same level; no items of its own | One tick at the mailbox selects all twelve. Every group inherits `#Default` and `Vendor When Cheap`, so what I do not mail can still go to the auction house or the vendor |
 | `Prof > Alchemy` (`Pray Alchemy`) | Herbs and vials | Mailing `Send to Alchemist` (Pray Romano) |
-| `Prof > Blacksmithing` (`Flip Mining`) | Ore, bars, stones, grinding stones, flux | Mailing `Send to Blacksmith` (Flip Kowlier) |
+| `Prof > Blacksmithing` (`Flip Mining`) | Ores, iron and later bars, Heavy, Solid and Dense Stone, Power Crystals (not yellow), flux | Mailing `Send to Blacksmith` (Flip Kowlier) |
 | `Prof > Enchanting` (`Grim Enchanting`) | Dusts, essences, shards, Nexus Crystal | Mailing `Send to Enchanter` (Grim Burton) |
-| `Prof > Engineering` | Parts, powders, gears and other engineering materials | Mailing `Send to Engineer` (Spark Twain) |
-| `Prof > Leatherworking` (`Shania Leather`) | Leathers, hides, cured hides, salts, scales | Mailing `Send to Leatherworker` (Shania Gooris) |
-| `Prof > Tailoring` (`Laura Tailoring`) | Linen, Wool, Silk, Mageweave, Runecloth, Felcloth, Mooncloth; their bolts; Coarse, Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Spider's Silk, Thick Spider's Silk, Shadow Silk, Ironweb Spider Silk | Mailing `Send to Tailor` (Laura Tesoro) |
-| `Prof > Alchemy > Alchemy Recipes`, and the same in the other five profession groups | Every recipe that can be mailed, see [Recipes go to their crafter](#recipes-go-to-their-crafter) | Inherits everything from its profession group, the `Send to …` mailing included |
+| `Prof > Engineering` | Parts, powders, gears; since January 2, 2027 also Copper, Bronze and Silver Bar, Coarse Stone, Tigerseye and Heavy Leather, which only the engineer still needs | Mailing `Send to Engineer` (Spark Twain) |
+| `Prof > Leatherworking` (`Shania Leather`) | Thick and Rugged Leather, scales, salts and other leatherworking materials | Mailing `Send to Leatherworker` (Shania Gooris) |
+| `Prof > Tailoring` (`Laura Tailoring`) | Silk, Mageweave, Runecloth, Felcloth, Mooncloth; all bolts; Fine, Silken, Heavy Silken and Rune Thread; all dyes; Bleach; Ironweb Spider Silk | Mailing `Send to Tailor` (Laura Tesoro) |
+| `Prof > Alchemy Recipes`, and one beside each of the other five material groups | Every recipe that can be mailed, see [Recipes go to their crafter](#recipes-go-to-their-crafter) | Its own mailing rule, the same `Send to …` as the material group beside it |
 | `Sell` | Parent of ten categories; no items of its own. Every category inherits `#Default` and `Vendor When Cheap` and keeps nothing back | One tick sells everything; tick a single category to sell only that, at the auction house or the vendor |
 | `Sell > Consumables` | 292: potions, elixirs, flasks, scrolls, bandages, stones, oils, poisons, Juju, armor kits, fishing lures | |
 | `Sell > Food` | 173: vendor food and water, everything Cooking makes, buff food, drinks and rum | |
-| `Sell > Leather and Hides` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
-| `Sell > Herbs` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
-| `Sell > Metal and Stone` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
-| `Sell > Elemental` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
-| `Sell > Gems` | Empty or nearly empty: its materials moved to `Prof` on December 22, 2026 | |
+| `Sell > Leather and Hides` | 19: Light and Medium Leather, Thick Hide, Rugged Hide, the smaller hides, Pristine leathers, special leathers, Thick Armor Kit | |
+| `Sell > Herbs` | 6: Liferoot, Fadeleaf, Wintersbite, Stranglekelp, Khadgar's Whisker, Wildvine | |
+| `Sell > Metal and Stone` | 6: Rough Stone, Rough and Coarse Grinding Stone, Gold Ore, Pyrite, Iron Buckle | |
+| `Sell > Elemental` | 3: Core of Earth, Globe of Water, Heart of the Wild | |
+| `Sell > Gems` | 4: Malachite, Shadowgem, Star Ruby, Yellow Power Crystal | |
 | `Sell > Meat and Fish` | 11: raw meat, eggs, clam and fish for cooking | |
-| `Sell > Reagents and Tools` | 42: class reagents, arrows and bullets, Light Feather, Small Flame Sac, Gyrochronatom, mining pick, blacksmith hammer, enchanting rods, spanner | |
+| `Sell > Reagents and Tools` | 55: class reagents, arrows and bullets, mining pick, blacksmith hammer, enchanting rods, spanner; since January 2, 2027 also Linen and Wool Cloth, Shadow Silk, Spider's Silk, Thick Spider's Silk, feathers, claws and other odd materials | |
 | `Sell > Quest Drops` | 7: Power Crystals, Un'Goro Soil, Vibrant Plume, Soft Bushy Tail, Torn Bear Pelt | |
 | Base Group (everything else) | Ungrouped items | Auctioning `#Default`, Vendoring `Vendor When Cheap`. Works as the category "everything else": gear, cooking and first aid recipes, and any item not in a list |
 
@@ -187,8 +187,8 @@ Profession plan: Laura Tailoring, Shania Leatherworking, Flip Mining + Blacksmit
 
 Routine on every character, with full bags:
 
-1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials and recipes; on the crafter itself I leave its own group unticked.
-2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell` (and `Prof` for materials I did not mail; on a crafter not its own profession group while recipes to learn are still in the bags, because they would be posted), Run Post Scan, scroll through. Everything that brings in at least 110% of its vendor price is offered, which covers the 5% auction house cut. The Base Group also offers green or better gear that is not soulbound; I leave it unticked when I want to sell that by hand. To keep food or potions for myself, I untick that category for the round.
+1. **Mailbox:** TSM Mailing tab, tick `Prof`, send. Every profession character gets its materials and recipes; on the crafter itself I leave its own two groups unticked.
+2. **Auction house:** TSM Auctioning, tick `Base Group` and `Sell` (and `Prof` for materials I did not mail; on a crafter not its own two groups, because they would be posted), Run Post Scan, scroll through. Everything that brings in at least 110% of its vendor price is offered, which covers the 5% auction house cut. The Base Group also offers green or better gear that is not soulbound; I leave it unticked when I want to sell that by hand. To keep food or potions for myself, I untick that category for the round.
 3. **Vendor:** TSM Vendoring, tick the same groups, "Sell Groups" (Ctrl+click first for a dry run). Everything left goes, except green or better weapons and armor, soulbound items and `Keep (Never Sell)`.
 
 TSM groups are fixed item lists, not filters by item type: a new kind of item lands in the Base Group until I drag it into a category (TSM, Groups, the ungrouped list shows my bag items first).
@@ -199,9 +199,9 @@ What still needs me: soulbound gear that is in no equipment set (TSM never sells
 
 ### Recipes go to their crafter
 
-Since December 30, 2026 every profession group has a subgroup with its recipes, so ticking `Prof` at the mailbox also sends each recipe to the character that can learn it.
+Every profession has a recipe group beside its material group, so ticking `Prof` at the mailbox also sends each recipe to the character that can learn it. Added on December 30, 2026; moved up to the same level as the material groups on January 2, 2027.
 
-| Subgroup | Recipes | Mailing |
+| Group | Recipes | Mailing |
 | :--- | ---: | :--- |
 | `Alchemy Recipes` | 75 | `Send to Alchemist` |
 | `Blacksmithing Recipes` | 121 | `Send to Blacksmith` |
@@ -212,8 +212,18 @@ Since December 30, 2026 every profession group has a subgroup with its recipes, 
 
 - **In the list:** recipes that do not bind when picked up, camp blueprints for these crafts included. Read from WoW Forever's own item data (build 1.60.1.71619, through [wago.tools](https://wago.tools/db2/ItemSparse?build=1.60.1.71619)).
 - **Not in the list:** soulbound recipes (they cannot be mailed) and cooking, first aid and fishing recipes (no fixed character for them).
-- **After a patch:** a new recipe lands in the Base Group until I add it to its subgroup.
-- **How to import a list like this:** a TSM import always makes a new top-level group and never carries mailing operations. Import with `group:Recipes` and a subgroup per craft, then drag each subgroup onto its profession group; it takes over that group's operations. Delete the empty group afterwards.
+- **After a patch:** a new recipe lands in the Base Group until I add it to its recipe group.
+- **How to import a list like this:** a TSM import always makes a new top-level group and never carries mailing operations. Import with `group:Recipes` and a subgroup per craft, then drag each subgroup onto `Prof`, tick "Override Parent Operations" under Mailing and add its `Send to …` operation. Delete the empty group afterwards.
+
+### Materials the crafters have enough of
+
+On January 2, 2027, 54 materials left the `Prof` groups for the matching `Sell` category: the crafters hold enough of them to reach skill 300, or the cheapest route to 300 does not use them. [Professional Help](../setup/own-addons#professional-help) shows per material whether a crafter still needs it.
+
+::: warning On a crafter
+Groups hold for every character, so these categories also sell what a crafter keeps for itself. On Spark leave `Sell > Reagents and Tools`, `Sell > Leather and Hides` and `Sell > Metal and Stone` unticked; on Shania `Sell > Leather and Hides`; on Flip `Sell > Metal and Stone` until the engineer has the Rough Stone.
+:::
+
+Left in `Prof` on purpose: Mageweave (also for First Aid), Bruiseweed (First Aid potions), Felcloth and Deeprock Salt (cooldown crafts), Heavy Stone and ores (the blacksmith grinds and smelts them; smelting needs Mining).
 
 ### How `Keep (Never Sell)` and the `Sell` categories came about
 
