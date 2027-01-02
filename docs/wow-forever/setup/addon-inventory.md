@@ -43,7 +43,7 @@ Which addon owns which job is on [Addon features](./features/).
 | Own | [Gear Router](./gearrouter) | 0.4.9 | – | Yes | Needs Naowh Forever's stat weights |
 | Own | [Turn In Route](./own-addons#turn-in-route) | 0.2.0 | – | Yes | Needs Shortest Path Forever |
 | Own | [Professional Help](./own-addons#professional-help) | 0.4.3 | – | Yes | Uses Naowh Forever's recipe data and TSM prices |
-| Own | [Gold Quest Guide](./own-addons#gold-quest-guide) | 0.1.3 | – | Yes | Needs RXPGuides |
+| Own | [Gold Quest Guide](./own-addons#gold-quest-guide) | 0.1.4 | – | Yes | Needs RXPGuides |
 | Chat | Chattynator | 250 | – | Yes | Added December 20, 2026 |
 
 ## Leftovers from removed addons

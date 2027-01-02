@@ -9,7 +9,7 @@ State as of January 1, 2027.
 | [Gear Router](./gearrouter) | Which character a gear drop is best for, and mail it there | `/grt` | 0.4.9 (after a game restart) | 0.4.9 |
 | Turn In Route | Shortest route along all finished quests | `/turnin` | 0.2.0 with the new name | 0.2.2 |
 | Professional Help | Professions of the whole account: cheapest leveling steps and shopping lists | `/phelp` | 0.4.3 (after `/reload`) | 0.4.3 |
-| Gold Quest Guide | RestedXP guides for the quests that still pay gold at level 60 | RestedXP menu | 0.1.3 (after `/reload`) | 0.1.3 |
+| Gold Quest Guide | RestedXP guides for the quests that still pay gold at level 60 | RestedXP menu | 0.1.4 (after `/reload`) | 0.1.4 |
 
 The newer version of Turn In Route only splits the code into more files and works the same. New files need a game restart, so it is installed when WoW is closed.
 
